@@ -1,0 +1,27 @@
+{
+  "prints_usados": [
+    {"ficheiro": "Screenshot_20261026_163134_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/transit.png", "onde": "carrossel 1 (2026-11-27)"},
+    {"ficheiro": "(Fiat Talento, 10 nov)", "recorte": "provas-publicadas/talento.png", "onde": "carrossel 1 (2026-11-27)"},
+    {"ficheiro": "(VW Transporter, 13 nov)", "recorte": "provas-publicadas/transporter.png", "onde": "carrossel 1 (2026-11-27)"},
+    {"ficheiro": "Screenshot_20261120_190455_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/e220.png", "onde": "carrossel 1 (2026-11-27)"},
+    {"ficheiro": "Screenshot_20260922_094908_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/dsj.png", "onde": "carrossel 1 (2026-11-27)"},
+    {"ficheiro": "(Audi A4, crédito aprovado)", "recorte": "provas-publicadas/audi.png", "onde": "carrossel 1 (2026-11-27)"},
+    {"ficheiro": "(Tenho recebido muitas mensagens)", "recorte": "provas-publicadas/filipe.png", "onde": "carrossel 1 (2026-11-27)"},
+    {"ficheiro": "Screenshot_20260924_180952_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/peugeot.png", "onde": "story 2026-11-30"},
+    {"ficheiro": "Screenshot_20260917_131348_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/c3leon.png", "onde": "story 2026-12-06"}
+  ],
+  "fotos_exemplo_usadas": ["_DSF5600.jpg", "_DSF5611.jpg", "1.png", "2.png", "1623740f-80c6-4fa2-bcb0-05ef1ad0629b.jpg"],
+  "temas_usados": [
+    {"data": "2026-11-27", "tipo": "carrossel", "tema": "Pode retirar. Vendido. (provas)"},
+    {"data": "2026-12-01", "tipo": "carrossel", "tema": "5 erros nas fotos"},
+    {"data": "2026-12-02", "tipo": "numero", "tema": "120+ stands desde 2020"},
+    {"data": "2026-12-03", "tipo": "pergunta", "tema": "3€ por dia chega?"},
+    {"data": "2026-12-04", "tipo": "dica", "tema": "Responder em 5 minutos"},
+    {"data": "2026-12-05", "tipo": "lista", "tema": "O que vejo primeiro numa campanha"},
+    {"data": "2026-12-06", "tipo": "resumo", "tema": "Resumo semana 30 nov"}
+  ],
+  "notas": [
+    "Os prints listados sem nome de ficheiro exato foram usados no carrossel 1; antes de usar um print de 26 out, 10 nov, 13 nov ou com Audi A4 / 'muitas mensagens', confirmar que não é o mesmo.",
+    "Os dados de contactos do Windsor (actions_lead, mensagens) vêm a 0 nas contas dos stands: não servem para a story de quarta. Usar números confirmados pelo Diogo."
+  ]
+}

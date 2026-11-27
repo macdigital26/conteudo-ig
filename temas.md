@@ -1,0 +1,43 @@
+# Banco de temas
+
+Marcar em `historico.json` quando um tema é usado. Não repetir antes de 8 semanas.
+Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem ouro).
+
+## Dicas rápidas (terça)
+- Responder em 5 minutos
+- A primeira foto é a montra: frente a 3/4, de dia
+- Preço visível no anúncio: quem não vê preço, não pergunta
+- Descrição curta com o essencial: ano, km, combustível, extras que importam
+- Fotografar o painel com os quilómetros
+- Vídeo de 20 segundos à volta do carro
+- Lavar o carro antes das fotos
+- Mostrar defeitos pequenos gera confiança
+- Responder a todas as mensagens, mesmo as "só para saber o preço"
+- Retirar o anúncio quando vende (e avisar o gestor)
+- Ter o carro disponível para ver ao sábado
+- Respostas rápidas guardadas no WhatsApp Business
+
+## Perguntas frequentes / mitos (quinta)
+- 3€ por dia chega? (usado 2026-12-03)
+- Anúncio por carro ou um anúncio geral do stand?
+- Quanto tempo até aparecerem os primeiros contactos?
+- Preciso de ter site para fazer anúncios?
+- Os anúncios trazem curiosos ou compradores?
+- Porque é que um carro recebe mensagens e outro igual não?
+- Vale a pena anunciar carros mais baratos?
+- O Facebook Marketplace não chega?
+- Quantos carros devo ter em anúncio?
+
+## Bastidores (sábado)
+- O que vejo primeiro numa campanha (usado 2026-12-05)
+- Como escolho a zona de cada anúncio
+- O que faço quando um carro não recebe mensagens em 7 dias
+- Como é o meu relatório semanal para os stands
+- O que acontece no dia em que um carro é vendido
+- Como começa um stand novo: a primeira semana
+
+## Números reais (quarta)
+Só números confirmados pelo Diogo ou calculados a partir de dados reais.
+- 120+ stands ajudados desde 2020 (usado 2026-12-02)
+- No digital desde 2012
+- (pedir ao Diogo números novos: carros vendidos num mês, stands ativos, etc.)

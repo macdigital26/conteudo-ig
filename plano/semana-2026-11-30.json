@@ -1,0 +1,94 @@
+{
+  "semana": "2026-11-30",
+  "estado": "pendente",
+  "hora_publicacao": "12:30 Europe/Lisbon",
+  "stories": [
+    {
+      "data": "2026-11-30",
+      "tipo": "prova",
+      "tag": "Segunda · Resultado real",
+      "pill": "Mensagem de um cliente",
+      "titulo": "Vendido por si, *claro.*",
+      "imagem": "provas-publicadas/peugeot.png",
+      "largura": 760,
+      "texto": "O cliente fez questão de dizer.\nEu faço questão de mostrar.",
+      "fonte_print": "Screenshot_20260924_180952_WhatsAppBusiness.jpg"
+    },
+    {
+      "data": "2026-12-01",
+      "tipo": "post",
+      "tag": "Terça · Novo post",
+      "titulo": "5 erros nas fotos que te fazem *perder contactos.*",
+      "imagem": "2026-11/carrossel2-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2026-12-02",
+      "tipo": "numero",
+      "tag": "Quarta · Números",
+      "pill": "Desde 2020",
+      "valor": "120+",
+      "titulo": "stands ajudados a *vender mais com anúncios.*",
+      "texto": "De norte a sul. Cada um com os seus carros, a sua zona e o seu ritmo.\nO método é o mesmo: *cada carro com o seu anúncio.*",
+      "tamanho": 330
+    },
+    {
+      "data": "2026-12-03",
+      "tipo": "pergunta",
+      "tag": "Quinta · Pergunta frequente",
+      "pergunta": "3€ por dia chega para *vender um carro?*",
+      "resposta": "Chega para o pôr à frente de quem procura carro na tua zona, todos os dias.\n\nO que faz diferença não é gastar mais num anúncio. É *cada carro ter o seu.*",
+      "nota": "Quando vende, o anúncio sai e entra o próximo."
+    },
+    {
+      "data": "2026-12-04",
+      "tipo": "dica",
+      "tag": "Sexta · Dica rápida",
+      "titulo": "Responde em *5 minutos.*",
+      "texto": "Quem pede informações sobre um carro está quase sempre a falar com outros stands ao mesmo tempo.\n\nO primeiro a responder bem é, muitas vezes, o que marca a visita.",
+      "nota": "Liga as notificações do WhatsApp Business e deixa respostas rápidas prontas."
+    },
+    {
+      "data": "2026-12-05",
+      "tipo": "lista",
+      "tag": "Sábado · Bastidores",
+      "pill": "Como trabalho",
+      "titulo": "O que vejo primeiro na *campanha de um stand*",
+      "itens": [
+        "Quanto custa cada contacto",
+        "Que carros recebem mensagens e quais ficam parados",
+        "Nos parados: trocar a primeira foto ou rever o preço"
+      ],
+      "texto": "Às vezes o problema não é o anúncio. É *a forma como o carro está a ser mostrado.*"
+    },
+    {
+      "data": "2026-12-06",
+      "tipo": "resumo",
+      "tag": "Domingo · Resumo",
+      "titulo": "A semana *em resumo*",
+      "itens": [
+        "5 erros nas fotos que afastam contactos",
+        "3€ por dia chega, se cada carro tiver o seu anúncio",
+        "Responder rápido marca visitas"
+      ],
+      "imagem": "provas-publicadas/c3leon.png",
+      "texto": "E uma mensagem que gosto de reler: *“Estamos muito fortes.”*",
+      "fonte_print": "Screenshot_20260917_131348_WhatsAppBusiness.jpg",
+      "tamanho": 92
+    }
+  ],
+  "carrosseis": [
+    {
+      "data": "2026-12-01",
+      "imagens": [
+        "2026-11/carrossel2-1.jpg",
+        "2026-11/carrossel2-2.jpg",
+        "2026-11/carrossel2-3.jpg",
+        "2026-11/carrossel2-4.jpg",
+        "2026-11/carrossel2-5.jpg"
+      ],
+      "legenda": "O carro pode ser bom. Se a foto não convence, ninguém manda mensagem.\n\nOs 5 erros que mais vejo nos anúncios de stands:\n1. Fotos à noite ou com pouca luz\n2. A primeira foto não é a melhor\n3. Sem fotos do interior\n4. Fundo com lixo, outros carros ou pessoas\n5. Poucas fotos\n\nNo slide 4 tens exemplos de como deve ser.\n\nGuarda este post para a próxima sessão de fotos. E se quiseres que os teus carros cheguem às pessoas certas, envia-me STAND por mensagem.\n\n#standautomovel #carrosusados #fotografiaautomovel #vendercarros #metaads #portugal"
+    }
+  ],
+  "registo": []
+}

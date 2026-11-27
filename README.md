@@ -1,3 +1,55 @@
 # conteudo-ig
 
-Imagens publicadas no Instagram @diogomachadomkt.
+Imagens e planos de publicação do Instagram **@diogomachadomkt** (conta Windsor `17841455432093206`)
+e da página de Facebook **Diogo Machado Anúncios Pagos** (conta Windsor `191860497337116`).
+
+Este repositório é **público**: só entram aqui imagens que já foram ou vão ser publicadas,
+sempre com matrículas, nomes de clientes, contactos e logos de stands tapados.
+Os prints originais ficam no PC do Diogo, em `MACDIGITAL_CONTEUDO\provas`, e nunca são copiados para aqui.
+
+## Estrutura
+
+| Pasta / ficheiro | Para quê |
+|---|---|
+| `assets/` | Logotipo e fontes da marca (Sora e Inter, iguais ao macdigital.pt) |
+| `provas-publicadas/` | Recortes de prints já tapados, prontos a usar |
+| `AAAA-MM/` | Slides dos carrosséis (JPEG 1080×1350) |
+| `stories/` | Stories (HTML de origem + JPEG 1080×1920), um por dia, nome `AAAA-MM-DD` |
+| `plano/semana-AAAA-MM-DD.json` | Plano de cada semana (segunda a domingo): stories, carrosséis, estado e registo |
+| `historico.json` | Tudo o que já saiu: prints usados e temas usados, para não repetir |
+| `temas.md` | Banco de temas por dia da semana |
+| `tools/stories.py` | Gera e renderiza as stories de um plano |
+
+Links públicos: `https://raw.githubusercontent.com/macdigital26/conteudo-ig/main/<caminho>`
+
+## Rotação semanal das stories
+
+- **Segunda** · Prova real: um print de cliente tapado.
+- **Terça** · Dica rápida para stands.
+- **Quarta** · Número real: só números confirmados pelo Diogo ou tirados de dados reais, nunca inventados.
+- **Quinta** · Pergunta frequente ou mito.
+- **Sexta** · Novo post: chamada para o carrossel da semana. Se não houver carrossel, outra dica.
+- **Sábado** · Bastidores: como o Diogo trabalha.
+- **Domingo** · Resumo da semana.
+
+No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
+
+## Regras para não cansar quem segue
+
+- Nenhum print de `provas` é usado duas vezes (ver `historico.json` → `prints_usados`).
+- Nenhum tema de dica, pergunta ou bastidores se repete antes de 8 semanas.
+- Linguagem da marca: PT-PT, natural, frases curtas, tratamento por "tu". Sem números inventados, sem promessas de resultados.
+- Sem stickers: as stories publicadas pela API não suportam sondagens nem links.
+
+## Fluxo
+
+1. **Sexta de manhã (tarefa agendada "Preparação semanal de conteúdo")**: escolhe os temas, prepara e tapa os prints, escreve o plano da semana seguinte com `"estado": "pendente"`, renderiza com `python3 tools/stories.py plano/semana-AAAA-MM-DD.json`, faz commit e push, e envia as imagens ao Diogo para aprovação.
+2. **O Diogo aprova** nessa conversa, ou pede alterações. Só depois do "aprovado" o plano passa a `"estado": "aprovado"` (commit e push).
+3. **Todos os dias (tarefa agendada "Publicação diária Instagram e Facebook")**: se o plano da semana estiver aprovado, publica a story do dia e os carrosséis do dia no Instagram e no Facebook, e regista os IDs em `registo` dentro do plano. Nunca publica duas vezes a mesma coisa.
+
+## Publicação (Windsor.ai)
+
+- Story no Instagram: `instagram` / `create_story` com `image_url`.
+- Story no Facebook: `facebook_organic` / `create_photo_story` com `image_url`.
+- Carrossel no Instagram: `instagram` / `create_carousel_post` com `items` (`image_url`, `alt_text`) e `caption`.
+- Carrossel no Facebook: `facebook_organic` / `create_multi_photo_post` com `photos` e `message`.
