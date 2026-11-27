@@ -34,6 +34,13 @@ Links públicos: `https://raw.githubusercontent.com/macdigital26/conteudo-ig/mai
 
 No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
 
+## Feed (por semana)
+
+- **Terça** · Carrossel educativo (5 slides 1080×1350): dica, erros, mito, como funciona. Não precisa de material do Diogo.
+- **Quinta** · Carrossel de prova ou caso real: 4–5 prints de clientes à volta de um tema; caso real só com números confirmados pelo Diogo. Se faltarem prints, passa a educativo e avisa-se o Diogo.
+- **Reel de 15 em 15 dias**: na sexta de preparação manda-se ao Diogo um guião de 30–45 s (3–4 frases). Ele grava e põe o vídeo em `MACDIGITAL_CONTEUDO\videos`; legendas e corte com o AI Producer (OpusClip), e o Reel entra no plano da semana seguinte para aprovação. Publicação no Instagram com `create_video_post` e no Facebook com `create_reel`, a partir de um link público do vídeo.
+- Nos dias de carrossel, a story desse dia é o "Novo post".
+
 ## Regras para não cansar quem segue
 
 - Nenhum print de `provas` é usado duas vezes (ver `historico.json` → `prints_usados`).
