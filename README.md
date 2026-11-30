@@ -47,7 +47,7 @@ No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
 - Nenhum tema de dica, pergunta ou bastidores se repete antes de 8 semanas.
 - Linguagem da marca: PT-PT, natural, frases curtas, tratamento por "tu". Sem números inventados, sem promessas de resultados.
 - Sem stickers: as stories publicadas pela API não suportam sondagens nem links.
-- O campo `tag` do plano (dia e tipo, ex.: "Segunda · Resultado real") é só para uso interno e não aparece na imagem: no canto superior direito fica por baixo do nome do perfil.
+- Nada de informação interna no conteúdo publicado (stories, carrosséis, capas de Reels): nem dia da semana, nem tipo de conteúdo (ex.: "Segunda · Resultado real", "Quinta · Prova", "Educativo"), nem notas do plano. O campo `tag` das stories é só para o plano e não aparece na imagem. Nos carrosséis só pode haver a numeração do slide (ex.: "1/5").
 
 ## Fluxo
 
