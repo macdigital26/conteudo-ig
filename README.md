@@ -47,6 +47,7 @@ No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
 - Nenhum tema de dica, pergunta ou bastidores se repete antes de 8 semanas.
 - Linguagem da marca: PT-PT, natural, frases curtas, tratamento por "tu". Sem números inventados, sem promessas de resultados.
 - Sem stickers: as stories publicadas pela API não suportam sondagens nem links.
+- O campo `tag` do plano (dia e tipo, ex.: "Segunda · Resultado real") é só para uso interno e não aparece na imagem: no canto superior direito fica por baixo do nome do perfil.
 
 ## Fluxo
 

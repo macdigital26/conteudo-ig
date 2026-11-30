@@ -78,9 +78,10 @@ p{{margin:0}}
 
 
 def page(tag, inner, foot_right="macdigital.pt"):
+    # "tag" (dia/tipo) é só para o plano interno: não aparece na imagem publicada.
     return f"""<!doctype html><html lang="pt"><head><meta charset="utf-8"><style>{BASE_CSS}</style></head>
 <body><div class="root">
-<div class="top"><img class="logo" src="{asset('assets/logo.svg')}" alt="macdigital"><span class="tag">{esc(tag)}</span></div>
+<div class="top"><img class="logo" src="{asset('assets/logo.svg')}" alt="macdigital"></div>
 <div class="content">{inner}</div>
 </div></body></html>"""
 
