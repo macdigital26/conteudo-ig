@@ -36,8 +36,8 @@
       "data": "2026-12-03",
       "tipo": "pergunta",
       "tag": "Quinta · Pergunta frequente",
-      "pergunta": "3€ por dia chega para *vender um carro?*",
-      "resposta": "Chega para o pôr à frente de quem procura carro na tua zona, todos os dias.\n\nO que faz diferença não é gastar mais num anúncio. É *cada carro ter o seu.*",
+      "pergunta": "Um anúncio por carro ou *um anúncio geral do stand?*",
+      "resposta": "Um anúncio geral mostra o stand. Um anúncio por carro mostra *o carro que a pessoa procura.*\n\nQuem procura um Golf quer ver o Golf, não a montra toda.",
       "nota": "Quando vende, o anúncio sai e entra o próximo."
     },
     {
@@ -68,7 +68,7 @@
       "titulo": "A semana *em resumo*",
       "itens": [
         "5 erros nas fotos que afastam contactos",
-        "3€ por dia chega, se cada carro tiver o seu anúncio",
+        "Um anúncio por carro, não um geral do stand",
         "Responder rápido marca visitas"
       ],
       "imagem": "provas-publicadas/c3leon.png",
