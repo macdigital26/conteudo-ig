@@ -46,6 +46,7 @@ No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
 - Nenhum print é usado duas vezes (ver `historico.json` → `prints_usados`). A pasta do Drive pode ter duplicados: ignorar ficheiros com o mesmo nome ou a mesma imagem, e comparar com os recortes de `provas-publicadas/` as entradas de `prints_usados` sem nome de ficheiro. Em `prints_usados` regista-se sempre o nome exato do ficheiro do Drive.
 - Nenhum tema de dica, pergunta ou bastidores se repete antes de 8 semanas.
 - Linguagem da marca: PT-PT, natural, frases curtas, tratamento por "tu". Sem números inventados, sem promessas de resultados.
+- **Nunca publicar valores**: nem preços do serviço, nem avenças, nem orçamentos ou investimento em anúncios (€ por dia, € por mês, IVA, etc.). Os valores são dados pelo Diogo a cada pessoa, depois de falar com ela. Isto vale para stories, carrosséis, legendas, Reels e guiões.
 - Sem stickers: as stories publicadas pela API não suportam sondagens nem links.
 - Nada de informação interna no conteúdo publicado (stories, carrosséis, capas de Reels): nem dia da semana, nem tipo de conteúdo (ex.: "Segunda · Resultado real", "Quinta · Prova", "Educativo"), nem notas do plano. O campo `tag` das stories é só para o plano e não aparece na imagem. Nos carrosséis só pode haver a numeração do slide (ex.: "1/5").
 

@@ -18,7 +18,6 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - Respostas rápidas guardadas no WhatsApp Business
 
 ## Perguntas frequentes / mitos (quinta)
-- 3€ por dia chega? (usado 2026-12-03)
 - Anúncio por carro ou um anúncio geral do stand?
 - Quanto tempo até aparecerem os primeiros contactos?
 - Preciso de ter site para fazer anúncios?
@@ -37,7 +36,7 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - Como começa um stand novo: a primeira semana
 
 ## Números reais (quarta)
-Só números confirmados pelo Diogo ou calculados a partir de dados reais.
+Só números confirmados pelo Diogo ou calculados a partir de dados reais. Nunca valores em euros (preços, avenças, orçamentos, investimento).
 - 120+ stands ajudados desde 2020 (usado 2026-12-02)
 - No digital desde 2012
 - (pedir ao Diogo números novos: carros vendidos num mês, stands ativos, etc.)
