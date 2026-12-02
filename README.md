@@ -5,7 +5,7 @@ e da página de Facebook **Diogo Machado Anúncios Pagos** (conta Windsor `19186
 
 Este repositório é **público**: só entram aqui imagens que já foram ou vão ser publicadas,
 sempre com matrículas, nomes de clientes, contactos e logos de stands tapados.
-Os prints originais ficam no PC do Diogo, em `MACDIGITAL_CONTEUDO\provas`, e nunca são copiados para aqui.
+Os prints originais ficam no Google Drive do Diogo, na pasta **Prints wa prova social stands** (a antiga pasta `MACDIGITAL_CONTEUDO\provas` do PC foi lá junta), e nunca são copiados para aqui.
 
 ## Estrutura
 
@@ -43,7 +43,7 @@ No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
 
 ## Regras para não cansar quem segue
 
-- Nenhum print de `provas` é usado duas vezes (ver `historico.json` → `prints_usados`).
+- Nenhum print é usado duas vezes (ver `historico.json` → `prints_usados`). A pasta do Drive pode ter duplicados: ignorar ficheiros com o mesmo nome ou a mesma imagem, e comparar com os recortes de `provas-publicadas/` as entradas de `prints_usados` sem nome de ficheiro. Em `prints_usados` regista-se sempre o nome exato do ficheiro do Drive.
 - Nenhum tema de dica, pergunta ou bastidores se repete antes de 8 semanas.
 - Linguagem da marca: PT-PT, natural, frases curtas, tratamento por "tu". Sem números inventados, sem promessas de resultados.
 - Sem stickers: as stories publicadas pela API não suportam sondagens nem links.
