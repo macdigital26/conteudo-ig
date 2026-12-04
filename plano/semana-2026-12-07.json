@@ -1,6 +1,6 @@
 {
   "semana": "2026-12-07",
-  "estado": "pendente",
+  "estado": "aprovado",
   "hora_publicacao": "12:20 Europe/Lisbon",
   "stories": [
     {
@@ -106,5 +106,6 @@
   "reel_guiao": {
     "estado": "à espera do vídeo do Diogo",
     "texto": "Há uma mensagem que eu adoro receber dos stands: \"Pode retirar, está vendido.\" Quando chega, o anúncio desse carro sai e entra o próximo, porque aqui cada carro tem o seu anúncio, mostrado a quem procura aquele carro na tua zona. Não há milagres: a foto, o preço visível e a rapidez da tua resposta contam tanto como o anúncio. Se queres receber mais mensagens destas, envia-me STAND por mensagem."
-  }
+  },
+  "aprovado_em": "2026-12-04"
 }
