@@ -1,0 +1,33 @@
+{"saida": "2026-12/carrossel3", "slides": [
+ {"gap": 40, "blocos": [
+  {"t":"pill","texto":"Para stands automóveis"},
+  {"t":"h1","tamanho":110,"texto":"Os anúncios trazem curiosos ou *compradores?*"},
+  {"t":"sub","texto":"Trazem os dois. O que faz a diferença é o que acontece depois da primeira mensagem."}
+ ]},
+ {"blocos": [
+  {"t":"h1","tamanho":78,"texto":"Curiosos vão aparecer *sempre.*"},
+  {"t":"body","texto":"Um anúncio mostra o carro a muita gente da tua zona. Alguns só querem saber se ainda está disponível ou quanto custa."},
+  {"t":"dica","titulo":"ATENÇÃO","texto":"O curioso de hoje pode ser o comprador do próximo mês. Ou o amigo de alguém que procura um carro igual."}
+ ]},
+ {"blocos": [
+  {"t":"h1","tamanho":64,"texto":"O que filtra *os curiosos:*"},
+  {"t":"itens","itens":[
+   {"titulo":"Preço visível no anúncio","texto":"Quem pergunta já sabe o preço. Já passou o primeiro filtro."},
+   {"titulo":"Ano, km e extras logo no início","texto":"As dúvidas básicas ficam respondidas antes da mensagem."},
+   {"titulo":"Fotos honestas","texto":"Mostrar pequenos defeitos evita visitas que não dão em nada."}
+  ]}
+ ]},
+ {"blocos": [
+  {"t":"h1","tamanho":64,"texto":"Como tratar *cada mensagem:*"},
+  {"t":"itens","inicio":4,"itens":[
+   {"titulo":"Responde a todas","texto":"Mesmo às que parecem \"só para saber o preço\"."},
+   {"titulo":"Faz uma pergunta de volta","texto":"\"Quer marcar para vir ver?\" Uma resposta sem pergunta acaba a conversa."}
+  ]},
+  {"t":"dica","texto":"Guarda respostas rápidas no WhatsApp Business. Respondes depressa e sem esquecer nada."}
+ ]},
+ {"gap": 40, "blocos": [
+  {"t":"h1","tamanho":96,"texto":"Curiosos há sempre. *Os compradores estão no meio deles.*"},
+  {"t":"sub","texto":"O anúncio traz as pessoas. A tua resposta decide quem vem ver o carro."},
+  {"t":"btn","texto":"Envia-me STAND por mensagem"}
+ ]}
+]}

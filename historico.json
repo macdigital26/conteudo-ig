@@ -1,27 +1,178 @@
 {
   "prints_usados": [
-    {"ficheiro": "Screenshot_20261026_163134_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/transit.png", "onde": "carrossel 1 (2026-11-27)"},
-    {"ficheiro": "(Fiat Talento, 10 nov)", "recorte": "provas-publicadas/talento.png", "onde": "carrossel 1 (2026-11-27)"},
-    {"ficheiro": "(VW Transporter, 13 nov)", "recorte": "provas-publicadas/transporter.png", "onde": "carrossel 1 (2026-11-27)"},
-    {"ficheiro": "Screenshot_20261120_190455_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/e220.png", "onde": "carrossel 1 (2026-11-27)"},
-    {"ficheiro": "Screenshot_20260922_094908_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/dsj.png", "onde": "carrossel 1 (2026-11-27)"},
-    {"ficheiro": "(Audi A4, crédito aprovado)", "recorte": "provas-publicadas/audi.png", "onde": "carrossel 1 (2026-11-27)"},
-    {"ficheiro": "(Tenho recebido muitas mensagens)", "recorte": "provas-publicadas/filipe.png", "onde": "carrossel 1 (2026-11-27)"},
-    {"ficheiro": "Screenshot_20260924_180952_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/peugeot.png", "onde": "story 2026-11-30"},
-    {"ficheiro": "Screenshot_20260917_131348_WhatsAppBusiness.jpg", "recorte": "provas-publicadas/c3leon.png", "onde": "story 2026-12-06"}
+    {
+      "ficheiro": "Screenshot_20261026_163134_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/transit.png",
+      "onde": "carrossel 1 (2026-11-27)"
+    },
+    {
+      "ficheiro": "Screenshot_20261116_092930_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/talento.png",
+      "onde": "carrossel 1 (2026-11-27)",
+      "nota_antiga": "(Fiat Talento, 10 nov)"
+    },
+    {
+      "ficheiro": "Screenshot_20261116_092930_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/transporter.png",
+      "onde": "carrossel 1 (2026-11-27)",
+      "nota_antiga": "(VW Transporter, 13 nov)"
+    },
+    {
+      "ficheiro": "Screenshot_20261120_190455_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/e220.png",
+      "onde": "carrossel 1 (2026-11-27)"
+    },
+    {
+      "ficheiro": "Screenshot_20260922_094908_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/dsj.png",
+      "onde": "carrossel 1 (2026-11-27)"
+    },
+    {
+      "ficheiro": "Screenshot_20260917_165453_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/audi.png",
+      "onde": "carrossel 1 (2026-11-27)",
+      "nota_antiga": "(Audi A4, crédito aprovado)"
+    },
+    {
+      "ficheiro": "Screenshot_20260915_084851_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/filipe.png",
+      "onde": "carrossel 1 (2026-11-27)",
+      "nota_antiga": "(Tenho recebido muitas mensagens)"
+    },
+    {
+      "ficheiro": "Screenshot_20260924_180952_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/peugeot.png",
+      "onde": "story 2026-11-30"
+    },
+    {
+      "ficheiro": "Screenshot_20260917_131348_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/c3leon.png",
+      "onde": "story 2026-12-06"
+    },
+    {
+      "ficheiro": "Screenshot_20261202_115806_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/alfa-e220.png",
+      "onde": "story 2026-12-07"
+    },
+    {
+      "ficheiro": "Screenshot_20260903_084901_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/komatsu.png",
+      "onde": "carrossel 4 (2026-12-10)"
+    },
+    {
+      "ficheiro": "Screenshot_20260824_110540_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/sandero-520d.png",
+      "onde": "carrossel 4 (2026-12-10)"
+    },
+    {
+      "ficheiro": "Screenshot_20260831_131450_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/dois-carros.png",
+      "onde": "carrossel 4 (2026-12-10)"
+    },
+    {
+      "ficheiro": "Screenshot_20260824_110155_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/financiamento.png",
+      "onde": "carrossel 4 (2026-12-10)"
+    }
   ],
-  "fotos_exemplo_usadas": ["_DSF5600.jpg", "_DSF5611.jpg", "1.png", "2.png", "1623740f-80c6-4fa2-bcb0-05ef1ad0629b.jpg"],
+  "fotos_exemplo_usadas": [
+    "_DSF5600.jpg",
+    "_DSF5611.jpg",
+    "1.png",
+    "2.png",
+    "1623740f-80c6-4fa2-bcb0-05ef1ad0629b.jpg"
+  ],
   "temas_usados": [
-    {"data": "2026-11-27", "tipo": "carrossel", "tema": "Pode retirar. Vendido. (provas)"},
-    {"data": "2026-12-01", "tipo": "carrossel", "tema": "5 erros nas fotos"},
-    {"data": "2026-12-02", "tipo": "numero", "tema": "120+ stands desde 2020"},
-    {"data": "2026-12-03", "tipo": "pergunta", "tema": "3€ por dia chega?"},
-    {"data": "2026-12-04", "tipo": "dica", "tema": "Responder em 5 minutos"},
-    {"data": "2026-12-05", "tipo": "lista", "tema": "O que vejo primeiro numa campanha"},
-    {"data": "2026-12-06", "tipo": "resumo", "tema": "Resumo semana 30 nov"}
+    {
+      "data": "2026-11-27",
+      "tipo": "carrossel",
+      "tema": "Pode retirar. Vendido. (provas)"
+    },
+    {
+      "data": "2026-12-01",
+      "tipo": "carrossel",
+      "tema": "5 erros nas fotos"
+    },
+    {
+      "data": "2026-12-02",
+      "tipo": "numero",
+      "tema": "120+ stands desde 2020"
+    },
+    {
+      "data": "2026-12-03",
+      "tipo": "pergunta",
+      "tema": "3€ por dia chega?"
+    },
+    {
+      "data": "2026-12-04",
+      "tipo": "dica",
+      "tema": "Responder em 5 minutos"
+    },
+    {
+      "data": "2026-12-05",
+      "tipo": "lista",
+      "tema": "O que vejo primeiro numa campanha"
+    },
+    {
+      "data": "2026-12-06",
+      "tipo": "resumo",
+      "tema": "Resumo semana 30 nov"
+    },
+    {
+      "data": "2026-12-07",
+      "tipo": "prova",
+      "tema": "Foi pelos anúncios (Alfa Romeo / E220d)"
+    },
+    {
+      "data": "2026-12-08",
+      "tipo": "carrossel",
+      "tema": "Os anúncios trazem curiosos ou compradores?"
+    },
+    {
+      "data": "2026-12-09",
+      "tipo": "numero",
+      "tema": "No digital desde 2012"
+    },
+    {
+      "data": "2026-12-10",
+      "tipo": "carrossel",
+      "tema": "Mensagens que um stand gosta de mandar (provas)"
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "dica",
+      "tema": "Fotografar o painel com os quilómetros"
+    },
+    {
+      "data": "2026-12-12",
+      "tipo": "lista",
+      "tema": "O que faço quando um carro não recebe mensagens em 7 dias"
+    },
+    {
+      "data": "2026-12-13",
+      "tipo": "resumo",
+      "tema": "Resumo semana 7 dez"
+    }
   ],
   "notas": [
     "Os prints listados sem nome de ficheiro exato foram usados no carrossel 1; antes de usar um print de 26 out, 10 nov, 13 nov ou com Audi A4 / 'muitas mensagens', confirmar que não é o mesmo.",
-    "Os dados de contactos do Windsor (actions_lead, mensagens) vêm a 0 nas contas dos stands: não servem para a story de quarta. Usar números confirmados pelo Diogo."
-  ]
+    "Os dados de contactos do Windsor (actions_lead, mensagens) vêm a 0 nas contas dos stands: não servem para a story de quarta. Usar números confirmados pelo Diogo.",
+    "Screenshot_20261110_092606 ainda não foi visto: pela data é provavelmente a mensagem do Fiat Talento (já publicada). Confirmar antes de usar.",
+    "Screenshot_20260910_115659 (BMW 320d, 'vendido pelos anúncios') é da mesma conversa de dsj.png mas com mensagens nunca publicadas: usar só se o Diogo concordar."
+  ],
+  "prints_postos_de_lado": [
+    {
+      "ficheiro": "Screenshot_20260917_131322_WhatsAppBusiness.jpg",
+      "motivo": "mesma conversa de c3leon.png (já publicada) e mostra comprovativo de pagamento"
+    },
+    {
+      "ficheiro": "Screenshot_20260914_091107_WhatsAppBusiness.jpg",
+      "motivo": "mesma mensagem do 530d de dsj.png e mostra comprovativo bancário"
+    },
+    {
+      "ficheiro": "Screenshot_20260821_183258_WhatsAppBusiness.jpg",
+      "motivo": "mostra saldo em euros; a mensagem do Dacia já saiu no carrossel 4"
+    }
+  ],
+  "videos_usados": []
 }

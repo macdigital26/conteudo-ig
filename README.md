@@ -19,6 +19,7 @@ Os prints originais ficam no Google Drive do Diogo, na pasta **Prints wa prova s
 | `historico.json` | Tudo o que já saiu: prints usados e temas usados, para não repetir |
 | `temas.md` | Banco de temas por dia da semana |
 | `tools/stories.py` | Gera e renderiza as stories de um plano |
+| `tools/carrossel.py` + `tools/carrosseis/*.json` | Gera e renderiza os slides de um carrossel (`python3 tools/carrossel.py tools/carrosseis/<nome>.json`) |
 
 Links públicos: `https://raw.githubusercontent.com/macdigital26/conteudo-ig/main/<caminho>`
 

@@ -8,7 +8,7 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - A primeira foto é a montra: frente a 3/4, de dia
 - Preço visível no anúncio: quem não vê preço, não pergunta
 - Descrição curta com o essencial: ano, km, combustível, extras que importam
-- Fotografar o painel com os quilómetros
+- Fotografar o painel com os quilómetros (usado 2026-12-11)
 - Vídeo de 20 segundos à volta do carro
 - Lavar o carro antes das fotos
 - Mostrar defeitos pequenos gera confiança
@@ -21,7 +21,7 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - Anúncio por carro ou um anúncio geral do stand?
 - Quanto tempo até aparecerem os primeiros contactos?
 - Preciso de ter site para fazer anúncios?
-- Os anúncios trazem curiosos ou compradores?
+- Os anúncios trazem curiosos ou compradores? (usado 2026-12-08, carrossel)
 - Porque é que um carro recebe mensagens e outro igual não?
 - Vale a pena anunciar carros mais baratos?
 - O Facebook Marketplace não chega?
@@ -30,7 +30,7 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 ## Bastidores (sábado)
 - O que vejo primeiro numa campanha (usado 2026-12-05)
 - Como escolho a zona de cada anúncio
-- O que faço quando um carro não recebe mensagens em 7 dias
+- O que faço quando um carro não recebe mensagens em 7 dias (usado 2026-12-12)
 - Como é o meu relatório semanal para os stands
 - O que acontece no dia em que um carro é vendido
 - Como começa um stand novo: a primeira semana
@@ -38,5 +38,5 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 ## Números reais (quarta)
 Só números confirmados pelo Diogo ou calculados a partir de dados reais. Nunca valores em euros (preços, avenças, orçamentos, investimento).
 - 120+ stands ajudados desde 2020 (usado 2026-12-02)
-- No digital desde 2012
+- No digital desde 2012 (usado 2026-12-09)
 - (pedir ao Diogo números novos: carros vendidos num mês, stands ativos, etc.)

@@ -1,0 +1,110 @@
+{
+  "semana": "2026-12-07",
+  "estado": "pendente",
+  "hora_publicacao": "12:20 Europe/Lisbon",
+  "stories": [
+    {
+      "data": "2026-12-07",
+      "tipo": "prova",
+      "tag": "Segunda · Resultado real",
+      "pill": "Mensagem de um cliente",
+      "titulo": "Foi pelos *anúncios.*",
+      "imagem": "provas-publicadas/alfa-e220.png",
+      "largura": 880,
+      "texto": "Pergunto sempre que carros vieram dos anúncios.\nAssim sabemos *o que está a funcionar.*",
+      "fonte_print": "Screenshot_20261202_115806_WhatsAppBusiness.jpg"
+    },
+    {
+      "data": "2026-12-08",
+      "tipo": "post",
+      "tag": "Terça · Novo post",
+      "titulo": "Os anúncios trazem *curiosos ou compradores?*",
+      "imagem": "2026-12/carrossel3-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2026-12-09",
+      "tipo": "numero",
+      "tag": "Quarta · Números",
+      "pill": "Desde",
+      "valor": "2012",
+      "titulo": "a trabalhar *no digital.*",
+      "texto": "Primeiro aprendi como as pessoas procuram e compram online.\nDesde 2020 ponho isso ao serviço de *stands automóveis.*",
+      "tamanho": 300
+    },
+    {
+      "data": "2026-12-10",
+      "tipo": "post",
+      "tag": "Quinta · Novo post",
+      "titulo": "Mensagens que *um stand gosta de mandar.*",
+      "imagem": "2026-12/carrossel4-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "dica",
+      "tag": "Sexta · Dica rápida",
+      "titulo": "Fotografa o *painel com os quilómetros.*",
+      "texto": "É das primeiras coisas que quem compra quer ver.\n\nUma foto do painel ligado responde à pergunta *antes de ela chegar.*",
+      "nota": "Carro ligado, ecrã legível, sem reflexos."
+    },
+    {
+      "data": "2026-12-12",
+      "tipo": "lista",
+      "tag": "Sábado · Bastidores",
+      "pill": "Como trabalho",
+      "titulo": "Um carro sem mensagens há *7 dias?* O que faço:",
+      "itens": [
+        "Confirmo se o anúncio está a chegar à zona certa",
+        "Experimento outra primeira foto",
+        "Ponho ano, km e extras logo no início do texto"
+      ],
+      "texto": "E falo com o stand. *Às vezes o que falta não está no anúncio.*",
+      "tamanho": 88
+    },
+    {
+      "data": "2026-12-13",
+      "tipo": "resumo",
+      "tag": "Domingo · Resumo",
+      "titulo": "A semana *em resumo*",
+      "itens": [
+        "Curiosos ou compradores: a resposta faz a diferença",
+        "Mensagens reais: vendido, pode retirar",
+        "Fotografa o painel com os quilómetros"
+      ],
+      "texto": "Bom domingo. *Amanhã há mais.*"
+    }
+  ],
+  "carrosseis": [
+    {
+      "data": "2026-12-08",
+      "imagens": [
+        "2026-12/carrossel3-1.jpg",
+        "2026-12/carrossel3-2.jpg",
+        "2026-12/carrossel3-3.jpg",
+        "2026-12/carrossel3-4.jpg",
+        "2026-12/carrossel3-5.jpg"
+      ],
+      "alt": "Carrossel: os anúncios trazem curiosos ou compradores?",
+      "legenda": "\"Os anúncios só trazem curiosos.\" Ouço isto muitas vezes.\n\nTrazem curiosos, sim. E trazem compradores. O que faz a diferença é o que acontece depois da primeira mensagem.\n\nO que filtra os curiosos:\n1. Preço visível no anúncio\n2. Ano, km e extras logo no início\n3. Fotos honestas, com os pequenos defeitos\n\nE como tratar cada mensagem:\n4. Responde a todas\n5. Acaba sempre com uma pergunta: \"Quer marcar para vir ver?\"\n\nGuarda este post e partilha com quem responde às mensagens no teu stand. Se quiseres anúncios para os teus carros, envia-me STAND por mensagem.\n\n#standautomovel #carrosusados #vendercarros #metaads #anunciosfacebook #portugal"
+    },
+    {
+      "data": "2026-12-10",
+      "imagens": [
+        "2026-12/carrossel4-1.jpg",
+        "2026-12/carrossel4-2.jpg",
+        "2026-12/carrossel4-3.jpg",
+        "2026-12/carrossel4-4.jpg",
+        "2026-12/carrossel4-5.jpg"
+      ],
+      "alt": "Carrossel: mensagens reais de stands a avisar que os carros foram vendidos",
+      "legenda": "Há mensagens que nunca cansam.\n\n\"Pode retirar, está vendido.\"\n\nTrês carros em dois dias. Dois carros na mesma mensagem. Um financiamento aprovado. E até uma giratória.\n\nSão mensagens reais de stands com quem trabalho (nomes, matrículas e contactos tapados). Cada carro tem o seu anúncio, e quando vende, sai e entra o próximo.\n\nQueres que o teu stand seja o próximo a mandar uma destas? Comenta STAND ou envia-me mensagem.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
+    }
+  ],
+  "reels": [],
+  "registo": [],
+  "reel_guiao": {
+    "estado": "à espera do vídeo do Diogo",
+    "texto": "Há uma mensagem que eu adoro receber dos stands: \"Pode retirar, está vendido.\" Quando chega, o anúncio desse carro sai e entra o próximo, porque aqui cada carro tem o seu anúncio, mostrado a quem procura aquele carro na tua zona. Não há milagres: a foto, o preço visível e a rapidez da tua resposta contam tanto como o anúncio. Se queres receber mais mensagens destas, envia-me STAND por mensagem."
+  }
+}

@@ -1,0 +1,111 @@
+{
+ "saida": "2026-12/carrossel4",
+ "slides": [
+  {
+   "gap": 44,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Mensagens reais de stands"
+    },
+    {
+     "t": "h1",
+     "tamanho": 112,
+     "texto": "Mensagens que *um stand gosta de mandar.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/komatsu.png",
+     "largura": 820,
+     "rot": -1.5
+    },
+    {
+     "t": "label",
+     "texto": "E não são só carros"
+    }
+   ]
+  },
+  {
+   "gap": 30,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Mesmo stand · sexta e sábado"
+    },
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "Três carros. *Dois dias.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/sandero-520d.png",
+     "largura": 500,
+     "rot": 1.5
+    },
+    {
+     "t": "label",
+     "texto": "Dacia Sandero · BMW 520d · VW Touareg"
+    }
+   ]
+  },
+  {
+   "gap": 32,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "Dois de uma vez. *Vendidos.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/dois-carros.png",
+     "largura": 640,
+     "rot": -1.5
+    },
+    {
+     "t": "label",
+     "texto": "Uma mensagem, dois carros"
+    }
+   ]
+  },
+  {
+   "gap": 28,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 74,
+     "texto": "Vendido. *Financiamento aprovado.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/financiamento.png",
+     "largura": 580,
+     "rot": 1.5
+    },
+    {
+     "t": "sub",
+     "texto": "E a pergunta que eu gosto de ouvir: *\"Pomos já em pausa?\"*"
+    }
+   ]
+  },
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 92,
+     "texto": "Cada carro com o seu anúncio. *Cada venda com a sua mensagem.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Queres que o teu stand seja o próximo a mandar uma destas?"
+    },
+    {
+     "t": "btn",
+     "texto": "Envia-me STAND por mensagem"
+    }
+   ]
+  }
+ ]
+}
