@@ -1,0 +1,113 @@
+{
+ "saida": "2026-12/carrossel6",
+ "slides": [
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Mensagens reais de stands"
+    },
+    {
+     "t": "h1",
+     "tamanho": 106,
+     "texto": "\"Mais um vendido *pelos teus anúncios.*\""
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/cupra.png",
+     "largura": 780,
+     "rot": -1.5
+    },
+    {
+     "t": "label",
+     "texto": "E ainda vêm mais 2 ou 3 carros a caminho"
+    }
+   ]
+  },
+  {
+   "gap": 34,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "Pode tirar. *Vendido pelos anúncios.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/peugeot-308.png",
+     "largura": 780,
+     "rot": 1.2
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/seat-leon.png",
+     "largura": 780,
+     "rot": -1.2
+    },
+    {
+     "t": "label",
+     "texto": "Peugeot 308 · Seat Leon"
+    }
+   ]
+  },
+  {
+   "gap": 30,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "\"Vendido *por ti.*\""
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/clio.png",
+     "largura": 600,
+     "rot": 1.5
+    },
+    {
+     "t": "label",
+     "texto": "Renault Clio"
+    }
+   ]
+  },
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "Pergunto sempre: *foi pelos anúncios?*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/aygo.png",
+     "largura": 800,
+     "rot": -1.5
+    },
+    {
+     "t": "sub",
+     "texto": "Nem todos são. Assim sei *o que está a funcionar.*"
+    }
+   ]
+  },
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 92,
+     "texto": "Cada carro com o seu anúncio. *Cada venda conta.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Queres que o teu stand seja o próximo a mandar uma mensagem destas?"
+    },
+    {
+     "t": "btn",
+     "texto": "Comenta STAND"
+    }
+   ]
+  }
+ ]
+}

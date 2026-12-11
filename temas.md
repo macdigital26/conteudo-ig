@@ -9,7 +9,7 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - Preço visível no anúncio: quem não vê preço, não pergunta
 - Descrição curta com o essencial: ano, km, combustível, extras que importam
 - Fotografar o painel com os quilómetros (usado 2026-12-11)
-- Vídeo de 20 segundos à volta do carro
+- Vídeo de 20 segundos à volta do carro (usado 2026-12-18)
 - Lavar o carro antes das fotos
 - Mostrar defeitos pequenos gera confiança
 - Responder a todas as mensagens, mesmo as "só para saber o preço"
@@ -18,13 +18,13 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - Respostas rápidas guardadas no WhatsApp Business
 
 ## Perguntas frequentes / mitos (quinta)
-- Anúncio por carro ou um anúncio geral do stand?
+- Anúncio por carro ou um anúncio geral do stand? (usado 2026-12-03)
 - Quanto tempo até aparecerem os primeiros contactos?
-- Preciso de ter site para fazer anúncios?
+- Preciso de ter site para fazer anúncios? (usado 2026-12-16)
 - Os anúncios trazem curiosos ou compradores? (usado 2026-12-08, carrossel)
 - Porque é que um carro recebe mensagens e outro igual não?
 - Vale a pena anunciar carros mais baratos?
-- O Facebook Marketplace não chega?
+- O Facebook Marketplace não chega? (usado 2026-12-15, carrossel)
 - Quantos carros devo ter em anúncio?
 
 ## Bastidores (sábado)
@@ -32,7 +32,7 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - Como escolho a zona de cada anúncio
 - O que faço quando um carro não recebe mensagens em 7 dias (usado 2026-12-12)
 - Como é o meu relatório semanal para os stands
-- O que acontece no dia em que um carro é vendido
+- O que acontece no dia em que um carro é vendido (usado 2026-12-19)
 - Como começa um stand novo: a primeira semana
 
 ## Números reais (quarta)

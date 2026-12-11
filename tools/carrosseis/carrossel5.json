@@ -1,0 +1,30 @@
+{"saida": "2026-12/carrossel5", "slides": [
+ {"gap": 40, "blocos": [
+  {"t":"pill","texto":"Para stands automóveis"},
+  {"t":"h1","tamanho":116,"texto":"O Marketplace *não chega?*"},
+  {"t":"sub","texto":"Chega para quem já anda lá à procura. O problema é quem não anda."}
+ ]},
+ {"blocos": [
+  {"t":"h1","tamanho":76,"texto":"O Marketplace mostra o carro *a quem procura lá.*"},
+  {"t":"body","texto":"Quem abre o Marketplace e pesquisa vê o teu carro no meio de muitos outros. Funciona, e deves continuar a usar."},
+  {"t":"dica","titulo":"MAS","texto":"Muita gente que pode comprar o teu carro não está a pesquisar no Marketplace naquele dia."}
+ ]},
+ {"blocos": [
+  {"t":"h1","tamanho":64,"texto":"O que um anúncio *acrescenta:*"},
+  {"t":"itens","itens":[
+   {"titulo":"Aparece onde as pessoas já estão","texto":"No feed e nas stories do Facebook e do Instagram, não só no Marketplace."},
+   {"titulo":"Escolhes a zona","texto":"O carro aparece a quem está perto do teu stand."},
+   {"titulo":"Sabes o que está a funcionar","texto":"Vês que carros recebem mensagens e mudas o que não está a resultar."}
+  ]}
+ ]},
+ {"blocos": [
+  {"t":"h1","tamanho":84,"texto":"Não é um *ou* o outro."},
+  {"t":"body","texto":"O Marketplace continua a ser uma montra útil. Os anúncios levam o carro a mais gente da tua zona."},
+  {"t":"dica","titulo":"NA PRÁTICA","texto":"Usa os dois. E responde depressa às mensagens que chegam de cada um."}
+ ]},
+ {"gap": 40, "blocos": [
+  {"t":"h1","tamanho":92,"texto":"Marketplace e anúncios. *Mais gente a ver o carro certo.*"},
+  {"t":"sub","texto":"Queres saber como isto funcionaria com os carros do teu stand?"},
+  {"t":"btn","texto":"Envia-me STAND por mensagem"}
+ ]}
+]}

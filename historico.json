@@ -73,6 +73,36 @@
       "ficheiro": "Screenshot_20260824_110155_WhatsAppBusiness.jpg",
       "recorte": "provas-publicadas/financiamento.png",
       "onde": "carrossel 4 (2026-12-10)"
+    },
+    {
+      "ficheiro": "Screenshot_20260818_135302_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/sinal.png",
+      "onde": "story 2026-12-14"
+    },
+    {
+      "ficheiro": "Screenshot_20260813_073711_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/cupra.png",
+      "onde": "carrossel 6 (2026-12-17)"
+    },
+    {
+      "ficheiro": "Screenshot_20260810_094028_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/peugeot-308.png",
+      "onde": "carrossel 6 (2026-12-17)"
+    },
+    {
+      "ficheiro": "Screenshot_20260814_155914_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/seat-leon.png",
+      "onde": "carrossel 6 (2026-12-17)"
+    },
+    {
+      "ficheiro": "Screenshot_20260818_160228_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/clio.png",
+      "onde": "carrossel 6 (2026-12-17)"
+    },
+    {
+      "ficheiro": "Screenshot_20261207_133011_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/aygo.png",
+      "onde": "carrossel 6 (2026-12-17)"
     }
   ],
   "fotos_exemplo_usadas": [
@@ -152,13 +182,53 @@
       "data": "2026-12-13",
       "tipo": "resumo",
       "tema": "Resumo semana 7 dez"
+    },
+    {
+      "data": "2026-12-03",
+      "tipo": "pergunta",
+      "tema": "Anúncio por carro ou um anúncio geral do stand? (corrigido: saiu na story de 3/12)"
+    },
+    {
+      "data": "2026-12-14",
+      "tipo": "prova",
+      "tema": "Suspende este, já recebi sinal"
+    },
+    {
+      "data": "2026-12-15",
+      "tipo": "carrossel",
+      "tema": "O Facebook Marketplace não chega?"
+    },
+    {
+      "data": "2026-12-16",
+      "tipo": "pergunta",
+      "tema": "Preciso de ter site para fazer anúncios?"
+    },
+    {
+      "data": "2026-12-17",
+      "tipo": "carrossel",
+      "tema": "Vendido pelos anúncios (provas)"
+    },
+    {
+      "data": "2026-12-18",
+      "tipo": "dica",
+      "tema": "Vídeo de 20 segundos à volta do carro"
+    },
+    {
+      "data": "2026-12-19",
+      "tipo": "lista",
+      "tema": "O que acontece no dia em que um carro é vendido"
+    },
+    {
+      "data": "2026-12-20",
+      "tipo": "resumo",
+      "tema": "Resumo semana 14 dez"
     }
   ],
   "notas": [
     "Os prints listados sem nome de ficheiro exato foram usados no carrossel 1; antes de usar um print de 26 out, 10 nov, 13 nov ou com Audi A4 / 'muitas mensagens', confirmar que não é o mesmo.",
     "Os dados de contactos do Windsor (actions_lead, mensagens) vêm a 0 nas contas dos stands: não servem para a story de quarta. Usar números confirmados pelo Diogo.",
-    "Screenshot_20261110_092606 ainda não foi visto: pela data é provavelmente a mensagem do Fiat Talento (já publicada). Confirmar antes de usar.",
-    "Screenshot_20260910_115659 (BMW 320d, 'vendido pelos anúncios'): o Diogo autorizou o uso em 2026-12-04, apesar de ser da mesma conversa de dsj.png. Recortar só as mensagens."
+    "Screenshot_20260910_115659 (BMW 320d, 'vendido pelos anúncios'): o Diogo autorizou o uso em 2026-12-04, apesar de ser da mesma conversa de dsj.png. Recortar só as mensagens.",
+    "Por usar e bons para a próxima prova: Screenshot_20260819_171153 (3 carros vendidos, 'um pelos anúncios'; cortar o cabeçalho e tapar o nome do stand nas citações) e Screenshot_20260810_111746 ('preparar o Seat para o forno', financiamento)."
   ],
   "prints_postos_de_lado": [
     {
@@ -172,6 +242,14 @@
     {
       "ficheiro": "Screenshot_20260821_183258_WhatsAppBusiness.jpg",
       "motivo": "mostra saldo em euros; a mensagem do Dacia já saiu no carrossel 4"
+    },
+    {
+      "ficheiro": "Screenshot_20261110_092606_WhatsAppBusiness.jpg",
+      "motivo": "é a mesma mensagem do Fiat Talento de talento.png (já publicada)"
+    },
+    {
+      "ficheiro": "Screenshot_20261209_093134_WhatsAppBusiness.jpg",
+      "motivo": "não é de um stand (site, vouchers, laser) e fala de falta de contactos"
     }
   ],
   "videos_usados": []

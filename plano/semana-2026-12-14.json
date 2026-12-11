@@ -1,0 +1,109 @@
+{
+  "semana": "2026-12-14",
+  "estado": "pendente",
+  "hora_publicacao": "12:20 Europe/Lisbon",
+  "stories": [
+    {
+      "data": "2026-12-14",
+      "tipo": "prova",
+      "tag": "Segunda · Resultado real",
+      "pill": "Mensagem de um cliente",
+      "titulo": "Suspende este. *Já recebi sinal.*",
+      "imagem": "provas-publicadas/sinal.png",
+      "largura": 800,
+      "tamanho": 100,
+      "texto": "Quando um carro fica reservado, o anúncio é pausado logo.\nAssim a atenção vai para *os carros que ainda estão à venda.*",
+      "fonte_print": "Screenshot_20260818_135302_WhatsAppBusiness.jpg"
+    },
+    {
+      "data": "2026-12-15",
+      "tipo": "post",
+      "tag": "Terça · Novo post",
+      "titulo": "O Marketplace *não chega?*",
+      "imagem": "2026-12/carrossel5-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2026-12-16",
+      "tipo": "pergunta",
+      "tag": "Quarta · Pergunta frequente (sem número novo)",
+      "pergunta": "Preciso de ter site para *fazer anúncios?*",
+      "resposta": "Não. O anúncio pode levar a pessoa *direto para uma mensagem*: WhatsApp, Messenger ou Instagram.\n\nUm site ajuda, mas não é obrigatório para começar.",
+      "nota": "O que não pode faltar é alguém a responder depressa."
+    },
+    {
+      "data": "2026-12-17",
+      "tipo": "post",
+      "tag": "Quinta · Novo post",
+      "titulo": "Mais um vendido *pelos anúncios.*",
+      "imagem": "2026-12/carrossel6-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2026-12-18",
+      "tipo": "dica",
+      "tag": "Sexta · Dica rápida",
+      "titulo": "Grava *20 segundos* à volta do carro.",
+      "texto": "Um vídeo curto mostra o que as fotos não mostram: a pintura, as jantes, o interior.\n\nE dá *mais confiança* a quem está do outro lado.",
+      "nota": "Na vertical, devagar e de dia."
+    },
+    {
+      "data": "2026-12-19",
+      "tipo": "lista",
+      "tag": "Sábado · Bastidores",
+      "pill": "Como trabalho",
+      "titulo": "O dia em que *um carro é vendido:*",
+      "itens": [
+        "O stand manda mensagem: pode retirar",
+        "Pauso logo o anúncio desse carro",
+        "Pergunto se foi pelos anúncios"
+      ],
+      "texto": "E entra o próximo carro. *Nenhum anúncio fica a correr para um carro que já saiu.*",
+      "tamanho": 92
+    },
+    {
+      "data": "2026-12-20",
+      "tipo": "resumo",
+      "tag": "Domingo · Resumo",
+      "titulo": "A semana *em resumo*",
+      "itens": [
+        "Marketplace e anúncios: usa os dois",
+        "Vendido pelos anúncios: mensagens reais",
+        "Grava 20 segundos à volta do carro"
+      ],
+      "texto": "Bom domingo. *Até amanhã.*"
+    }
+  ],
+  "carrosseis": [
+    {
+      "data": "2026-12-15",
+      "imagens": [
+        "2026-12/carrossel5-1.jpg",
+        "2026-12/carrossel5-2.jpg",
+        "2026-12/carrossel5-3.jpg",
+        "2026-12/carrossel5-4.jpg",
+        "2026-12/carrossel5-5.jpg"
+      ],
+      "alt": "Carrossel: o Facebook Marketplace não chega? O que os anúncios acrescentam",
+      "legenda": "\"Eu já ponho os carros no Marketplace. Não chega?\"\n\nChega para quem já anda lá à procura. O problema é quem não anda.\n\nO que um anúncio acrescenta:\n1. Aparece no feed e nas stories do Facebook e do Instagram, onde as pessoas já passam tempo\n2. Escolhes a zona: o carro aparece a quem está perto do teu stand\n3. Vês que carros recebem mensagens e mudas o que não está a resultar\n\nNão é um ou o outro. Usa os dois, e responde depressa às mensagens que chegam de cada um.\n\nQueres saber como isto funcionaria com os carros do teu stand? Envia-me STAND por mensagem.\n\n#standautomovel #carrosusados #vendercarros #facebookmarketplace #metaads #portugal"
+    },
+    {
+      "data": "2026-12-17",
+      "imagens": [
+        "2026-12/carrossel6-1.jpg",
+        "2026-12/carrossel6-2.jpg",
+        "2026-12/carrossel6-3.jpg",
+        "2026-12/carrossel6-4.jpg",
+        "2026-12/carrossel6-5.jpg"
+      ],
+      "alt": "Carrossel: mensagens reais de stands a dizer que os carros foram vendidos pelos anúncios",
+      "legenda": "\"Mais um vendido pelos teus anúncios.\"\n\nUm Cupra, um Peugeot 308, um Seat Leon, um Renault Clio, um Toyota Aygo. Mensagens reais de stands com quem trabalho (nomes, matrículas e contactos tapados).\n\nQuando um stand me diz que vendeu, pergunto sempre: foi pelos anúncios? Nem todos são. Mas assim sei o que está a funcionar e onde mexer.\n\nCada carro tem o seu anúncio. Quando vende, sai e entra o próximo.\n\nQueres que o teu stand seja o próximo a mandar uma mensagem destas? Comenta STAND ou envia-me mensagem.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
+    }
+  ],
+  "reels": [],
+  "registo": [],
+  "reel_guiao": {
+    "estado": "guião de 2026-12-07 ainda à espera do vídeo do Diogo",
+    "texto": "(ver plano/semana-2026-12-07.json)"
+  }
+}
