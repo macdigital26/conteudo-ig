@@ -19,8 +19,8 @@
  ]},
  {"blocos": [
   {"t":"h1","tamanho":84,"texto":"Não é um *ou* o outro."},
-  {"t":"body","texto":"O Marketplace continua a ser uma montra útil. Os anúncios levam o carro a mais gente da tua zona."},
-  {"t":"dica","titulo":"NA PRÁTICA","texto":"Usa os dois. E responde depressa às mensagens que chegam de cada um."}
+  {"t":"body","texto":"O Marketplace foi pensado para particulares, não para stands. Quem publica muitos carros a partir do perfil pessoal *arrisca que o Facebook tire os anúncios ou bloqueie o acesso.*"},
+  {"t":"dica","titulo":"NA PRÁTICA","texto":"Usa os dois, mas não dependas só do Marketplace. Os anúncios são a ferramenta feita para negócios."}
  ]},
  {"gap": 40, "blocos": [
   {"t":"h1","tamanho":92,"texto":"Marketplace e anúncios. *Mais gente a ver o carro certo.*"},
