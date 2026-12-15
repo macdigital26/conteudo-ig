@@ -58,7 +58,13 @@ Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual pró
 
 - **Aprovação**: `stories_extra_pendentes` são stories ainda por aprovar, que a publicação diária ignora. Só depois do "aprovado" do Diogo passam para `stories_extra`.
 
-- **Stories de venda (segunda e quinta)**, pedidas pelo Diogo em 2026-12-15: uma terceira story nesses dias, **além** das 7 de `stories` e das 7 extra (16 por semana). Entram também em `stories_extra`, ficheiro `stories/AAAA-MM-DD-c.jpg`, nunca com fundo coral (o Diogo não gostou), fundo escuro (versão escolhida por ele) e coral só no botão (`"venda": true` em `tools/revista.py`, exemplo em `tools/revista/story-venda-2026-12-17.json`). Um só pedido por story ("Responde STAND"). Segunda: um problema do stand ou uma objeção. Quinta: a oferta, a seguir à prova social. Sem preços, sem promessas de vendas, sem urgência inventada e só com serviços confirmados pelo Diogo. Variar o ângulo todas as semanas.
+- **Stories de venda (segunda e quinta)**, pedidas pelo Diogo em 2026-12-15: uma terceira story nesses dias, **além** das 7 de `stories` e das 7 extra (16 por semana). Entram também em `stories_extra`, ficheiro `stories/AAAA-MM-DD-c.jpg`, nunca com fundo coral (o Diogo não gostou), coral só no botão e estilo a variar de semana para semana (`"venda": true` em `tools/revista.py`, exemplo em `tools/revista/story-venda-2026-12-17.json`). Um só pedido por story ("Responde STAND"). Segunda: um problema do stand ou uma objeção. Quinta: a oferta, a seguir à prova social. Sem preços, sem promessas de vendas, sem urgência inventada e só com serviços confirmados pelo Diogo. Variar o ângulo todas as semanas.
+
+- **Post de venda (sexta)**, além dos quatro carrosséis da semana: 3–4 slides. Roda quatro ângulos: a oferta, um problema do stand, uma objeção, o primeiro passo. Exemplo: `tools/revista/venda-eu-trato-dos-anuncios.json`.
+  - **Serviço, confirmado pelo Diogo em 2026-12-15**: gestão de anúncios para stands; inclui edição de fotos e vídeos, criar e publicar o anúncio de cada carro e gerir o anúncio até o carro vender. Oferece uma análise do negócio e sugere uma estratégia.
+  - **Contactos em teste**: mensagem no Instagram e WhatsApp 968 409 344. Nos posts de venda a palavra é ANÁLISE e nas stories de venda é STAND, para o Diogo perceber de onde vem cada contacto.
+- **Variar os estilos** (pedido do Diogo em 2026-12-15): não fixar o fundo escuro nem nenhum outro. Alternar fotografia grande, fundos claros, cores tiradas da própria foto e fundo escuro, sem repetir o mesmo estilo em dois posts ou duas stories novas seguidas. Nunca fundo coral.
+- `carrosseis_pendentes` funciona como `stories_extra_pendentes`: só passa para `carrosseis` depois do "aprovado" do Diogo.
 
 ## Regras para não cansar quem segue
 

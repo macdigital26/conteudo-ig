@@ -9,6 +9,8 @@ O JSON tem "saida" (prefixo dos slides 1080x1350) e "slides"; cada slide tem "t"
   texto       placa, titulo, itens [texto], fonte
   trio        titulo, fotos [[foto, legenda]], sub
   foto_num    foto, n, nome, linha, cta, escuro
+  foto_texto  foto, titulo, sub, botao, contacto (texto branco sobre a foto)
+  cor         fundo, texto, logo_claro, titulo, itens [[titulo, texto]], passos
 "story" (opcional) é uma story 1080x1920: {"ficheiro", "foto", "titulo", "sub", "botao", "placa" ou "fotos", "credito" e "pos" opcionais}.
 Story de venda: {"ficheiro", "venda": true, "cor": "escuro" ou "claro", "titulo", "itens", "botao"}.
 Pode haver só "story", sem slides.
@@ -113,6 +115,18 @@ def slide(s, i, n):
 <div class="sombra"></div><div class="in" style="top:84px;color:{cor};display:flex;gap:44px;align-items:flex-start"><span class="n">{s["n"]}</span>
 <div style="padding-top:6px"><h1 style="font-size:68px">{e(s["nome"])}</h1><p style="font-size:38px;line-height:1.35;font-weight:500;margin-top:20px">{e(s["linha"])}</p></div></div>
 {cta}{pe(i, n, "#fff")}'''
+    elif t == "foto_texto":
+        fim = (f'<div class="in" style="bottom:150px;color:#fff"><span class="btn" style="font-size:46px">{e(s["botao"])}</span>'
+               f'<p style="font-size:36px;font-weight:600;margin-top:30px">{e(s.get("contacto"))}</p></div>') if s.get("botao") else ""
+        b = f'''<img class="bg" style="top:0;height:1350px" src="{foto(s["foto"])}"><div class="sombra" style="height:{620 if fim else 240}px"></div>
+<div class="in" style="top:150px;color:#fff"><h1 style="font-size:{s.get("tamanho", 96)}px">{e(s["titulo"])}</h1>
+<p style="font-size:40px;line-height:1.35;font-weight:500;margin-top:28px">{e(s.get("sub"))}</p></div>{logo(True, top=70)}{fim}{pe(i, n, "#fff")}'''
+    elif t == "cor":
+        fundo, texto = s["fundo"], s["texto"]
+        li = "".join(f'''<div style="display:flex;gap:36px;align-items:baseline;padding:38px 0;border-top:3px solid {texto}40">
+{f'<span style="font:800 72px/1 Sora;min-width:60px">{k}</span>' if s.get("passos") else ""}<div><div style="font:700 48px/1.2 Sora;letter-spacing:-.02em">{e(x)}</div><p style="font-size:38px;line-height:1.36;margin-top:12px">{e(y)}</p></div></div>''' for k, (x, y) in enumerate(s["itens"], 1))
+        b = f'''<div style="position:absolute;inset:0;background:{fundo}"></div><div class="in" style="top:150px;color:{texto}">
+<h1 style="font-size:88px;margin-bottom:60px">{e(s["titulo"])}</h1>{li}</div>{logo(s.get("logo_claro", False), top=70)}{pe(i, n, texto)}'''
     else:
         raise ValueError(t)
     return f'<div class="s">{b}</div>'

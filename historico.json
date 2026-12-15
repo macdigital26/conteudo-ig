@@ -252,6 +252,11 @@
       "data": "2026-12-17",
       "tipo": "story-venda",
       "tema": "Tens um stand? Eu trato dos teus anúncios"
+    },
+    {
+      "data": "2026-12-18",
+      "tipo": "venda",
+      "tema": "Tu vendes carros. Eu trato dos anúncios."
     }
   ],
   "notas": [
@@ -311,6 +316,10 @@
     {
       "foto": "estrada-nascer-do-sol",
       "onde": "story 2026-12-20"
+    },
+    {
+      "foto": "stand-anoitecer",
+      "onde": "venda 2026-12-18"
     }
   ]
 }
