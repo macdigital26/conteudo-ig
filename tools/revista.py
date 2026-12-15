@@ -10,6 +10,7 @@ O JSON tem "saida" (prefixo dos slides 1080x1350) e "slides"; cada slide tem "t"
   trio        titulo, fotos [[foto, legenda]], sub
   foto_num    foto, n, nome, linha, cta, escuro
 "story" (opcional) é uma story 1080x1920: {"ficheiro", "foto", "titulo", "sub", "botao", "placa" ou "fotos", "credito" e "pos" opcionais}.
+Story de venda (fundo coral): {"ficheiro", "venda": true, "titulo", "itens", "botao"}.
 Pode haver só "story", sem slides.
 Nos títulos, \\n muda de linha. Fotos em assets/fotos/.
 """
@@ -117,7 +118,16 @@ def slide(s, i, n):
     return f'<div class="s">{b}</div>'
 
 
+def story_venda(s):
+    it = "".join(f'<div style="font-size:46px;line-height:1.3;font-weight:500;padding:34px 0;border-top:3px solid #1A0707">{e(x)}</div>' for x in s["itens"])
+    return f'''<div class="s st" style="background:#FF5252;color:#1A0707">{logo(top=190)}
+<div class="in" style="top:330px"><h1 style="font-size:{s.get("tamanho", 124)}px">{e(s["titulo"])}</h1><div style="margin-top:80px">{it}</div>
+<span class="btn" style="background:#1A0707;color:#fff;font-size:50px;padding:36px 52px;margin-top:50px">{e(s["botao"])}</span></div></div>'''
+
+
 def story(s):
+    if s.get("venda"):
+        return story_venda(s)
     if s.get("fotos"):
         fx = "".join(f'''<div style="position:relative;height:300px;overflow:hidden;margin-top:10px"><img style="position:absolute;width:1080px;top:{y}px" src="{foto(f)}">
 <span class="k">{k}</span></div>''' for k, (f, y) in enumerate(s["fotos"], 1))
