@@ -1,9 +1,10 @@
 {
  "story": {
   "ficheiro": "stories/2026-12-18-b.jpg",
+  "tamanho": 80,
   "foto": "aldeia-inverno-laranja",
   "placa": "INVERNO",
-  "titulo": "O frio rouba autonomia\naos elétricos.",
+  "titulo": "O frio tira autonomia\na um elétrico.",
   "sub": "Em testes do Green NCAP, um modelo\nperdeu 16% e outro 33% de autonomia.",
   "botao": "Explica isto a quem compra",
   "credito": "Fonte: Green NCAP, via DECO PROteste. Imagem criada com IA.",

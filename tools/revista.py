@@ -126,7 +126,7 @@ def story(s):
     else:
         cred = f'<div class="sombra" style="height:420px"></div><p class="in" style="bottom:200px;color:#fff;font-size:26px;font-weight:500">{e(s["credito"])}</p>' if s.get("credito") else ""
         corpo = f'<img class="bg" style="top:860px;height:1060px;object-position:{s.get("pos", "bottom")}" src="{foto(s["foto"])}">{cred}'
-        topo = f'{placa(s["placa"])}<h1 style="font-size:88px;margin-top:38px">{e(s["titulo"])}</h1><p style="font-size:40px;font-weight:500;margin-top:26px">{e(s["sub"])}</p><span class="btn" style="margin-top:38px">{e(s["botao"])}</span>'
+        topo = f'{placa(s["placa"])}<h1 style="font-size:{s.get("tamanho", 88)}px;margin-top:38px">{e(s["titulo"])}</h1><p style="font-size:40px;font-weight:500;margin-top:26px">{e(s["sub"])}</p><span class="btn" style="margin-top:38px">{e(s["botao"])}</span>'
     return f'<div class="s st"><div class="in" style="top:{270 if s.get("fotos") else 235}px">{topo}</div>{logo(top=160)}{corpo}</div>'
 
 
