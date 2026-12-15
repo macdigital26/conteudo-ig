@@ -1,0 +1,18 @@
+{
+  "semana": "2026-12-21",
+  "estado": "pendente",
+  "hora_publicacao": "12:20 Europe/Lisbon",
+  "nota": "Criado em 2026-12-15 só com a story de boas festas. A preparação de sexta completa o resto sem apagar esta entrada. Em 2026-12-25 sai só esta story.",
+  "stories": [],
+  "stories_extra": [
+    {
+      "data": "2026-12-25",
+      "ficheiro": "stories/2026-12-25-festas.jpg",
+      "tema": "Feliz Natal",
+      "aprovado_pelo_diogo": false
+    }
+  ],
+  "carrosseis": [],
+  "reels": [],
+  "registo": []
+}

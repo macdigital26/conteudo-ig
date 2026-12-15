@@ -1,0 +1,14 @@
+{
+ "story": {
+  "ficheiro": "stories/2027-01-01-festas.jpg",
+  "festas": true,
+  "foto": "ano-novo-rio",
+  "fundo": "#141826",
+  "titulo": "Feliz 2027.",
+  "sub": "Obrigado a quem esteve comigo este ano.\nQue o próximo te traga boas estradas.",
+  "assina": "Diogo Machado",
+  "tamanho": 150,
+  "chao": "#0B0809",
+  "fade": 110
+ }
+}

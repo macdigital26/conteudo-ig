@@ -66,6 +66,7 @@ Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual pró
 - **Curso (de 15 em 15 dias, à segunda)**, aprovado pelo Diogo em 2026-12-15: a story de venda dessa segunda promove o curso "Anúncios que vendem viaturas" (página macdigital.pt/promover). Começa a 2026-12-21 e repete a 2027-01-04, 2027-01-18, etc.; nas outras segundas sai a story de venda normal.
   - Dirigida a quem prefere fazer os próprios anúncios. Mostrar o endereço macdigital.pt/promover na imagem; só escrever "link na bio" depois de o Diogo confirmar que o link lá está.
   - Sem preço na story. Só afirmar o que a página diz na altura (ler `site/promover/index.html` do repositório macdigital-site). Não promover o outro curso nem misturar com o post de gestão.
+- **Natal e Ano Novo**: a 2026-12-25 e a 2027-01-01 sai só a story de boas festas (já está em `stories_extra` nos planos dessas semanas, ficheiro `-festas.jpg`). Nesses dois dias não há entrada em `stories`, nem outra story, nem carrossel. O post de venda dessas duas sextas passa para quarta (23/12 e 30/12), e a 24/12 e 31/12 não sai story de venda.
 - **Variar os estilos** (pedido do Diogo em 2026-12-15): não fixar o fundo escuro nem nenhum outro. Alternar fotografia grande, fundos claros, cores tiradas da própria foto e fundo escuro, sem repetir o mesmo estilo em dois posts ou duas stories novas seguidas. Nunca fundo coral.
 - `carrosseis_pendentes` funciona como `stories_extra_pendentes`: só passa para `carrosseis` depois do "aprovado" do Diogo.
 

@@ -141,7 +141,17 @@ def story_venda(s):
 <span class="btn" style="font-size:50px;padding:36px 52px;margin-top:50px">{e(s["botao"])}</span></div></div>'''
 
 
+def story_festas(s):
+    return f'''<div class="s st" style="background:{s["fundo"]};color:#fff">
+<img class="bg" style="top:{s.get("topo", 480)}px;height:1350px;-webkit-mask-image:linear-gradient(transparent,#000 {s.get("fade", 130)}px)" src="{foto(s["foto"])}">
+<div style="position:absolute;left:0;right:0;bottom:0;height:{1920 - s.get("topo", 480) - 1349 + 130}px;background:linear-gradient(transparent,{s["chao"]} 130px)"></div>{logo(True, top=120)}
+<div class="in" style="top:205px"><h1 style="font-size:{s.get("tamanho", 150)}px">{e(s["titulo"])}</h1><p style="font-size:44px;line-height:1.35;font-weight:500;margin-top:30px">{e(s["sub"])}</p></div>
+<div class="in" style="top:1752px"><p style="font:700 42px Sora">{e(s["assina"])}</p><p style="font-size:24px;margin-top:16px;opacity:.85">Imagem criada com IA.</p></div></div>'''
+
+
 def story(s):
+    if s.get("festas"):
+        return story_festas(s)
     if s.get("venda"):
         return story_venda(s)
     if s.get("fotos"):

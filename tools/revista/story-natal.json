@@ -1,0 +1,14 @@
+{
+ "story": {
+  "ficheiro": "stories/2026-12-25-festas.jpg",
+  "festas": true,
+  "foto": "natal-carro-arvore",
+  "fundo": "#2A4A90",
+  "titulo": "Feliz Natal.",
+  "sub": "Boas festas para ti, para a tua família\ne para a equipa do teu stand.",
+  "assina": "Diogo Machado",
+  "tamanho": 150,
+  "chao": "#17131C",
+  "fade": 110
+ }
+}
