@@ -100,39 +100,6 @@
       "legenda": "\"Mais um vendido pelos teus anúncios.\"\n\nUm Cupra, um Peugeot 308, um Seat Leon, um Renault Clio, um Toyota Aygo. Mensagens reais de stands com quem trabalho (nomes, matrículas e contactos tapados).\n\nQuando um stand me diz que vendeu, pergunto sempre: foi pelos anúncios? Nem todos são. Mas assim sei o que está a funcionar e onde mexer.\n\nCada carro tem o seu anúncio. Quando vende, sai e entra o próximo.\n\nQueres que o teu stand seja o próximo a mandar uma mensagem destas? Comenta STAND ou envia-me mensagem.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
     },
     {
-      "data": "2026-12-16",
-      "linha": "noticia",
-      "origem": "tools/revista/noticia-iuc-2027.json",
-      "aprovado_pelo_diogo": true,
-      "imagens": [
-        "2026-12/noticia-iuc-2027-1.jpg",
-        "2026-12/noticia-iuc-2027-2.jpg",
-        "2026-12/noticia-iuc-2027-3.jpg",
-        "2026-12/noticia-iuc-2027-4.jpg"
-      ],
-      "alt": "Carrossel: novas datas de pagamento do IUC em 2027 e 2028",
-      "legenda": "O IUC vai deixar de ser pago no mês da matrícula.\n\nA partir de 1 de janeiro de 2027 passa a ter datas fixas, iguais para toda a gente.\n\nEm 2027:\n• Até 500 €: paga-se em outubro\n• Acima de 500 €: julho e outubro (ou tudo em julho)\n\nA partir de 2028:\n• Até 100 €: abril\n• De 100 € a 500 €: abril e outubro\n• Acima de 500 €: abril, julho e outubro\n\nSe tens um stand, prepara a resposta: quem vem ver um carro vai perguntar. E se escreves o mês do IUC nos anúncios, revê esses textos antes de janeiro.\n\nGuarda este post para teres as datas à mão.\n\nFonte: Decreto-Lei n.º 161/2026. Informação geral, confirma o teu caso com o contabilista.\nImagem ilustrativa criada com IA.\n\n#iuc #iuc2027 #standautomovel #carrosusados #automovel #portugal",
-      "fontes": [
-        "https://www.rtp.pt/noticias/economia/publicado-em-dr-diploma-que-preve-liquidacao-do-iuc-em-datas-fixas_n1757603",
-        "https://observador.pt/2026/08/04/novo-modelo-do-iuc-a-partir-de-2028-imposto-deixa-de-ser-pago-no-aniversario-da-matricula-e-passa-a-ter-datas-fixas/",
-        "https://www.doutorfinancas.pt/impostos/iuc-saiba-quando-tera-de-pagar-o-imposto-em-2027-e-2028/"
-      ]
-    },
-    {
-      "data": "2026-12-19",
-      "linha": "visual",
-      "origem": "tools/revista/visual-qual-saia-primeiro.json",
-      "aprovado_pelo_diogo": true,
-      "imagens": [
-        "2026-12/visual-qual-saia-primeiro-1.jpg",
-        "2026-12/visual-qual-saia-primeiro-2.jpg",
-        "2026-12/visual-qual-saia-primeiro-3.jpg",
-        "2026-12/visual-qual-saia-primeiro-4.jpg"
-      ],
-      "alt": "Carrossel: citadino a gasolina, carrinha a gasóleo ou SUV elétrico, qual saía primeiro do stand",
-      "legenda": "Três carros acabados de chegar ao stand. Qual saía primeiro?\n\n1. Citadino a gasolina\n2. Carrinha a gasóleo\n3. SUV elétrico\n\nComenta 1, 2 ou 3 e diz de que zona és. Aposto que a resposta muda de terra para terra.\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #carroseletricos #vendercarros #automovel #portugal"
-    },
-    {
       "data": "2026-12-18",
       "linha": "venda",
       "origem": "tools/revista/venda-eu-trato-dos-anuncios.json",
@@ -147,7 +114,24 @@
       "legenda": "Tu vendes carros. Eu trato dos anúncios.\n\nO que faço pelo teu stand:\n• Edito as fotos e os vídeos de cada carro\n• Crio e publico um anúncio para cada um, no Facebook e no Instagram\n• Acompanho o anúncio até o carro vender\n\nPara começar, não precisas de decidir nada. Analiso o teu negócio e sugiro-te uma estratégia. Essa análise ofereço eu.\n\nEnvia-me ANÁLISE por mensagem, ou fala comigo no WhatsApp: 968 409 344.\n\nImagem ilustrativa criada com IA.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
     }
   ],
-  "reels": [],
+  "reels": [
+    {
+      "data": "2026-12-16",
+      "video": "reels/2026-12-16-iuc.mp4",
+      "legenda": "O IUC vai deixar de ser pago no mês da matrícula.\n\nA partir de 1 de janeiro de 2027 passa a ter datas fixas, iguais para toda a gente.\n\nEm 2027:\n• Até 500 €: paga-se em outubro\n• Acima de 500 €: julho e outubro (ou tudo em julho)\n\nA partir de 2028:\n• Até 100 €: abril\n• De 100 € a 500 €: abril e outubro\n• Acima de 500 €: abril, julho e outubro\n\nSe tens um stand, prepara a resposta: quem vem ver um carro vai perguntar. E se escreves o mês do IUC nos anúncios, revê esses textos antes de janeiro.\n\nGuarda este post para teres as datas à mão.\n\nFonte: Decreto-Lei n.º 161/2026. Informação geral, confirma o teu caso com o contabilista.\nImagem ilustrativa criada com IA.\n\n#iuc #iuc2027 #standautomovel #carrosusados #automovel #portugal",
+      "tema": "Carrossel: novas datas de pagamento do IUC em 2027 e 2028",
+      "substitui_carrossel": "tools/revista/noticia-iuc-2027.json",
+      "aprovado_pelo_diogo": true
+    },
+    {
+      "data": "2026-12-19",
+      "video": "reels/2026-12-19-carros.mp4",
+      "legenda": "Três carros acabados de chegar ao stand. Qual saía primeiro?\n\n1. Citadino a gasolina\n2. Carrinha a gasóleo\n3. SUV elétrico\n\nComenta 1, 2 ou 3 e diz de que zona és. Aposto que a resposta muda de terra para terra.\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #carroseletricos #vendercarros #automovel #portugal",
+      "tema": "Carrossel: citadino a gasolina, carrinha a gasóleo ou SUV elétrico, qual saía primeiro do stand",
+      "substitui_carrossel": "tools/revista/visual-qual-saia-primeiro.json",
+      "aprovado_pelo_diogo": true
+    }
+  ],
   "registo": [
     {
       "data": "2026-12-14",
@@ -217,7 +201,7 @@
     },
     {
       "data": "2026-12-18",
-      "ficheiro": "stories/2026-12-18-c.jpg",
+      "ficheiro": "stories/2026-12-18-c.mp4",
       "tema": "Venda: já fizeste anúncios e não resultou? (com a cara do Diogo)",
       "aprovado_pelo_diogo": true
     },

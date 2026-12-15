@@ -1,0 +1,68 @@
+{
+ "saida": "2027-01/noticia-iuc-em-vigor",
+ "slides": [
+  {
+   "t": "capa_foto",
+   "foto": "hatch-vermelho",
+   "placa": "IUC 2027",
+   "titulo": "O mês da matrícula\ndeixa de contar.",
+   "sub": "As novas datas do IUC\njá estão em vigor."
+  },
+  {
+   "t": "calendario",
+   "placa": "2027",
+   "titulo": "Este ano,\npaga-se em outubro.",
+   "meses": {
+    "7": "+ 500 €",
+    "10": "todos"
+   },
+   "linhas": [
+    [
+     "IUC até 500 €",
+     "outubro"
+    ],
+    [
+     "IUC acima de 500 €",
+     "julho e outubro"
+    ]
+   ],
+   "nota": "Acima de 500 €, também podes pagar tudo em julho."
+  },
+  {
+   "t": "calendario",
+   "placa": "2028",
+   "titulo": "Em 2028, abril passa\na ser o mês do IUC.",
+   "meses": {
+    "4": "todos",
+    "7": "+ 500 €",
+    "10": "+ 100 €"
+   },
+   "linhas": [
+    [
+     "IUC até 100 €",
+     "abril"
+    ],
+    [
+     "De 100 € a 500 €",
+     "abril e outubro"
+    ],
+    [
+     "Acima de 500 €",
+     "abril, julho e outubro"
+    ]
+   ],
+   "nota": "Quem preferir pode pagar tudo de uma vez em abril."
+  },
+  {
+   "t": "texto",
+   "placa": "STAND",
+   "titulo": "O que muda\nno teu stand",
+   "itens": [
+    "Quem vem ver um carro vai perguntar quando paga o IUC. Tem a resposta pronta.",
+    "Se escreves o mês do IUC nos anúncios, revê já esses textos.",
+    "Para os carros que tens em stock, fala já com o teu contabilista sobre as novas datas."
+   ],
+   "fonte": "Fonte: Decreto-Lei n.º 161/2026, de 4 de agosto.\nInformação geral, não substitui o teu contabilista."
+  }
+ ]
+}

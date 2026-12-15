@@ -1,0 +1,31 @@
+{
+  "semana": "2027-01-04",
+  "estado": "pendente",
+  "hora_publicacao": "12:20 Europe/Lisbon",
+  "nota": "Criado em 2026-12-15 só com o carrossel do IUC, que ocupa o lugar da notícia de segunda (o Diogo aprovou a data; texto atualizado para janeiro, mostrar-lho). A preparação completa o resto.",
+  "stories": [],
+  "stories_extra": [],
+  "carrosseis": [
+    {
+      "data": "2027-01-04",
+      "linha": "noticia",
+      "origem": "tools/revista/noticia-iuc-em-vigor.json",
+      "aprovado_pelo_diogo": false,
+      "imagens": [
+        "2027-01/noticia-iuc-em-vigor-1.jpg",
+        "2027-01/noticia-iuc-em-vigor-2.jpg",
+        "2027-01/noticia-iuc-em-vigor-3.jpg",
+        "2027-01/noticia-iuc-em-vigor-4.jpg"
+      ],
+      "alt": "Carrossel: novas datas de pagamento do IUC em 2027 e 2028",
+      "legenda": "O IUC já não se paga no mês da matrícula.\n\nDesde 1 de janeiro, tem datas fixas, iguais para toda a gente.\n\nEm 2027:\n• Até 500 €: paga-se em outubro\n• Acima de 500 €: julho e outubro (ou tudo em julho)\n\nA partir de 2028:\n• Até 100 €: abril\n• De 100 € a 500 €: abril e outubro\n• Acima de 500 €: abril, julho e outubro\n\nSe tens um stand, prepara a resposta: quem vem ver um carro vai perguntar. E se escreves o mês do IUC nos anúncios, revê já esses textos.\n\nGuarda este post para teres as datas à mão.\n\nFonte: Decreto-Lei n.º 161/2026. Informação geral, confirma o teu caso com o contabilista.\nImagem ilustrativa criada com IA.\n\n#iuc #iuc2027 #standautomovel #carrosusados #automovel #portugal",
+      "fontes": [
+        "https://www.rtp.pt/noticias/economia/publicado-em-dr-diploma-que-preve-liquidacao-do-iuc-em-datas-fixas_n1757603",
+        "https://observador.pt/2026/08/04/novo-modelo-do-iuc-a-partir-de-2028-imposto-deixa-de-ser-pago-no-aniversario-da-matricula-e-passa-a-ter-datas-fixas/",
+        "https://www.doutorfinancas.pt/impostos/iuc-saiba-quando-tera-de-pagar-o-imposto-em-2027-e-2028/"
+      ]
+    }
+  ],
+  "reels": [],
+  "registo": []
+}
