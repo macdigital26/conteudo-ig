@@ -44,7 +44,7 @@ No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
 - **Reel de 15 em 15 dias**: na sexta de preparação manda-se ao Diogo um guião de 30–45 s (3–4 frases). Ele grava e põe o vídeo em `MACDIGITAL_CONTEUDO\videos`; legendas e corte com o AI Producer (OpusClip), e o Reel entra no plano da semana seguinte para aprovação. Publicação no Instagram com `create_video_post` e no Facebook com `create_reel`, a partir de um link público do vídeo.
 - Nos dias de carrossel, a story desse dia é o "Novo post".
 
-## Linha nova: notícias e carros (a partir da semana de 2026-12-21)
+## Linha nova: notícias e carros (desde 2026-12-16)
 
 Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual próprio: fundo claro, fotografia grande, placa de matrícula como etiqueta do tema. Gera-se com `tools/revista.py`.
 

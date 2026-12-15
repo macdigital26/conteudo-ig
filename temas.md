@@ -43,13 +43,13 @@ Só números confirmados pelo Diogo ou calculados a partir de dados reais. Nunca
 
 ## Notícias do setor (segunda)
 Confirmar sempre os dados antes de usar: estes pontos são de dezembro de 2026.
-- IUC com datas fixas em 2027 e 2028 (preparado para 2026-12-21)
+- IUC com datas fixas em 2027 e 2028 (preparado para 2026-12-16)
 - Elétricos usados: a procura sobe mais do que a oferta (Standvirtual)
 - Quota dos elétricos nas matrículas novas (ACAP)
 - Apoios à compra de elétricos em 2027: só quando as regras estiverem publicadas
 
 ## Post visual de carro (sábado)
-- Qual saía primeiro do teu stand? (preparado para 2026-12-26)
+- Qual saía primeiro do teu stand? (preparado para 2026-12-19)
 - Mesma foto, duas luzes: qual te fazia parar?
 - Elétrico, híbrido ou gasóleo para 100 km por dia?
 - Que cor se vende mais depressa na tua zona?
