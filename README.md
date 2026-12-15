@@ -16,6 +16,8 @@ Os prints originais ficam no Google Drive do Diogo, na pasta **Prints wa prova s
 | `AAAA-MM/` | Slides dos carrosséis (JPEG 1080×1350) |
 | `stories/` | Stories (HTML de origem + JPEG 1080×1920), um por dia, nome `AAAA-MM-DD` |
 | `plano/semana-AAAA-MM-DD.json` | Plano de cada semana (segunda a domingo): stories, carrosséis, estado e registo |
+| `tools/revista.py` + `tools/revista/*.json` | Gera os posts de notícia e os posts visuais de carros, mais a story de cada um (`python3 tools/revista.py tools/revista/<nome>.json`) |
+| `assets/fotos/` | Fotos de carros criadas com IA (1440×1800), sem marcas nem matrículas |
 | `historico.json` | Tudo o que já saiu: prints usados e temas usados, para não repetir |
 | `temas.md` | Banco de temas por dia da semana |
 | `tools/stories.py` | Gera e renderiza as stories de um plano |
@@ -42,12 +44,24 @@ No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
 - **Reel de 15 em 15 dias**: na sexta de preparação manda-se ao Diogo um guião de 30–45 s (3–4 frases). Ele grava e põe o vídeo em `MACDIGITAL_CONTEUDO\videos`; legendas e corte com o AI Producer (OpusClip), e o Reel entra no plano da semana seguinte para aprovação. Publicação no Instagram com `create_video_post` e no Facebook com `create_reel`, a partir de um link público do vídeo.
 - Nos dias de carrossel, a story desse dia é o "Novo post".
 
+## Linha nova: notícias e carros (a partir da semana de 2026-12-21)
+
+Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual próprio: fundo claro, fotografia grande, placa de matrícula como etiqueta do tema. Gera-se com `tools/revista.py`.
+
+- **Segunda · Notícia do setor** (3–4 slides): leis, IUC/ISV, apoios, elétricos, inspeções, mercado. O último slide diz sempre o que isso muda para um stand.
+  - Cada facto é confirmado em pelo menos duas fontes fiáveis e recentes; os links ficam em `fontes` no plano e a fonte principal aparece no post. Medidas só propostas ou por regulamentar não se apresentam como certas.
+  - Se não houver novidade relevante nessa semana, sai um tema explicativo sobre carros (ex.: autonomia no inverno, o que ver num elétrico usado). Nunca se enche com notícia fraca.
+- **Sábado · Post visual de carro** (2–4 slides): foto grande, pouco texto, uma pergunta ou comparação que dê vontade de comentar.
+- **Duas stories por dia, no mínimo**: a da rotação semanal (`stories`) e uma da linha nova (`stories_extra`, ficheiro `stories/AAAA-MM-DD-b.jpg`, fundo claro, com foto de carro sempre que fizer sentido). Segunda e sábado a extra chama para o post do dia; nos outros dias: curiosidade, verdade ou mito sobre carros, elétricos, pergunta, dica para quem compra.
+- **Fotos**: criadas com IA no Canva (`generate-image`, 4:5), com carros genéricos, sem logótipos, matrículas nem pessoas, e espaço livre em cima. Não usar fotos dos carros dos clientes. A legenda diz sempre "Imagem ilustrativa criada com IA." Variar as fotos: a mesma não é capa duas vezes em 8 semanas.
+  - O ambiente não descarrega ficheiros do Canva: num design 1080×1350, abrir uma transação, criar 9 páginas por foto com a imagem a 3240×4050 deslocada em grelha 3×3, pedir as miniaturas dessas páginas com `read-design` (480×600, ficam gravadas em tool-results), juntá-las em 1440×1800 e cancelar a transação.
+
 ## Regras para não cansar quem segue
 
 - Nenhum print é usado duas vezes (ver `historico.json` → `prints_usados`). A pasta do Drive pode ter duplicados: ignorar ficheiros com o mesmo nome ou a mesma imagem, e comparar com os recortes de `provas-publicadas/` as entradas de `prints_usados` sem nome de ficheiro. Em `prints_usados` regista-se sempre o nome exato do ficheiro do Drive.
 - Nenhum tema de dica, pergunta ou bastidores se repete antes de 8 semanas.
 - Linguagem da marca: PT-PT, natural, frases curtas, tratamento por "tu". Sem números inventados, sem promessas de resultados.
-- **Nunca publicar valores**: nem preços do serviço, nem avenças, nem orçamentos ou investimento em anúncios (€ por dia, € por mês, IVA, etc.). Os valores são dados pelo Diogo a cada pessoa, depois de falar com ela. Isto vale para stories, carrosséis, legendas, Reels e guiões.
+- **Nunca publicar valores**: nem preços do serviço, nem avenças, nem orçamentos ou investimento em anúncios (€ por dia, € por mês, IVA, etc.). **Exceção** (autorizada pelo Diogo em 2026-12-15): valores públicos, como escalões de impostos, apoios do Estado ou preços oficiais, nos posts e stories de notícias. Os valores são dados pelo Diogo a cada pessoa, depois de falar com ela. Isto vale para stories, carrosséis, legendas, Reels e guiões.
 - Sem stickers: as stories publicadas pela API não suportam sondagens nem links.
 - Nada de informação interna no conteúdo publicado (stories, carrosséis, capas de Reels): nem dia da semana, nem tipo de conteúdo (ex.: "Segunda · Resultado real", "Quinta · Prova", "Educativo"), nem notas do plano. O campo `tag` das stories é só para o plano e não aparece na imagem. Nos carrosséis só pode haver a numeração do slide (ex.: "1/5").
 
@@ -55,7 +69,7 @@ No dia em que sai um carrossel, a story desse dia passa a ser o "Novo post".
 
 1. **Sexta de manhã (tarefa agendada "Preparação semanal de conteúdo")**: escolhe os temas, prepara e tapa os prints, escreve o plano da semana seguinte com `"estado": "pendente"`, renderiza com `python3 tools/stories.py plano/semana-AAAA-MM-DD.json`, faz commit e push, e envia as imagens ao Diogo para aprovação.
 2. **O Diogo aprova** nessa conversa, ou pede alterações. Só depois do "aprovado" o plano passa a `"estado": "aprovado"` (commit e push).
-3. **Todos os dias (tarefa agendada "Publicação diária Instagram e Facebook")**: se o plano da semana estiver aprovado, publica a story do dia e os carrosséis do dia no Instagram e no Facebook, e regista os IDs em `registo` dentro do plano. Nunca publica duas vezes a mesma coisa.
+3. **Todos os dias (tarefa agendada "Publicação diária Instagram e Facebook")**: se o plano da semana estiver aprovado, publica as stories do dia (`stories` e `stories_extra`) e os carrosséis do dia no Instagram e no Facebook, e regista os IDs em `registo` dentro do plano. Nunca publica duas vezes a mesma coisa.
 
 ## Publicação (Windsor.ai)
 

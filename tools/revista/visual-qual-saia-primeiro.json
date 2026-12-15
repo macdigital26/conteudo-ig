@@ -1,0 +1,8 @@
+{"saida": "2026-12/visual-qual-saia-primeiro",
+ "slides": [
+  {"t": "trio", "titulo": "Qual saía primeiro\ndo teu stand?", "fotos": [["citadino-amarelo", -550], ["carrinha-azul", -660], ["suv-eletrico-branco", -510]]},
+  {"t": "foto_num", "foto": "citadino-amarelo", "n": 1, "nome": "Citadino\na gasolina", "linha": "Pequeno, simples e fácil\nde estacionar."},
+  {"t": "foto_num", "foto": "carrinha-azul", "n": 2, "nome": "Carrinha\na gasóleo", "linha": "Mala grande e muitos\nquilómetros pela frente.", "escuro": true},
+  {"t": "foto_num", "foto": "suv-eletrico-branco", "n": 3, "nome": "SUV\nelétrico", "linha": "Carrega em casa e cada vez\nmais gente pergunta por ele.", "escuro": true, "cta": "Comenta 1, 2 ou 3"}
+ ],
+ "story": {"ficheiro": "stories/2026-12-26-b.jpg", "titulo": "Qual saía primeiro\ndo teu stand?", "fotos": [["citadino-amarelo", -550], ["carrinha-azul", -660], ["suv-eletrico-branco", -510]], "botao": "Responde 1, 2 ou 3"}}

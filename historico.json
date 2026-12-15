@@ -222,6 +222,16 @@
       "data": "2026-12-20",
       "tipo": "resumo",
       "tema": "Resumo semana 14 dez"
+    },
+    {
+      "data": "2026-12-21",
+      "tipo": "noticia",
+      "tema": "IUC com datas fixas em 2027 e 2028"
+    },
+    {
+      "data": "2026-12-26",
+      "tipo": "visual",
+      "tema": "Qual saía primeiro do teu stand?"
     }
   ],
   "notas": [
@@ -252,5 +262,23 @@
       "motivo": "não é de um stand (site, vouchers, laser) e fala de falta de contactos"
     }
   ],
-  "videos_usados": []
+  "videos_usados": [],
+  "fotos_ia_usadas": [
+    {
+      "foto": "hatch-vermelho",
+      "onde": "notícia 2026-12-21"
+    },
+    {
+      "foto": "citadino-amarelo",
+      "onde": "visual 2026-12-26"
+    },
+    {
+      "foto": "carrinha-azul",
+      "onde": "visual 2026-12-26"
+    },
+    {
+      "foto": "suv-eletrico-branco",
+      "onde": "visual 2026-12-26"
+    }
+  ]
 }

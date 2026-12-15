@@ -1,0 +1,56 @@
+{
+  "semana": "2026-12-21",
+  "estado": "pendente",
+  "hora_publicacao": "12:20 Europe/Lisbon",
+  "nota": "Criado em 2026-12-15 só com a linha nova (notícia + visual). A preparação de sexta completa o resto sem apagar estas entradas.",
+  "stories": [],
+  "stories_extra": [
+    {
+      "data": "2026-12-21",
+      "ficheiro": "stories/2026-12-21-b.jpg",
+      "tema": "IUC 2027"
+    },
+    {
+      "data": "2026-12-26",
+      "ficheiro": "stories/2026-12-26-b.jpg",
+      "tema": "Qual saía primeiro do teu stand?"
+    }
+  ],
+  "carrosseis": [
+    {
+      "data": "2026-12-21",
+      "linha": "noticia",
+      "origem": "tools/revista/noticia-iuc-2027.json",
+      "aprovado_pelo_diogo": false,
+      "imagens": [
+        "2026-12/noticia-iuc-2027-1.jpg",
+        "2026-12/noticia-iuc-2027-2.jpg",
+        "2026-12/noticia-iuc-2027-3.jpg",
+        "2026-12/noticia-iuc-2027-4.jpg"
+      ],
+      "alt": "Carrossel: novas datas de pagamento do IUC em 2027 e 2028",
+      "legenda": "O IUC vai deixar de ser pago no mês da matrícula.\n\nA partir de 1 de janeiro de 2027 passa a ter datas fixas, iguais para toda a gente.\n\nEm 2027:\n• Até 500 €: paga-se em outubro\n• Acima de 500 €: julho e outubro (ou tudo em julho)\n\nA partir de 2028:\n• Até 100 €: abril\n• De 100 € a 500 €: abril e outubro\n• Acima de 500 €: abril, julho e outubro\n\nSe tens um stand, prepara a resposta: quem vem ver um carro vai perguntar. E se escreves o mês do IUC nos anúncios, revê esses textos antes de janeiro.\n\nGuarda este post para teres as datas à mão.\n\nFonte: Decreto-Lei n.º 161/2026. Informação geral, confirma o teu caso com o contabilista.\nImagem ilustrativa criada com IA.\n\n#iuc #iuc2027 #standautomovel #carrosusados #automovel #portugal",
+      "fontes": [
+        "https://www.rtp.pt/noticias/economia/publicado-em-dr-diploma-que-preve-liquidacao-do-iuc-em-datas-fixas_n1757603",
+        "https://observador.pt/2026/08/04/novo-modelo-do-iuc-a-partir-de-2028-imposto-deixa-de-ser-pago-no-aniversario-da-matricula-e-passa-a-ter-datas-fixas/",
+        "https://www.doutorfinancas.pt/impostos/iuc-saiba-quando-tera-de-pagar-o-imposto-em-2027-e-2028/"
+      ]
+    },
+    {
+      "data": "2026-12-26",
+      "linha": "visual",
+      "origem": "tools/revista/visual-qual-saia-primeiro.json",
+      "aprovado_pelo_diogo": false,
+      "imagens": [
+        "2026-12/visual-qual-saia-primeiro-1.jpg",
+        "2026-12/visual-qual-saia-primeiro-2.jpg",
+        "2026-12/visual-qual-saia-primeiro-3.jpg",
+        "2026-12/visual-qual-saia-primeiro-4.jpg"
+      ],
+      "alt": "Carrossel: citadino a gasolina, carrinha a gasóleo ou SUV elétrico, qual saía primeiro do stand",
+      "legenda": "Três carros acabados de chegar ao stand. Qual saía primeiro?\n\n1. Citadino a gasolina\n2. Carrinha a gasóleo\n3. SUV elétrico\n\nComenta 1, 2 ou 3 e diz de que zona és. Aposto que a resposta muda de terra para terra.\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #carroseletricos #vendercarros #automovel #portugal"
+    }
+  ],
+  "reels": [],
+  "registo": []
+}
