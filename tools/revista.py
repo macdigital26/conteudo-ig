@@ -149,7 +149,15 @@ def story_festas(s):
 <div class="in" style="top:1752px"><p style="font:700 42px Sora">{e(s["assina"])}</p><p style="font-size:24px;margin-top:16px;opacity:.85">Imagem criada com IA.</p></div></div>'''
 
 
+def story_cara(s):
+    return f'''<div class="s st" style="background:{s["fundo"]};color:#1D2126"><img class="bg" style="top:570px;height:1350px;-webkit-mask-image:linear-gradient(transparent,#000 140px)" src="{foto(s["foto"])}">{logo(top=130)}
+<div class="in" style="top:230px"><h1 style="font-size:104px">{e(s["titulo"])}</h1><p style="font-size:42px;line-height:1.35;font-weight:500;margin-top:26px">{e(s["sub"])}</p></div>
+<div class="in" style="top:1590px"><span class="btn" style="font-size:46px">{e(s["botao"])}</span></div><div class="sombra" style="height:170px"></div><p class="in" style="bottom:44px;color:#fff;font-size:26px;font-weight:500">Imagem criada com IA.</p></div>'''
+
+
 def story(s):
+    if s.get("cara"):
+        return story_cara(s)
     if s.get("festas"):
         return story_festas(s)
     if s.get("venda"):
