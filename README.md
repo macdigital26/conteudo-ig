@@ -58,7 +58,7 @@ Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual pró
 
 - **Aprovação**: `stories_extra_pendentes` são stories ainda por aprovar, que a publicação diária ignora. Só depois do "aprovado" do Diogo passam para `stories_extra`.
 
-- **Stories de venda (segunda e quinta)**, pedidas pelo Diogo em 2026-12-15: uma terceira story nesses dias, **além** das 7 de `stories` e das 7 extra (16 por semana). Entram também em `stories_extra`, ficheiro `stories/AAAA-MM-DD-c.jpg`, fundo coral (`"venda": true` em `tools/revista.py`, exemplo em `tools/revista/story-venda-2026-12-17.json`). Um só pedido por story ("Responde STAND"). Segunda: um problema do stand ou uma objeção. Quinta: a oferta, a seguir à prova social. Sem preços, sem promessas de vendas, sem urgência inventada e só com serviços confirmados pelo Diogo. Variar o ângulo todas as semanas.
+- **Stories de venda (segunda e quinta)**, pedidas pelo Diogo em 2026-12-15: uma terceira story nesses dias, **além** das 7 de `stories` e das 7 extra (16 por semana). Entram também em `stories_extra`, ficheiro `stories/AAAA-MM-DD-c.jpg`, nunca com fundo coral (o Diogo não gostou), coral só no botão (`"venda": true` em `tools/revista.py`, exemplo em `tools/revista/story-venda-2026-12-17.json`). Um só pedido por story ("Responde STAND"). Segunda: um problema do stand ou uma objeção. Quinta: a oferta, a seguir à prova social. Sem preços, sem promessas de vendas, sem urgência inventada e só com serviços confirmados pelo Diogo. Variar o ângulo todas as semanas.
 
 ## Regras para não cansar quem segue
 
