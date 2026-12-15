@@ -184,27 +184,28 @@
       "aprovado_pelo_diogo": true
     },
     {
-      "data": "2026-12-19",
-      "ficheiro": "stories/2026-12-19-b.jpg",
-      "tema": "Qual saía primeiro do teu stand?",
-      "aprovado_pelo_diogo": true
-    }
-  ],
-  "stories_extra_pendentes": [
-    {
       "data": "2026-12-17",
       "ficheiro": "stories/2026-12-17-b.jpg",
-      "tema": "A procura de elétricos usados subiu 59%."
+      "tema": "A procura de elétricos usados subiu 59%.",
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2026-12-18",
       "ficheiro": "stories/2026-12-18-b.jpg",
-      "tema": "O frio tira autonomia a um elétrico."
+      "tema": "O frio tira autonomia a um elétrico.",
+      "aprovado_pelo_diogo": true
+    },
+    {
+      "data": "2026-12-19",
+      "ficheiro": "stories/2026-12-19-b.jpg",
+      "tema": "Qual saía primeiro do teu stand?",
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2026-12-20",
       "ficheiro": "stories/2026-12-20-b.jpg",
-      "tema": "Fazes 100 km por dia. O que compravas?"
+      "tema": "Fazes 100 km por dia. O que compravas?",
+      "aprovado_pelo_diogo": true
     }
   ]
 }
