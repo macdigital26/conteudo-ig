@@ -257,6 +257,11 @@
       "data": "2026-12-18",
       "tipo": "venda",
       "tema": "Tu vendes carros. Eu trato dos anúncios."
+    },
+    {
+      "data": "2026-12-18",
+      "tipo": "story-venda",
+      "tema": "Já fizeste anúncios e não resultou?"
     }
   ],
   "notas": [
@@ -331,7 +336,7 @@
     },
     {
       "foto": "diogo-secretaria",
-      "onde": "story de venda 2026-12-28"
+      "onde": "story de venda 2026-12-18"
     }
   ]
 }

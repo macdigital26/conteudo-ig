@@ -72,7 +72,7 @@ Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual pró
   - **Referências**: retrato real `MAHd1qO-Fr4` e a única foto gerada em que ele se reconheceu, `MAHd1h-gGDk` (`assets/fotos/diogo-secretaria.jpg`). Passar as duas. Se houver fotos reais do Diogo no Drive, usá-las de preferência.
   - **O que resultou**: interior, luz suave de janela, de frente, roupa lisa, expressão calma. **O que ele rejeitou**: exterior com sol e de perfil.
   - Comparar cada foto com o retrato real antes de a propor e deitar fora as que não se parecem. Enviar-lhe cada foto nova na aprovação semanal e perguntar se se reconhece. Se nenhuma servir, fazer a peça sem a cara dele.
-  - Nunca encenar momentos que não aconteceram (clientes, entregas, stands com nome). Pôr sempre "Imagem criada com IA". Exemplo: `tools/revista/story-venda-2026-12-28.json` (`"cara": true`).
+  - Nunca encenar momentos que não aconteceram (clientes, entregas, stands com nome). Pôr sempre "Imagem criada com IA". Exemplo: `tools/revista/story-venda-2026-12-18.json` (`"cara": true`).
 - **Variar os estilos** (pedido do Diogo em 2026-12-15): não fixar o fundo escuro nem nenhum outro. Alternar fotografia grande, fundos claros, cores tiradas da própria foto e fundo escuro, sem repetir o mesmo estilo em dois posts ou duas stories novas seguidas. Nunca fundo coral.
 - `carrosseis_pendentes` funciona como `stories_extra_pendentes`: só passa para `carrosseis` depois do "aprovado" do Diogo.
 
