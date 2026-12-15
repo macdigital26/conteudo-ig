@@ -63,6 +63,9 @@ Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual pró
 - **Post de venda (sexta)**, além dos quatro carrosséis da semana: 3–4 slides. Roda quatro ângulos: a oferta, um problema do stand, uma objeção, o primeiro passo. Exemplo: `tools/revista/venda-eu-trato-dos-anuncios.json`.
   - **Serviço, confirmado pelo Diogo em 2026-12-15**: gestão de anúncios para stands; inclui edição de fotos e vídeos, criar e publicar o anúncio de cada carro e gerir o anúncio até o carro vender. Oferece uma análise do negócio e sugere uma estratégia.
   - **Contactos em teste**: mensagem no Instagram e WhatsApp 968 409 344. Nos posts de venda a palavra é ANÁLISE e nas stories de venda é STAND, para o Diogo perceber de onde vem cada contacto.
+- **Curso (de 15 em 15 dias, à segunda)**, aprovado pelo Diogo em 2026-12-15: a story de venda dessa segunda promove o curso "Anúncios que vendem viaturas" (página macdigital.pt/promover). Começa a 2026-12-21 e repete a 2027-01-04, 2027-01-18, etc.; nas outras segundas sai a story de venda normal.
+  - Dirigida a quem prefere fazer os próprios anúncios. Mostrar o endereço macdigital.pt/promover na imagem; só escrever "link na bio" depois de o Diogo confirmar que o link lá está.
+  - Sem preço na story. Só afirmar o que a página diz na altura (ler `site/promover/index.html` do repositório macdigital-site). Não promover o outro curso nem misturar com o post de gestão.
 - **Variar os estilos** (pedido do Diogo em 2026-12-15): não fixar o fundo escuro nem nenhum outro. Alternar fotografia grande, fundos claros, cores tiradas da própria foto e fundo escuro, sem repetir o mesmo estilo em dois posts ou duas stories novas seguidas. Nunca fundo coral.
 - `carrosseis_pendentes` funciona como `stories_extra_pendentes`: só passa para `carrosseis` depois do "aprovado" do Diogo.
 

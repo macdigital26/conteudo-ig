@@ -131,6 +131,20 @@
       ],
       "alt": "Carrossel: citadino a gasolina, carrinha a gasóleo ou SUV elétrico, qual saía primeiro do stand",
       "legenda": "Três carros acabados de chegar ao stand. Qual saía primeiro?\n\n1. Citadino a gasolina\n2. Carrinha a gasóleo\n3. SUV elétrico\n\nComenta 1, 2 ou 3 e diz de que zona és. Aposto que a resposta muda de terra para terra.\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #carroseletricos #vendercarros #automovel #portugal"
+    },
+    {
+      "data": "2026-12-18",
+      "linha": "venda",
+      "origem": "tools/revista/venda-eu-trato-dos-anuncios.json",
+      "aprovado_pelo_diogo": true,
+      "imagens": [
+        "2026-12/venda-eu-trato-dos-anuncios-1.jpg",
+        "2026-12/venda-eu-trato-dos-anuncios-2.jpg",
+        "2026-12/venda-eu-trato-dos-anuncios-3.jpg",
+        "2026-12/venda-eu-trato-dos-anuncios-4.jpg"
+      ],
+      "alt": "Carrossel: gestão de anúncios para stands, o que está incluído e como começar com uma análise oferecida",
+      "legenda": "Tu vendes carros. Eu trato dos anúncios.\n\nO que faço pelo teu stand:\n• Edito as fotos e os vídeos de cada carro\n• Crio e publico um anúncio para cada um, no Facebook e no Instagram\n• Acompanho o anúncio até o carro vender\n\nPara começar, não precisas de decidir nada. Analiso o teu negócio e sugiro-te uma estratégia. Essa análise ofereço eu.\n\nEnvia-me ANÁLISE por mensagem, ou fala comigo no WhatsApp: 968 409 344.\n\nImagem ilustrativa criada com IA.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
     }
   ],
   "reels": [],
@@ -212,22 +226,6 @@
       "ficheiro": "stories/2026-12-20-b.jpg",
       "tema": "Fazes 100 km por dia. O que compravas?",
       "aprovado_pelo_diogo": true
-    }
-  ],
-  "carrosseis_pendentes": [
-    {
-      "data": "2026-12-18",
-      "linha": "venda",
-      "origem": "tools/revista/venda-eu-trato-dos-anuncios.json",
-      "aprovado_pelo_diogo": false,
-      "imagens": [
-        "2026-12/venda-eu-trato-dos-anuncios-1.jpg",
-        "2026-12/venda-eu-trato-dos-anuncios-2.jpg",
-        "2026-12/venda-eu-trato-dos-anuncios-3.jpg",
-        "2026-12/venda-eu-trato-dos-anuncios-4.jpg"
-      ],
-      "alt": "Carrossel: gestão de anúncios para stands, o que está incluído e como começar com uma análise oferecida",
-      "legenda": "Tu vendes carros. Eu trato dos anúncios.\n\nO que faço pelo teu stand:\n• Edito as fotos e os vídeos de cada carro\n• Crio e publico um anúncio para cada um, no Facebook e no Instagram\n• Acompanho o anúncio até o carro vender\n\nPara começar, não precisas de decidir nada. Analiso o teu negócio e sugiro-te uma estratégia. Essa análise ofereço eu.\n\nEnvia-me ANÁLISE por mensagem, ou fala comigo no WhatsApp: 968 409 344.\n\nImagem ilustrativa criada com IA.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
     }
   ]
 }
