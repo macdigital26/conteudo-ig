@@ -190,6 +190,12 @@
       "aprovado_pelo_diogo": true
     },
     {
+      "data": "2026-12-17",
+      "ficheiro": "stories/2026-12-17-c.jpg",
+      "tema": "Venda: tens um stand? Eu trato dos teus anúncios",
+      "aprovado_pelo_diogo": true
+    },
+    {
       "data": "2026-12-18",
       "ficheiro": "stories/2026-12-18-b.jpg",
       "tema": "O frio tira autonomia a um elétrico.",
@@ -206,13 +212,6 @@
       "ficheiro": "stories/2026-12-20-b.jpg",
       "tema": "Fazes 100 km por dia. O que compravas?",
       "aprovado_pelo_diogo": true
-    }
-  ],
-  "stories_extra_pendentes": [
-    {
-      "data": "2026-12-17",
-      "ficheiro": "stories/2026-12-17-c.jpg",
-      "tema": "Venda: tens um stand? Eu trato dos teus anúncios"
     }
   ]
 }
