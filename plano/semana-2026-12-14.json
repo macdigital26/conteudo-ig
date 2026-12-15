@@ -121,7 +121,8 @@
       "legenda": "O IUC vai deixar de ser pago no mês da matrícula.\n\nA partir de 1 de janeiro de 2027 passa a ter datas fixas, iguais para toda a gente.\n\nEm 2027:\n• Até 500 €: paga-se em outubro\n• Acima de 500 €: julho e outubro (ou tudo em julho)\n\nA partir de 2028:\n• Até 100 €: abril\n• De 100 € a 500 €: abril e outubro\n• Acima de 500 €: abril, julho e outubro\n\nSe tens um stand, prepara a resposta: quem vem ver um carro vai perguntar. E se escreves o mês do IUC nos anúncios, revê esses textos antes de janeiro.\n\nGuarda este post para teres as datas à mão.\n\nFonte: Decreto-Lei n.º 161/2026. Informação geral, confirma o teu caso com o contabilista.\nImagem ilustrativa criada com IA.\n\n#iuc #iuc2027 #standautomovel #carrosusados #automovel #portugal",
       "tema": "Carrossel: novas datas de pagamento do IUC em 2027 e 2028",
       "substitui_carrossel": "tools/revista/noticia-iuc-2027.json",
-      "aprovado_pelo_diogo": true
+      "aprovado_pelo_diogo": true,
+      "capa_ms": 2200
     },
     {
       "data": "2026-12-19",
@@ -129,7 +130,8 @@
       "legenda": "Três carros acabados de chegar ao stand. Qual saía primeiro?\n\n1. Citadino a gasolina\n2. Carrinha a gasóleo\n3. SUV elétrico\n\nComenta 1, 2 ou 3 e diz de que zona és. Aposto que a resposta muda de terra para terra.\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #carroseletricos #vendercarros #automovel #portugal",
       "tema": "Carrossel: citadino a gasolina, carrinha a gasóleo ou SUV elétrico, qual saía primeiro do stand",
       "substitui_carrossel": "tools/revista/visual-qual-saia-primeiro.json",
-      "aprovado_pelo_diogo": true
+      "aprovado_pelo_diogo": true,
+      "capa_ms": 1800
     }
   ],
   "registo": [
