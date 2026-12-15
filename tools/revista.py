@@ -9,7 +9,8 @@ O JSON tem "saida" (prefixo dos slides 1080x1350) e "slides"; cada slide tem "t"
   texto       placa, titulo, itens [texto], fonte
   trio        titulo, fotos [[foto, legenda]], sub
   foto_num    foto, n, nome, linha, cta, escuro
-"story" (opcional) é uma story 1080x1920: {"ficheiro", "foto", "titulo", "sub", "botao", "placa" ou "fotos"}.
+"story" (opcional) é uma story 1080x1920: {"ficheiro", "foto", "titulo", "sub", "botao", "placa" ou "fotos", "credito" e "pos" opcionais}.
+Pode haver só "story", sem slides.
 Nos títulos, \\n muda de linha. Fotos em assets/fotos/.
 """
 import html
@@ -123,14 +124,15 @@ def story(s):
         corpo = f'<div style="position:absolute;top:590px;left:0;right:0">{fx}</div><div class="in" style="top:1555px"><span class="btn">{e(s["botao"])}</span></div>'
         topo = f'<h1 style="font-size:96px">{e(s["titulo"])}</h1>'
     else:
-        corpo = f'<img class="bg" style="top:860px;height:1060px;object-position:bottom" src="{foto(s["foto"])}">'
+        cred = f'<div class="sombra" style="height:420px"></div><p class="in" style="bottom:200px;color:#fff;font-size:26px;font-weight:500">{e(s["credito"])}</p>' if s.get("credito") else ""
+        corpo = f'<img class="bg" style="top:860px;height:1060px;object-position:{s.get("pos", "bottom")}" src="{foto(s["foto"])}">{cred}'
         topo = f'{placa(s["placa"])}<h1 style="font-size:88px;margin-top:38px">{e(s["titulo"])}</h1><p style="font-size:40px;font-weight:500;margin-top:26px">{e(s["sub"])}</p><span class="btn" style="margin-top:38px">{e(s["botao"])}</span>'
     return f'<div class="s st"><div class="in" style="top:{270 if s.get("fotos") else 235}px">{topo}</div>{logo(top=160)}{corpo}</div>'
 
 
 def main(path):
     c = json.load(open(path, encoding="utf-8"))
-    jobs = [(slide(s, i, len(c["slides"])), 1350, f"{c['saida']}-{i}.jpg") for i, s in enumerate(c["slides"], 1)]
+    jobs = [(slide(s, i, len(c.get("slides", []))), 1350, f"{c['saida']}-{i}.jpg") for i, s in enumerate(c.get("slides", []), 1)]
     if c.get("story"):
         jobs.append((story(c["story"]), 1920, c["story"]["ficheiro"]))
     tmp = os.path.join(ROOT, ".revista.html")

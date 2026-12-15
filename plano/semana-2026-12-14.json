@@ -189,5 +189,22 @@
       "tema": "Qual saía primeiro do teu stand?",
       "aprovado_pelo_diogo": true
     }
+  ],
+  "stories_extra_pendentes": [
+    {
+      "data": "2026-12-17",
+      "ficheiro": "stories/2026-12-17-b.jpg",
+      "tema": "A procura de elétricos usados subiu 59%."
+    },
+    {
+      "data": "2026-12-18",
+      "ficheiro": "stories/2026-12-18-b.jpg",
+      "tema": "O frio rouba autonomia aos elétricos."
+    },
+    {
+      "data": "2026-12-20",
+      "ficheiro": "stories/2026-12-20-b.jpg",
+      "tema": "Fazes 100 km por dia. O que compravas?"
+    }
   ]
 }

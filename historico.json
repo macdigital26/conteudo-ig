@@ -232,6 +232,21 @@
       "data": "2026-12-19",
       "tipo": "visual",
       "tema": "Qual saía primeiro do teu stand?"
+    },
+    {
+      "data": "2026-12-17",
+      "tipo": "story-extra",
+      "tema": "A procura de elétricos usados subiu 59%."
+    },
+    {
+      "data": "2026-12-18",
+      "tipo": "story-extra",
+      "tema": "O frio rouba autonomia aos elétricos."
+    },
+    {
+      "data": "2026-12-20",
+      "tipo": "story-extra",
+      "tema": "Fazes 100 km por dia. O que compravas?"
     }
   ],
   "notas": [
@@ -279,6 +294,18 @@
     {
       "foto": "suv-eletrico-branco",
       "onde": "visual 2026-12-19"
+    },
+    {
+      "foto": "carregamento-verde",
+      "onde": "story 2026-12-17"
+    },
+    {
+      "foto": "aldeia-inverno-laranja",
+      "onde": "story 2026-12-18"
+    },
+    {
+      "foto": "estrada-nascer-do-sol",
+      "onde": "story 2026-12-20"
     }
   ]
 }

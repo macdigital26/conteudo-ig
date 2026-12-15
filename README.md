@@ -56,6 +56,8 @@ Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual pró
 - **Fotos**: criadas com IA no Canva (`generate-image`, 4:5), com carros genéricos, sem logótipos, matrículas nem pessoas, e espaço livre em cima. Não usar fotos dos carros dos clientes. A legenda diz sempre "Imagem ilustrativa criada com IA." Variar as fotos: a mesma não é capa duas vezes em 8 semanas.
   - O ambiente não descarrega ficheiros do Canva: num design 1080×1350, abrir uma transação, criar 9 páginas por foto com a imagem a 3240×4050 deslocada em grelha 3×3, pedir as miniaturas dessas páginas com `read-design` (480×600, ficam gravadas em tool-results), juntá-las em 1440×1800 e cancelar a transação.
 
+- **Aprovação**: `stories_extra_pendentes` são stories ainda por aprovar, que a publicação diária ignora. Só depois do "aprovado" do Diogo passam para `stories_extra`.
+
 ## Regras para não cansar quem segue
 
 - Nenhum print é usado duas vezes (ver `historico.json` → `prints_usados`). A pasta do Drive pode ter duplicados: ignorar ficheiros com o mesmo nome ou a mesma imagem, e comparar com os recortes de `provas-publicadas/` as entradas de `prints_usados` sem nome de ficheiro. Em `prints_usados` regista-se sempre o nome exato do ficheiro do Drive.
