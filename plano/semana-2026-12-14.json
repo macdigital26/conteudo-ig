@@ -170,6 +170,44 @@
       "o_que": "carrossel",
       "rede": "facebook",
       "id": "191860497337116_122250274316125570"
+    },
+    {
+      "data": "2026-12-16",
+      "o_que": "story",
+      "rede": "instagram",
+      "id": "17948280912167213"
+    },
+    {
+      "data": "2026-12-16",
+      "o_que": "story",
+      "rede": "facebook",
+      "id": "2095177407807958"
+    },
+    {
+      "data": "2026-12-16",
+      "o_que": "story-extra",
+      "rede": "instagram",
+      "id": "18077595368494874",
+      "ficheiro": "stories/2026-12-16-b.jpg"
+    },
+    {
+      "data": "2026-12-16",
+      "o_que": "story-extra",
+      "rede": "facebook",
+      "id": "1524235489577642",
+      "ficheiro": "stories/2026-12-16-b.jpg"
+    },
+    {
+      "data": "2026-12-16",
+      "o_que": "reel",
+      "rede": "instagram",
+      "id": "17895195597498505"
+    },
+    {
+      "data": "2026-12-16",
+      "o_que": "reel",
+      "rede": "facebook",
+      "id": "191860497337116_122250377942125570"
     }
   ],
   "reel_guiao": {
