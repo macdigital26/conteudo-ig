@@ -208,6 +208,58 @@
       "o_que": "reel",
       "rede": "facebook",
       "id": "191860497337116_122250377942125570"
+    },
+    {
+      "data": "2026-12-17",
+      "o_que": "story",
+      "rede": "instagram",
+      "id": "18123384662060487"
+    },
+    {
+      "data": "2026-12-17",
+      "o_que": "story",
+      "rede": "facebook",
+      "id": "1477532554448220"
+    },
+    {
+      "data": "2026-12-17",
+      "o_que": "story-extra",
+      "rede": "instagram",
+      "id": "18112728491339550",
+      "ficheiro": "stories/2026-12-17-b.jpg"
+    },
+    {
+      "data": "2026-12-17",
+      "o_que": "story-extra",
+      "rede": "facebook",
+      "id": "1302827652065901",
+      "ficheiro": "stories/2026-12-17-b.jpg"
+    },
+    {
+      "data": "2026-12-17",
+      "o_que": "story-extra",
+      "rede": "instagram",
+      "id": "18122691980521430",
+      "ficheiro": "stories/2026-12-17-c.jpg"
+    },
+    {
+      "data": "2026-12-17",
+      "o_que": "story-extra",
+      "rede": "facebook",
+      "id": "1524989119551238",
+      "ficheiro": "stories/2026-12-17-c.jpg"
+    },
+    {
+      "data": "2026-12-17",
+      "o_que": "carrossel",
+      "rede": "instagram",
+      "id": "18116630192177381"
+    },
+    {
+      "data": "2026-12-17",
+      "o_que": "carrossel",
+      "rede": "facebook",
+      "id": "191860497337116_122250493286125570"
     }
   ],
   "reel_guiao": {
