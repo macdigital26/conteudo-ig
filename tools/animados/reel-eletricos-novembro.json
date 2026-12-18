@@ -1,16 +1,16 @@
 {
  "saida": "reels/2026-12-21-eletricos.mp4",
  "musica": {
-  "estilo": 0,
-  "compasso": 2.0,
-  "inicio": 0.5
+  "gerador": "trap",
+  "bpm": 108,
+  "variante": 0
  },
  "cenas": [
   {
    "t": "foto",
    "foto": "eletrico-carregar-aldeia",
    "placa": "NOVEMBRO",
-   "titulo": "Quase metade\ndos carros novos\njá é elétrica.",
+   "titulo": "Quase metade\ndos carros novos\njá são elétricos.",
    "cor": "#1D2126",
    "tamanho": 104,
    "dur": 4,

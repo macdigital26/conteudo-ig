@@ -6,11 +6,12 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 ## Dicas rápidas (terça)
 - Responder em 5 minutos
 - A primeira foto é a montra: frente a 3/4, de dia
-- Preço visível no anúncio: quem não vê preço, não pergunta
+- Preço visível no anúncio, só se estiver dentro do valor de mercado; se estiver acima, não o pôr na primeira linha e destacar km, estado, revisão e correias (nota do Diogo, 2026-12-18)
 - Descrição curta com o essencial: ano, km, combustível, extras que importam
 - Fotografar o painel com os quilómetros (usado 2026-12-11)
 - Vídeo de 20 segundos à volta do carro (usado 2026-12-18)
 - Lavar o carro antes das fotos
+- Fotos na vertical, com o carro todo: na horizontal o carro aparece cortado no telemóvel (nota do Diogo, 2026-12-18)
 - Mostrar defeitos pequenos gera confiança
 - Responder a todas as mensagens, mesmo as "só para saber o preço"
 - Retirar o anúncio quando vende (e avisar o gestor)

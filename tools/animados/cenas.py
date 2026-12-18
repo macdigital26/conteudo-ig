@@ -53,7 +53,11 @@ def cena(k, c):
     sub = f'<p id=u{k} style="font-size:46px;line-height:1.35;font-weight:500;margin-top:34px">{e(c.get("sub"))}</p>' if c.get("sub") else ""
     if t == "foto":
         veu = "" if escuro else f'<div class=ab style="left:0;right:0;top:0;height:{c.get("veu", 0)}px;background:linear-gradient(rgba(255,255,255,.92) 55%,rgba(255,255,255,0))"></div>'
-        img = f'''<div class=ab id=z{k} style="inset:0;transform-origin:50% 80%"><img class=ab style="left:{c.get("x", -228)}px;top:0;width:1536px;height:1920px" src="{R.foto(c["foto"])}"></div>{veu}<div class=sombra style="height:300px"></div>'''
+        if c.get("inteiro"):  # foto inteira (carro sem cortes) em baixo; por cima, a cor do topo da foto
+            tp = c.get("topo", 570)
+            img = f'''<div class=ab id=w{k} style="inset:0;background:{c.get("fundo_foto", "#C9C9C7")}"><img class=ab style="left:0;top:{tp}px;width:1080px;height:1350px;-webkit-mask-image:linear-gradient(transparent,#000 220px)" src="{R.foto(c["foto"])}"></div>{veu}<div class=sombra style="height:300px"></div>'''
+        else:
+            img = f'''<div class=ab id=z{k} style="inset:0;transform-origin:50% 80%"><img class=ab style="left:{c.get("x", -228)}px;top:0;width:1536px;height:1920px" src="{R.foto(c["foto"])}"></div>{veu}<div class=sombra style="height:300px"></div>'''
         cred = f'<p class=in style="bottom:46px;color:#fff;font-size:25px;font-weight:500">{e(c.get("credito", "Imagem criada com IA."))}</p>'
         corpo = f'{img}{R.logo(escuro, top=150)}<div class=in style="top:230px;color:{cor}">{placa(k, c.get("placa"))}{tit}{sub}</div>{cred}'
         fundo = "#fff"
@@ -153,8 +157,12 @@ def main(path, teste=False):
         b.close()
     m = c.get("musica", {})
     wav = os.path.join(tmp, "m.wav")
-    subprocess.run([sys.executable, os.path.join(AQUI, "musica.py"), wav, str(D), str(m.get("compasso", 2.0)), str(m.get("inicio", 0.5)),
-                    str(m.get("estilo", 0)), ",".join(map(str, cortes)) or "0", ",".join(map(str, pops)) or str(D + 5)], check=True)
+    if m.get("gerador", "trap") == "trap":  # estilo pedido pelo Diogo em 2026-12-18
+        subprocess.run([sys.executable, os.path.join(AQUI, "musica_trap.py"), wav, str(D), str(m.get("bpm", 108)), str(m.get("variante", 0)),
+                        ",".join(map(str, cortes)), ",".join(map(str, pops))], check=True)
+    else:
+        subprocess.run([sys.executable, os.path.join(AQUI, "musica.py"), wav, str(D), str(m.get("compasso", 2.0)), str(m.get("inicio", 0.5)),
+                        str(m.get("estilo", 0)), ",".join(map(str, cortes)) or "0", ",".join(map(str, pops)) or str(D + 5)], check=True)
     out = os.path.join(R.ROOT, c["saida"])
     os.makedirs(os.path.dirname(out), exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], check=True)

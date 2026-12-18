@@ -62,7 +62,8 @@ Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual pró
 
 - **Post de venda (sexta)**, além dos quatro carrosséis da semana: 3–4 slides. Roda quatro ângulos: a oferta, um problema do stand, uma objeção, o primeiro passo. Exemplo: `tools/revista/venda-eu-trato-dos-anuncios.json`.
   - **Serviço, confirmado pelo Diogo em 2026-12-15**: gestão de anúncios para stands; inclui edição de fotos e vídeos, criar e publicar o anúncio de cada carro e gerir o anúncio até o carro vender. Oferece uma análise do negócio e sugere uma estratégia.
-  - **Contactos em teste**: mensagem no Instagram e WhatsApp 968 409 344. Nos posts de venda a palavra é ANÁLISE e nas stories de venda é STAND, para o Diogo perceber de onde vem cada contacto.
+  - **Contactos**: só mensagem (Instagram/Facebook). Nos posts de venda a palavra é ANÁLISE e nas stories de venda é STAND, para o Diogo perceber de onde vem cada contacto.
+  - **Sem WhatsApp** (pedido do Diogo em 2026-12-18: raramente faz campanhas de WhatsApp): não mencionar o WhatsApp nem o número nos posts, stories, vídeos e legendas.
 - **Curso (de 15 em 15 dias, à segunda)**, aprovado pelo Diogo em 2026-12-15: a story de venda dessa segunda promove o curso "Anúncios que vendem viaturas" (página macdigital.pt/promover). Começa a 2026-12-21 e repete a 2027-01-04, 2027-01-18, etc.; nas outras segundas sai a story de venda normal.
   - Dirigida a quem prefere fazer os próprios anúncios. Mostrar o endereço macdigital.pt/promover na imagem; só escrever "link na bio" depois de o Diogo confirmar que o link lá está.
   - Sem preço na story. Só afirmar o que a página diz na altura (ler `site/promover/index.html` do repositório macdigital-site). Não promover o outro curso nem misturar com o post de gestão.
@@ -75,6 +76,8 @@ Pedida pelo Diogo em 2026-12-15, para juntar à linha dos anúncios. Visual pró
   - Nunca encenar momentos que não aconteceram (clientes, entregas, stands com nome). Pôr sempre "Imagem criada com IA". Exemplo: `tools/revista/story-venda-2026-12-18.json` (`"cara": true`).
 - **Vídeo ou carrossel** (combinado com o Diogo em 2026-12-15; prevalece sobre os formatos escritos noutros sítios): segunda (notícia) e sábado (carros) em vídeo; terça (dica) e quinta (prova) em carrossel; sexta (venda) alterna, uma semana carrossel, outra vídeo. Story de venda animada sempre que der.
   - Os vídeos entram em `reels` ({"data", "video": "reels/AAAA-MM-DD-nome.mp4", "legenda", "capa_ms"}; `capa_ms` é o instante, em milissegundos, em que o título já está completo, para a capa) e não em `carrosseis`. São 1080×1920, 30 fps, H.264 + AAC, 10 a 20 segundos, texto afastado do fundo e legível sem som. Stories em vídeo vão em `stories_extra` com `ficheiro` `.mp4`, no máximo 60 segundos.
+  - **Música**: o Diogo não gostou da batida de `musica.py` (2026-12-18). Usar `musica_trap.py` (estilo hip-hop/trap ~105–110 BPM, 808, hi-hats com rolos e sinos, como a referência que ele mandou), que é o padrão de `cenas.py`; variar `variante` e `bpm` de vídeo para vídeo.
+  - **Carros inteiros**: nos vídeos e posts visuais de carros, o carro aparece todo, sem cortes (`"inteiro": true` em `cenas.py`).
   - Geradores e exemplos: `tools/animados/` (`reels.py`, `anim.py`, `musica.py`, e `cenas.py`, que monta o vídeo e a música a partir de um JSON de cenas, ex.: `tools/animados/reel-eletricos-novembro.json`). Ver fotogramas antes de gravar. A música é sempre original, feita com `musica.py`; variar de vídeo para vídeo.
   - O mesmo tema pode sair nos dois formatos com 2 a 3 semanas de intervalo, nunca no mesmo dia.
   - Voz: só a do próprio Diogo, gravada por ele. Nunca voz sintética nem boca animada.
