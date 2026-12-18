@@ -1,0 +1,56 @@
+{
+ "saida": "reels/2026-12-26-que-cor.mp4",
+ "musica": {
+  "estilo": 0,
+  "compasso": 1.8,
+  "inicio": 0.3
+ },
+ "cenas": [
+  {
+   "t": "lista",
+   "fundo": "#E4E4E2",
+   "texto": "#1D2126",
+   "titulo": "Três cores.\nQual vendias\nprimeiro?",
+   "tamanho": 120,
+   "itens": [],
+   "dur": 3.5
+  },
+  {
+   "t": "foto",
+   "foto": "suv-branco-betao",
+   "placa": "1",
+   "titulo": "Branco",
+   "cor": "#1D2126",
+   "tamanho": 120,
+   "dur": 2.6
+  },
+  {
+   "t": "foto",
+   "foto": "suv-cinzento-betao",
+   "placa": "2",
+   "titulo": "Cinzento",
+   "cor": "#1D2126",
+   "tamanho": 120,
+   "dur": 2.6
+  },
+  {
+   "t": "foto",
+   "foto": "suv-vermelho-betao",
+   "placa": "3",
+   "titulo": "Vermelho",
+   "cor": "#1D2126",
+   "tamanho": 120,
+   "dur": 2.6
+  },
+  {
+   "t": "fim",
+   "fundo": "#8E1F2A",
+   "texto": "#FFFFFF",
+   "titulo": "Qual sai\nprimeiro na\ntua zona?",
+   "sub": "Diz também de onde és.",
+   "botao": "Comenta 1, 2 ou 3",
+   "tamanho": 110,
+   "dur": 4.5
+  }
+ ]
+}

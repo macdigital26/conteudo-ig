@@ -1,0 +1,64 @@
+{
+ "saida": "reels/2026-12-21-eletricos.mp4",
+ "musica": {
+  "estilo": 0,
+  "compasso": 2.0,
+  "inicio": 0.5
+ },
+ "cenas": [
+  {
+   "t": "foto",
+   "foto": "eletrico-carregar-aldeia",
+   "placa": "NOVEMBRO",
+   "titulo": "Quase metade\ndos carros novos\njá é elétrica.",
+   "cor": "#1D2126",
+   "tamanho": 104,
+   "dur": 4,
+   "veu": 1000
+  },
+  {
+   "t": "numero",
+   "fundo": "#0B3FA8",
+   "texto": "#FFFFFF",
+   "grande": "45,4%",
+   "titulo": "dos carros novos\nmatriculados em\nnovembro.",
+   "sub": "8.364 carros 100% elétricos.",
+   "fonte": "Fonte: ACAP, ligeiros de passageiros.",
+   "tamanho": 84,
+   "dur": 4.5
+  },
+  {
+   "t": "lista",
+   "fundo": "#F2EEE8",
+   "texto": "#1D2126",
+   "titulo": "E o resto?",
+   "tamanho": 96,
+   "itens": [
+    [
+     "Híbridos plug-in",
+     "15% das matrículas de novembro."
+    ],
+    [
+     "Híbridos sem ficha",
+     "17,9% das matrículas de novembro."
+    ],
+    [
+     "De janeiro a novembro",
+     "31,5% dos carros novos foram 100% elétricos."
+    ]
+   ],
+   "fonte": "Fonte: ACAP.",
+   "dur": 5.5
+  },
+  {
+   "t": "fim",
+   "fundo": "#14171C",
+   "texto": "#FFFFFF",
+   "titulo": "Tens um stand?",
+   "sub": "Estes carros vão chegar aos usados.\nQuem os vai vender és tu.",
+   "botao": "Guarda este vídeo",
+   "tamanho": 110,
+   "dur": 5
+  }
+ ]
+}

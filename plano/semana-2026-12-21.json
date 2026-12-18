@@ -2,17 +2,201 @@
   "semana": "2026-12-21",
   "estado": "pendente",
   "hora_publicacao": "12:20 Europe/Lisbon",
-  "nota": "Criado em 2026-12-15 só com a story de boas festas. A preparação de sexta completa o resto sem apagar esta entrada. Em 2026-12-25 sai só esta story.",
-  "stories": [],
+  "nota": "Semana de Natal (README): a 25/12 sai só a story de boas festas; o post de venda passa para quarta 23/12 (em vídeo, a sexta alterna) e a 24/12 não há story de venda. Story de venda de 21/12 promove o curso (1.ª vez). Preparado a 2026-12-18.",
+  "stories": [
+    {
+      "data": "2026-12-21",
+      "tipo": "prova",
+      "tag": "Segunda · Resultado real",
+      "pill": "Mensagem de um cliente",
+      "titulo": "Podes tirar o BMW. *Vendido pelos anúncios.*",
+      "imagem": "provas-publicadas/bmw-320d.png",
+      "largura": 820,
+      "tamanho": 96,
+      "texto": "Cada carro tem o seu anúncio.\nQuando vende, *sai e entra o próximo.*",
+      "fonte_print": "Screenshot_20260910_115659_WhatsAppBusiness.jpg"
+    },
+    {
+      "data": "2026-12-22",
+      "tipo": "post",
+      "tag": "Terça · Novo post",
+      "titulo": "Dois carros iguais. *Porque é que só um vende?*",
+      "imagem": "2026-12/carrossel7-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2026-12-23",
+      "tipo": "pergunta",
+      "tag": "Quarta · Pergunta frequente (sem número novo)",
+      "pergunta": "Quanto tempo até chegarem *as primeiras mensagens?*",
+      "resposta": "Não há um prazo certo. Depende do carro, do preço e da zona.\n\nO que ajuda: *fotos boas, preço à vista e resposta rápida.*",
+      "nota": "Se passa uma semana sem mensagens, há alguma coisa a mudar."
+    },
+    {
+      "data": "2026-12-24",
+      "tipo": "post",
+      "tag": "Quinta · Novo post",
+      "titulo": "Mais uma, *para não fugir à rotina.*",
+      "imagem": "2026-12/carrossel8-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2026-12-26",
+      "tipo": "lista",
+      "tag": "Sábado · Bastidores",
+      "pill": "Como trabalho",
+      "titulo": "A primeira semana *de um stand novo:*",
+      "itens": [
+        "Falo contigo e conheço o stand",
+        "Analiso os carros e como os anuncias",
+        "Edito as fotos e crio um anúncio por carro"
+      ],
+      "texto": "Depois, acompanho cada anúncio *até o carro vender.*",
+      "tamanho": 90
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "resumo",
+      "tag": "Domingo · Resumo",
+      "titulo": "A semana *em resumo*",
+      "itens": [
+        "Quase metade dos carros novos já é elétrica",
+        "Foto, preço e rapidez fazem a diferença",
+        "Mais carros vendidos pelos anúncios"
+      ],
+      "texto": "Boas festas. *Até amanhã.*"
+    }
+  ],
   "stories_extra": [
+    {
+      "data": "2026-12-21",
+      "ficheiro": "stories/2026-12-21-b.jpg",
+      "tema": "Quase metade dos carros novos já é elétrica (chama para o vídeo)",
+      "origem": "tools/revista/story-eletricos-novembro.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-21",
+      "ficheiro": "stories/2026-12-21-c.jpg",
+      "tema": "Venda (curso): preferes fazer tu os teus anúncios? macdigital.pt/promover",
+      "origem": "tools/revista/story-venda-2026-12-21.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-22",
+      "ficheiro": "stories/2026-12-22-b.jpg",
+      "tema": "Dica para quem compra: pede a caderneta de manutenção",
+      "origem": "tools/revista/story-caderneta.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-23",
+      "ficheiro": "stories/2026-12-23-b.jpg",
+      "tema": "Pergunta: qual é o carro que mais te pedem este mês?",
+      "origem": "tools/revista/story-carro-mais-pedido.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-24",
+      "ficheiro": "stories/2026-12-24-b.jpg",
+      "tema": "Vais fazer estrada no Natal? Pneus, luzes e escovas",
+      "origem": "tools/revista/story-estrada-natal.json",
+      "aprovado_pelo_diogo": false
+    },
     {
       "data": "2026-12-25",
       "ficheiro": "stories/2026-12-25-festas.jpg",
       "tema": "Feliz Natal",
       "aprovado_pelo_diogo": true
+    },
+    {
+      "data": "2026-12-26",
+      "ficheiro": "stories/2026-12-26-b.jpg",
+      "tema": "Que cor saía primeiro? (chama para o vídeo)",
+      "origem": "tools/revista/story-que-cor.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-27",
+      "ficheiro": "stories/2026-12-27-b.jpg",
+      "tema": "Pergunta: que carro gostavas de ter no stand em 2027?",
+      "origem": "tools/revista/story-carro-2027.json",
+      "aprovado_pelo_diogo": false
     }
   ],
-  "carrosseis": [],
-  "reels": [],
-  "registo": []
+  "carrosseis": [
+    {
+      "data": "2026-12-22",
+      "linha": "anuncios",
+      "origem": "tools/carrosseis/carrossel7.json",
+      "aprovado_pelo_diogo": false,
+      "imagens": [
+        "2026-12/carrossel7-1.jpg",
+        "2026-12/carrossel7-2.jpg",
+        "2026-12/carrossel7-3.jpg",
+        "2026-12/carrossel7-4.jpg",
+        "2026-12/carrossel7-5.jpg"
+      ],
+      "alt": "Carrossel: dois carros iguais, porque é que um recebe mensagens e o outro não (primeira foto, preço à vista, rapidez a responder)",
+      "legenda": "Dois carros iguais, no mesmo stand. Um recebe mensagens. O outro fica parado.\n\nQuase sempre, a diferença está em três coisas:\n\n1. A primeira foto. É a montra. Frente a 3/4, de dia, com o carro limpo.\n2. O preço à vista. Quem não vê o preço muitas vezes nem pergunta.\n3. Quem responde primeiro. A mesma pessoa fala com dois stands e muitas vezes fica com o que responde mais depressa.\n\nAcerta nestas três e o anúncio trabalha muito melhor.\n\nQueres que olhe para os anúncios do teu stand? Envia-me STAND por mensagem.\n\n#standautomovel #carrosusados #vendercarros #anuncios #metaads #portugal"
+    },
+    {
+      "data": "2026-12-24",
+      "linha": "anuncios",
+      "origem": "tools/carrosseis/carrossel8.json",
+      "aprovado_pelo_diogo": false,
+      "imagens": [
+        "2026-12/carrossel8-1.jpg",
+        "2026-12/carrossel8-2.jpg",
+        "2026-12/carrossel8-3.jpg",
+        "2026-12/carrossel8-4.jpg",
+        "2026-12/carrossel8-5.jpg"
+      ],
+      "alt": "Carrossel: mensagens reais de stands a pedir para retirar anúncios de carros vendidos",
+      "legenda": "\"Mais uma, para não fugir à rotina.\"\n\nUm Renault Mégane, um Audi A6, um VW Golf, uma Mercedes, um Clio, um Ibiza. Mensagens reais de stands com quem trabalho (nomes e contactos tapados).\n\nNem todos foram vendidos pelos anúncios, e não escondo isso. Num dos casos foram três carros e um veio dos anúncios. É por isso que pergunto sempre: assim sei o que está a funcionar.\n\nQuando um carro sai, o anúncio para e entra o próximo. Cada carro tem o seu anúncio, até vender.\n\nQueres ver como isto funcionaria no teu stand? Comenta STAND ou envia-me mensagem.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
+    }
+  ],
+  "reels": [
+    {
+      "data": "2026-12-21",
+      "linha": "noticia",
+      "video": "reels/2026-12-21-eletricos.mp4",
+      "origem": "tools/animados/reel-eletricos-novembro.json",
+      "capa_ms": 2000,
+      "aprovado_pelo_diogo": false,
+      "tema": "Notícia: quase metade dos carros novos matriculados em novembro já é 100% elétrica (ACAP)",
+      "legenda": "Quase metade dos carros novos já é elétrica.\n\nEm novembro, 45,4% dos ligeiros de passageiros matriculados em Portugal foram 100% elétricos: 8.364 carros, segundo a ACAP.\n\nE o resto?\n• Híbridos plug-in: 15%\n• Híbridos sem ficha: 17,9%\n• De janeiro a novembro, 31,5% dos carros novos foram 100% elétricos\n\nSe tens um stand: estes carros vão chegar aos usados. Vale a pena saber responder a quem pergunta por autonomia, carregamento e bateria.\n\nFonte: ACAP (dados de novembro de 2026).\nImagem ilustrativa criada com IA.\n\n#carroseletricos #standautomovel #carrosusados #mercadoautomovel #automovel #portugal",
+      "fontes": [
+        "https://www.razaoautomovel.com/noticias/mercado-motorizacoes-portugal-novembro-2026/",
+        "https://www.e-auto.pt/post/novembro-raio-x-ao-mercado-nacional",
+        "https://jornaleconomico.sapo.pt/noticias/eletricos-representaram-454-dos-carros-novos-matriculados-em-novembro-e-procura-por-usados-dispara/",
+        "https://executivedigest.sapo.pt/carros-eletricos-conquistam-portugal-quota-de-mercado-atinge-454-em-novembro-e-procura-de-usados-dispara/"
+      ]
+    },
+    {
+      "data": "2026-12-23",
+      "linha": "venda",
+      "video": "reels/2026-12-23-carros-parados.mp4",
+      "origem": "tools/animados/reel-carros-parados.json",
+      "capa_ms": 2200,
+      "aprovado_pelo_diogo": false,
+      "tema": "Venda (ângulo: um problema do stand): carros parados há semanas",
+      "legenda": "Tens carros parados no stand há semanas?\n\nMuitas vezes o problema não é o carro. É quem o vê.\n\nO que faço pelo teu stand:\n• Edito as fotos e os vídeos de cada carro\n• Crio e publico um anúncio para cada um, no Facebook e no Instagram\n• Acompanho o anúncio até o carro vender\n\nPara começar, analiso o teu negócio e sugiro-te uma estratégia. Essa primeira análise ofereço eu.\n\nEnvia-me ANÁLISE por mensagem, ou fala comigo no WhatsApp: 968 409 344.\n\nImagem ilustrativa criada com IA.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
+    },
+    {
+      "data": "2026-12-26",
+      "linha": "visual",
+      "video": "reels/2026-12-26-que-cor.mp4",
+      "origem": "tools/animados/reel-que-cor.json",
+      "capa_ms": 2000,
+      "aprovado_pelo_diogo": false,
+      "tema": "Visual: branco, cinzento ou vermelho, que cor sai primeiro do stand",
+      "legenda": "Três cores. Qual vendias primeiro?\n\n1. Branco\n2. Cinzento\n3. Vermelho\n\nComenta 1, 2 ou 3 e diz de que zona és. Tenho curiosidade em ver se muda de terra para terra.\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #vendercarros #automovel #carros #portugal"
+    }
+  ],
+  "registo": [],
+  "reel_guiao": {
+    "estado": "novo guião para o Diogo gravar na semana de 21/12 (o de 07/12 continua por gravar)",
+    "texto": "Toda a gente me pergunta se os anúncios funcionam. A minha resposta é: depende do que está por trás. Uma boa primeira foto, o preço à vista e alguém a responder depressa. Isso é metade do trabalho. A outra metade é pôr cada carro à frente de quem o procura, perto do teu stand. E é dessa parte que eu trato. Se queres saber como isto ficava no teu stand, envia-me STAND por mensagem."
+  }
 }

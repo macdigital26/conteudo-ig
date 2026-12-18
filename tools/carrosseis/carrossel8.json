@@ -1,0 +1,107 @@
+{
+ "saida": "2026-12/carrossel8",
+ "slides": [
+  {
+   "gap": 36,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Mensagens reais de stands"
+    },
+    {
+     "t": "h1",
+     "tamanho": 96,
+     "texto": "\"Mais uma, *para não fugir à rotina.*\""
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/megane.png",
+     "largura": 820,
+     "rot": -1.5
+    },
+    {
+     "t": "label",
+     "texto": "Renault Mégane"
+    }
+   ]
+  },
+  {
+   "gap": 30,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "Podes tirar. *Estão vendidos.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/audi-a6-golf.png",
+     "largura": 640,
+     "rot": 1.2
+    },
+    {
+     "t": "label",
+     "texto": "Audi A6 · VW Golf"
+    }
+   ]
+  },
+  {
+   "gap": 30,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 80,
+     "texto": "Três vendidos. *Um pelos anúncios.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/tres-vendidos.png",
+     "largura": 600,
+     "rot": -1.2
+    },
+    {
+     "t": "sub",
+     "texto": "Nem todos são. E não escondo isso."
+    }
+   ]
+  },
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "E o próximo *já vem a caminho.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/seat-forno.png",
+     "largura": 820,
+     "rot": 1.5
+    },
+    {
+     "t": "sub",
+     "texto": "Quando um carro sai, entra outro. *Cada um com o seu anúncio.*"
+    }
+   ]
+  },
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 92,
+     "texto": "Cada carro com o seu anúncio. *Até vender.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Queres ver como isto funcionaria no teu stand?"
+    },
+    {
+     "t": "btn",
+     "texto": "Comenta STAND"
+    }
+   ]
+  }
+ ]
+}

@@ -103,6 +103,31 @@
       "ficheiro": "Screenshot_20261207_133011_WhatsAppBusiness.jpg",
       "recorte": "provas-publicadas/aygo.png",
       "onde": "carrossel 6 (2026-12-17)"
+    },
+    {
+      "ficheiro": "Screenshot_20260910_115659_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/bmw-320d.png",
+      "onde": "story 2026-12-21"
+    },
+    {
+      "ficheiro": "Screenshot_20260812_173350_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/megane.png",
+      "onde": "carrossel 8 (2026-12-24)"
+    },
+    {
+      "ficheiro": "Screenshot_20261215_190345_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/audi-a6-golf.png",
+      "onde": "carrossel 8 (2026-12-24)"
+    },
+    {
+      "ficheiro": "Screenshot_20260819_171153_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/tres-vendidos.png",
+      "onde": "carrossel 8 (2026-12-24)"
+    },
+    {
+      "ficheiro": "Screenshot_20260810_111746_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/seat-forno.png",
+      "onde": "carrossel 8 (2026-12-24)"
     }
   ],
   "fotos_exemplo_usadas": [
@@ -262,13 +287,88 @@
       "data": "2026-12-18",
       "tipo": "story-venda",
       "tema": "Já fizeste anúncios e não resultou?"
+    },
+    {
+      "data": "2026-12-21",
+      "tipo": "prova",
+      "tema": "Podes tirar o BMW 320d, vendido pelos anúncios"
+    },
+    {
+      "data": "2026-12-21",
+      "tipo": "noticia",
+      "tema": "Elétricos: 45,4% das matrículas de novembro (ACAP) (vídeo)"
+    },
+    {
+      "data": "2026-12-21",
+      "tipo": "story-extra",
+      "tema": "Quase metade dos carros novos já é elétrica"
+    },
+    {
+      "data": "2026-12-21",
+      "tipo": "story-venda",
+      "tema": "Curso: preferes fazer tu os teus anúncios? (macdigital.pt/promover)"
+    },
+    {
+      "data": "2026-12-22",
+      "tipo": "carrossel",
+      "tema": "Porque é que um carro recebe mensagens e outro igual não?"
+    },
+    {
+      "data": "2026-12-22",
+      "tipo": "story-extra",
+      "tema": "Vais comprar um usado? Pede a caderneta de manutenção"
+    },
+    {
+      "data": "2026-12-23",
+      "tipo": "pergunta",
+      "tema": "Quanto tempo até aparecerem os primeiros contactos?"
+    },
+    {
+      "data": "2026-12-23",
+      "tipo": "venda",
+      "tema": "Tens carros parados no stand há semanas? (vídeo)"
+    },
+    {
+      "data": "2026-12-23",
+      "tipo": "story-extra",
+      "tema": "Qual é o carro que mais te pedem este mês?"
+    },
+    {
+      "data": "2026-12-24",
+      "tipo": "carrossel",
+      "tema": "Mais uma, para não fugir à rotina (provas)"
+    },
+    {
+      "data": "2026-12-24",
+      "tipo": "story-extra",
+      "tema": "Vais fazer estrada no Natal? Pneus, luzes e escovas"
+    },
+    {
+      "data": "2026-12-26",
+      "tipo": "lista",
+      "tema": "Como começa um stand novo: a primeira semana"
+    },
+    {
+      "data": "2026-12-26",
+      "tipo": "visual",
+      "tema": "Que cor se vende mais depressa? Branco, cinzento ou vermelho (vídeo)"
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "resumo",
+      "tema": "Resumo semana 21 dez"
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "story-extra",
+      "tema": "Que carro gostavas de ter no stand em 2027?"
     }
   ],
   "notas": [
     "Os prints listados sem nome de ficheiro exato foram usados no carrossel 1; antes de usar um print de 26 out, 10 nov, 13 nov ou com Audi A4 / 'muitas mensagens', confirmar que não é o mesmo.",
     "Os dados de contactos do Windsor (actions_lead, mensagens) vêm a 0 nas contas dos stands: não servem para a story de quarta. Usar números confirmados pelo Diogo.",
     "Screenshot_20260910_115659 (BMW 320d, 'vendido pelos anúncios'): o Diogo autorizou o uso em 2026-12-04, apesar de ser da mesma conversa de dsj.png. Recortar só as mensagens.",
-    "Por usar e bons para a próxima prova: Screenshot_20260819_171153 (3 carros vendidos, 'um pelos anúncios'; cortar o cabeçalho e tapar o nome do stand nas citações) e Screenshot_20260810_111746 ('preparar o Seat para o forno', financiamento)."
+    "2026-12-18: restam 24 prints de WhatsApp por usar e ainda não vistos (de 22/12/2025 a 12/08/2026); nem todos servirão (alguns podem ter valores ou não ser de vendas). Os ficheiros com nome de UUID, 'WhatsApp Image' e 'One UI Home' parecem fotos ou capturas de outro tipo."
   ],
   "prints_postos_de_lado": [
     {
@@ -337,6 +437,40 @@
     {
       "foto": "diogo-secretaria",
       "onde": "story de venda 2026-12-18"
+    },
+    {
+      "foto": "eletrico-carregar-aldeia",
+      "onde": "notícia (vídeo) e story 2026-12-21",
+      "canva": "MAHeEgffJCk"
+    },
+    {
+      "foto": "sedan-parado-chuva",
+      "onde": "venda (vídeo) 2026-12-23",
+      "canva": "MAHeEqqz9WE"
+    },
+    {
+      "foto": "suv-branco-betao",
+      "onde": "visual (vídeo) e story 2026-12-26",
+      "canva": "MAHeEqBcNrg"
+    },
+    {
+      "foto": "suv-cinzento-betao",
+      "onde": "visual (vídeo) e story 2026-12-26",
+      "canva": "MAHeEla_7Js"
+    },
+    {
+      "foto": "suv-vermelho-betao",
+      "onde": "visual (vídeo) e story 2026-12-26",
+      "canva": "MAHeEqw3fis"
+    },
+    {
+      "foto": "estrada-inverno-anoitecer",
+      "onde": "story 2026-12-24",
+      "canva": "MAHeEu6vsok"
+    },
+    {
+      "foto": "hatch-vermelho",
+      "onde": "story 2026-12-22 (não é capa)"
     }
   ]
 }

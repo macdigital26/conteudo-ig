@@ -1,0 +1,95 @@
+{
+ "saida": "2026-12/carrossel7",
+ "slides": [
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Para stands automóveis"
+    },
+    {
+     "t": "h1",
+     "tamanho": 104,
+     "texto": "Dois carros iguais. *Um recebe mensagens. O outro não.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Quase sempre, a diferença está em três coisas."
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "1. A primeira *foto*"
+    },
+    {
+     "t": "body",
+     "texto": "É a montra do anúncio. Frente a 3/4, de dia, com o carro limpo. Se a primeira foto não prende, ninguém passa para a segunda."
+    },
+    {
+     "t": "dica",
+     "titulo": "TESTA",
+     "texto": "Vê a primeira foto no telemóvel, em pequeno. Percebe-se logo que carro é?"
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "2. O *preço* à vista"
+    },
+    {
+     "t": "body",
+     "texto": "Quem não vê o preço muitas vezes nem pergunta. Passa para o carro seguinte."
+    },
+    {
+     "t": "dica",
+     "titulo": "E MAIS",
+     "texto": "Ano, quilómetros e combustível logo no início do texto. O resto vem depois."
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "3. *Quem responde* primeiro"
+    },
+    {
+     "t": "body",
+     "texto": "A mesma pessoa manda mensagem a dois stands pelo mesmo carro. Muitas vezes fica com quem responde primeiro."
+    },
+    {
+     "t": "dica",
+     "titulo": "NA PRÁTICA",
+     "texto": "Guarda respostas rápidas no WhatsApp Business para as perguntas de sempre."
+    }
+   ]
+  },
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 92,
+     "texto": "Foto, preço e rapidez. *O anúncio faz o resto.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Queres que olhe para os anúncios do teu stand?"
+    },
+    {
+     "t": "btn",
+     "texto": "Envia-me STAND por mensagem"
+    }
+   ]
+  }
+ ]
+}

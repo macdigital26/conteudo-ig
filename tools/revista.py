@@ -155,7 +155,19 @@ def story_cara(s):
 <div class="in" style="top:1590px"><span class="btn" style="font-size:46px">{e(s["botao"])}</span></div><div class="sombra" style="height:170px"></div><p class="in" style="bottom:44px;color:#fff;font-size:26px;font-weight:500">Imagem criada com IA.</p></div>'''
 
 
+def story_cor(s):
+    """Story só com cor de fundo (sem foto), para perguntas."""
+    texto = s.get("texto", "#1D2126")
+    escuro = texto.lower() in ("#fff", "#ffffff")
+    return f'''<div class="s st" style="background:{s["fundo"]};color:{texto}">{logo(escuro, top=190)}
+<div class="in" style="top:520px">{placa(s["placa"]) if s.get("placa") else ""}<h1 style="font-size:{s.get("tamanho", 120)}px;margin-top:50px">{e(s["titulo"])}</h1>
+<p style="font-size:46px;line-height:1.35;font-weight:500;margin-top:44px">{e(s.get("sub"))}</p>
+<span class="btn" style="font-size:48px;padding:34px 50px;margin-top:70px">{e(s["botao"])}</span></div></div>'''
+
+
 def story(s):
+    if s.get("so_cor"):
+        return story_cor(s)
     if s.get("cara"):
         return story_cara(s)
     if s.get("festas"):

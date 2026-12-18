@@ -1,0 +1,21 @@
+{
+ "story": {
+  "ficheiro": "stories/2026-12-26-b.jpg",
+  "titulo": "Que cor saía\nprimeiro?",
+  "fotos": [
+   [
+    "suv-branco-betao",
+    -640
+   ],
+   [
+    "suv-cinzento-betao",
+    -640
+   ],
+   [
+    "suv-vermelho-betao",
+    -700
+   ]
+  ],
+  "botao": "Responde 1, 2 ou 3"
+ }
+}

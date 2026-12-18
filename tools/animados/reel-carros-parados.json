@@ -1,0 +1,60 @@
+{
+ "saida": "reels/2026-12-23-carros-parados.mp4",
+ "musica": {
+  "estilo": 1,
+  "compasso": 2.2,
+  "inicio": 0.4
+ },
+ "cenas": [
+  {
+   "t": "foto",
+   "foto": "sedan-parado-chuva",
+   "titulo": "Tens carros\nparados no stand\nhá semanas?",
+   "cor": "#1D2126",
+   "tamanho": 104,
+   "dur": 4
+  },
+  {
+   "t": "lista",
+   "fundo": "#3A4654",
+   "texto": "#FFFFFF",
+   "titulo": "Muitas vezes,\no problema não\né o carro.\nÉ quem o vê.",
+   "tamanho": 104,
+   "itens": [],
+   "dur": 4
+  },
+  {
+   "t": "lista",
+   "fundo": "#F2EEE8",
+   "texto": "#1D2126",
+   "titulo": "O que faço\npelo teu stand:",
+   "tamanho": 96,
+   "itens": [
+    [
+     "Edito as fotos e os vídeos",
+     "Para cada carro aparecer bem apresentado."
+    ],
+    [
+     "Crio um anúncio para cada carro",
+     "No Facebook e no Instagram."
+    ],
+    [
+     "Acompanho até o carro vender",
+     "E ajusto o que for preciso."
+    ]
+   ],
+   "dur": 6.5
+  },
+  {
+   "t": "fim",
+   "fundo": "#14171C",
+   "texto": "#FFFFFF",
+   "titulo": "A primeira análise\nofereço eu.",
+   "sub": "Vejo o teu negócio e sugiro-te\numa estratégia.",
+   "botao": "Envia-me ANÁLISE",
+   "contacto": "Por mensagem ou WhatsApp: 968 409 344",
+   "tamanho": 100,
+   "dur": 5.5
+  }
+ ]
+}
