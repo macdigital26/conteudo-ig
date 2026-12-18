@@ -1,313 +1,353 @@
 {
-  "semana": "2026-12-14",
-  "estado": "aprovado",
-  "hora_publicacao": "12:20 Europe/Lisbon",
-  "stories": [
-    {
-      "data": "2026-12-14",
-      "tipo": "prova",
-      "tag": "Segunda · Resultado real",
-      "pill": "Mensagem de um cliente",
-      "titulo": "Suspende este. *Já recebi sinal.*",
-      "imagem": "provas-publicadas/sinal.png",
-      "largura": 800,
-      "tamanho": 100,
-      "texto": "Quando um carro fica reservado, o anúncio é pausado logo.\nAssim a atenção vai para *os carros que ainda estão à venda.*",
-      "fonte_print": "Screenshot_20260818_135302_WhatsAppBusiness.jpg"
-    },
-    {
-      "data": "2026-12-15",
-      "tipo": "post",
-      "tag": "Terça · Novo post",
-      "titulo": "O Marketplace *não chega?*",
-      "imagem": "2026-12/carrossel5-1.jpg",
-      "botao": "Vê o post no perfil"
-    },
-    {
-      "data": "2026-12-16",
-      "tipo": "pergunta",
-      "tag": "Quarta · Pergunta frequente (sem número novo)",
-      "pergunta": "Preciso de ter site para *fazer anúncios?*",
-      "resposta": "Não. O anúncio pode levar a pessoa *direto para uma mensagem*: WhatsApp, Messenger ou Instagram.\n\nUm site ajuda, mas não é obrigatório para começar.",
-      "nota": "O que não pode faltar é alguém a responder depressa."
-    },
-    {
-      "data": "2026-12-17",
-      "tipo": "post",
-      "tag": "Quinta · Novo post",
-      "titulo": "Mais um vendido *pelos anúncios.*",
-      "imagem": "2026-12/carrossel6-1.jpg",
-      "botao": "Vê o post no perfil"
-    },
-    {
-      "data": "2026-12-18",
-      "tipo": "dica",
-      "tag": "Sexta · Dica rápida",
-      "titulo": "Grava *20 segundos* à volta do carro.",
-      "texto": "Um vídeo curto mostra o que as fotos não mostram: a pintura, as jantes, o interior.\n\nE dá *mais confiança* a quem está do outro lado.",
-      "nota": "Na vertical, devagar e de dia."
-    },
-    {
-      "data": "2026-12-19",
-      "tipo": "lista",
-      "tag": "Sábado · Bastidores",
-      "pill": "Como trabalho",
-      "titulo": "O dia em que *um carro é vendido:*",
-      "itens": [
-        "O stand manda mensagem: pode retirar",
-        "Pauso logo o anúncio desse carro",
-        "Pergunto se foi pelos anúncios"
-      ],
-      "texto": "E entra o próximo carro. *Nenhum anúncio fica a correr para um carro que já saiu.*",
-      "tamanho": 92
-    },
-    {
-      "data": "2026-12-20",
-      "tipo": "resumo",
-      "tag": "Domingo · Resumo",
-      "titulo": "A semana *em resumo*",
-      "itens": [
-        "Marketplace e anúncios: usa os dois",
-        "Vendido pelos anúncios: mensagens reais",
-        "Grava 20 segundos à volta do carro"
-      ],
-      "texto": "Bom domingo. *Até amanhã.*"
-    }
-  ],
-  "carrosseis": [
-    {
-      "data": "2026-12-15",
-      "imagens": [
-        "2026-12/carrossel5-1.jpg",
-        "2026-12/carrossel5-2.jpg",
-        "2026-12/carrossel5-3.jpg",
-        "2026-12/carrossel5-4.jpg",
-        "2026-12/carrossel5-5.jpg"
-      ],
-      "alt": "Carrossel: o Facebook Marketplace não chega? O que os anúncios acrescentam",
-      "legenda": "\"Eu já ponho os carros no Marketplace. Não chega?\"\n\nChega para quem já anda lá à procura. O problema é quem não anda.\n\nE há outra coisa: o Marketplace foi pensado para particulares venderem as suas coisas, não para stands. Quem publica muitos carros a partir do perfil pessoal arrisca que o Facebook tire os anúncios ou bloqueie o acesso ao Marketplace. Com anúncios pagos, esse risco não existe: estás a usar a ferramenta feita para negócios.\n\nO que um anúncio acrescenta:\n1. Aparece no feed e nas stories do Facebook e do Instagram, onde as pessoas já passam tempo\n2. Escolhes a zona: o carro aparece a quem está perto do teu stand\n3. Vês que carros recebem mensagens e mudas o que não está a resultar\n\nNão é um ou o outro. Usa os dois, mas não dependas só do Marketplace. E responde depressa às mensagens que chegam de cada um.\n\nQueres saber como isto funcionaria com os carros do teu stand? Envia-me STAND por mensagem.\n\n#standautomovel #carrosusados #vendercarros #facebookmarketplace #metaads #portugal"
-    },
-    {
-      "data": "2026-12-17",
-      "imagens": [
-        "2026-12/carrossel6-1.jpg",
-        "2026-12/carrossel6-2.jpg",
-        "2026-12/carrossel6-3.jpg",
-        "2026-12/carrossel6-4.jpg",
-        "2026-12/carrossel6-5.jpg"
-      ],
-      "alt": "Carrossel: mensagens reais de stands a dizer que os carros foram vendidos pelos anúncios",
-      "legenda": "\"Mais um vendido pelos teus anúncios.\"\n\nUm Cupra, um Peugeot 308, um Seat Leon, um Renault Clio, um Toyota Aygo. Mensagens reais de stands com quem trabalho (nomes, matrículas e contactos tapados).\n\nQuando um stand me diz que vendeu, pergunto sempre: foi pelos anúncios? Nem todos são. Mas assim sei o que está a funcionar e onde mexer.\n\nCada carro tem o seu anúncio. Quando vende, sai e entra o próximo.\n\nQueres que o teu stand seja o próximo a mandar uma mensagem destas? Comenta STAND ou envia-me mensagem.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
-    },
-    {
-      "data": "2026-12-18",
-      "linha": "venda",
-      "origem": "tools/revista/venda-eu-trato-dos-anuncios.json",
-      "aprovado_pelo_diogo": true,
-      "imagens": [
-        "2026-12/venda-eu-trato-dos-anuncios-1.jpg",
-        "2026-12/venda-eu-trato-dos-anuncios-2.jpg",
-        "2026-12/venda-eu-trato-dos-anuncios-3.jpg",
-        "2026-12/venda-eu-trato-dos-anuncios-4.jpg"
-      ],
-      "alt": "Carrossel: gestão de anúncios para stands, o que está incluído e como começar com uma análise oferecida",
-      "legenda": "Tu vendes carros. Eu trato dos anúncios.\n\nO que faço pelo teu stand:\n• Edito as fotos e os vídeos de cada carro\n• Crio e publico um anúncio para cada um, no Facebook e no Instagram\n• Acompanho o anúncio até o carro vender\n\nPara começar, não precisas de decidir nada. Analiso o teu negócio e sugiro-te uma estratégia. Essa análise ofereço eu.\n\nEnvia-me ANÁLISE por mensagem, ou fala comigo no WhatsApp: 968 409 344.\n\nImagem ilustrativa criada com IA.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
-    }
-  ],
-  "reels": [
-    {
-      "data": "2026-12-16",
-      "video": "reels/2026-12-16-iuc.mp4",
-      "legenda": "O IUC vai deixar de ser pago no mês da matrícula.\n\nA partir de 1 de janeiro de 2027 passa a ter datas fixas, iguais para toda a gente.\n\nEm 2027:\n• Até 500 €: paga-se em outubro\n• Acima de 500 €: julho e outubro (ou tudo em julho)\n\nA partir de 2028:\n• Até 100 €: abril\n• De 100 € a 500 €: abril e outubro\n• Acima de 500 €: abril, julho e outubro\n\nSe tens um stand, prepara a resposta: quem vem ver um carro vai perguntar. E se escreves o mês do IUC nos anúncios, revê esses textos antes de janeiro.\n\nGuarda este post para teres as datas à mão.\n\nFonte: Decreto-Lei n.º 161/2026. Informação geral, confirma o teu caso com o contabilista.\nImagem ilustrativa criada com IA.\n\n#iuc #iuc2027 #standautomovel #carrosusados #automovel #portugal",
-      "tema": "Carrossel: novas datas de pagamento do IUC em 2027 e 2028",
-      "substitui_carrossel": "tools/revista/noticia-iuc-2027.json",
-      "aprovado_pelo_diogo": true,
-      "capa_ms": 2200
-    },
-    {
-      "data": "2026-12-19",
-      "video": "reels/2026-12-19-carros.mp4",
-      "legenda": "Três carros acabados de chegar ao stand. Qual saía primeiro?\n\n1. Citadino a gasolina\n2. Carrinha a gasóleo\n3. SUV elétrico\n\nComenta 1, 2 ou 3 e diz de que zona és. Aposto que a resposta muda de terra para terra.\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #carroseletricos #vendercarros #automovel #portugal",
-      "tema": "Carrossel: citadino a gasolina, carrinha a gasóleo ou SUV elétrico, qual saía primeiro do stand",
-      "substitui_carrossel": "tools/revista/visual-qual-saia-primeiro.json",
-      "aprovado_pelo_diogo": true,
-      "capa_ms": 1800
-    }
-  ],
-  "registo": [
-    {
-      "data": "2026-12-14",
-      "o_que": "story",
-      "rede": "instagram",
-      "id": "18149687311587523"
-    },
-    {
-      "data": "2026-12-14",
-      "o_que": "story",
-      "rede": "facebook",
-      "id": "1242610768290431"
-    },
-    {
-      "data": "2026-12-15",
-      "o_que": "story",
-      "rede": "instagram",
-      "id": "18098371109661200"
-    },
-    {
-      "data": "2026-12-15",
-      "o_que": "story",
-      "rede": "facebook",
-      "id": "1512574984133693"
-    },
-    {
-      "data": "2026-12-15",
-      "o_que": "carrossel",
-      "rede": "instagram",
-      "id": "17963749170014901"
-    },
-    {
-      "data": "2026-12-15",
-      "o_que": "carrossel",
-      "rede": "facebook",
-      "id": "191860497337116_122250274316125570"
-    },
-    {
-      "data": "2026-12-16",
-      "o_que": "story",
-      "rede": "instagram",
-      "id": "17948280912167213"
-    },
-    {
-      "data": "2026-12-16",
-      "o_que": "story",
-      "rede": "facebook",
-      "id": "2095177407807958"
-    },
-    {
-      "data": "2026-12-16",
-      "o_que": "story-extra",
-      "rede": "instagram",
-      "id": "18077595368494874",
-      "ficheiro": "stories/2026-12-16-b.jpg"
-    },
-    {
-      "data": "2026-12-16",
-      "o_que": "story-extra",
-      "rede": "facebook",
-      "id": "1524235489577642",
-      "ficheiro": "stories/2026-12-16-b.jpg"
-    },
-    {
-      "data": "2026-12-16",
-      "o_que": "reel",
-      "rede": "instagram",
-      "id": "17895195597498505"
-    },
-    {
-      "data": "2026-12-16",
-      "o_que": "reel",
-      "rede": "facebook",
-      "id": "191860497337116_122250377942125570"
-    },
-    {
-      "data": "2026-12-17",
-      "o_que": "story",
-      "rede": "instagram",
-      "id": "18123384662060487"
-    },
-    {
-      "data": "2026-12-17",
-      "o_que": "story",
-      "rede": "facebook",
-      "id": "1477532554448220"
-    },
-    {
-      "data": "2026-12-17",
-      "o_que": "story-extra",
-      "rede": "instagram",
-      "id": "18112728491339550",
-      "ficheiro": "stories/2026-12-17-b.jpg"
-    },
-    {
-      "data": "2026-12-17",
-      "o_que": "story-extra",
-      "rede": "facebook",
-      "id": "1302827652065901",
-      "ficheiro": "stories/2026-12-17-b.jpg"
-    },
-    {
-      "data": "2026-12-17",
-      "o_que": "story-extra",
-      "rede": "instagram",
-      "id": "18122691980521430",
-      "ficheiro": "stories/2026-12-17-c.jpg"
-    },
-    {
-      "data": "2026-12-17",
-      "o_que": "story-extra",
-      "rede": "facebook",
-      "id": "1524989119551238",
-      "ficheiro": "stories/2026-12-17-c.jpg"
-    },
-    {
-      "data": "2026-12-17",
-      "o_que": "carrossel",
-      "rede": "instagram",
-      "id": "18116630192177381"
-    },
-    {
-      "data": "2026-12-17",
-      "o_que": "carrossel",
-      "rede": "facebook",
-      "id": "191860497337116_122250493286125570"
-    }
-  ],
-  "reel_guiao": {
-    "estado": "guião de 2026-12-07 ainda à espera do vídeo do Diogo",
-    "texto": "(ver plano/semana-2026-12-07.json)"
+ "semana": "2026-12-14",
+ "estado": "aprovado",
+ "hora_publicacao": "12:20 Europe/Lisbon",
+ "stories": [
+  {
+   "data": "2026-12-14",
+   "tipo": "prova",
+   "tag": "Segunda · Resultado real",
+   "pill": "Mensagem de um cliente",
+   "titulo": "Suspende este. *Já recebi sinal.*",
+   "imagem": "provas-publicadas/sinal.png",
+   "largura": 800,
+   "tamanho": 100,
+   "texto": "Quando um carro fica reservado, o anúncio é pausado logo.\nAssim a atenção vai para *os carros que ainda estão à venda.*",
+   "fonte_print": "Screenshot_20260818_135302_WhatsAppBusiness.jpg"
   },
-  "stories_extra": [
-    {
-      "data": "2026-12-16",
-      "ficheiro": "stories/2026-12-16-b.jpg",
-      "tema": "IUC 2027",
-      "aprovado_pelo_diogo": true
-    },
-    {
-      "data": "2026-12-17",
-      "ficheiro": "stories/2026-12-17-b.jpg",
-      "tema": "A procura de elétricos usados subiu 59%.",
-      "aprovado_pelo_diogo": true
-    },
-    {
-      "data": "2026-12-17",
-      "ficheiro": "stories/2026-12-17-c.jpg",
-      "tema": "Venda: tens um stand? Eu trato dos teus anúncios",
-      "aprovado_pelo_diogo": true
-    },
-    {
-      "data": "2026-12-18",
-      "ficheiro": "stories/2026-12-18-b.jpg",
-      "tema": "O frio tira autonomia a um elétrico.",
-      "aprovado_pelo_diogo": true
-    },
-    {
-      "data": "2026-12-18",
-      "ficheiro": "stories/2026-12-18-c.mp4",
-      "tema": "Venda: já fizeste anúncios e não resultou? (com a cara do Diogo)",
-      "aprovado_pelo_diogo": true
-    },
-    {
-      "data": "2026-12-19",
-      "ficheiro": "stories/2026-12-19-b.jpg",
-      "tema": "Qual saía primeiro do teu stand?",
-      "aprovado_pelo_diogo": true
-    },
-    {
-      "data": "2026-12-20",
-      "ficheiro": "stories/2026-12-20-b.jpg",
-      "tema": "Fazes 100 km por dia. O que compravas?",
-      "aprovado_pelo_diogo": true
-    }
-  ]
+  {
+   "data": "2026-12-15",
+   "tipo": "post",
+   "tag": "Terça · Novo post",
+   "titulo": "O Marketplace *não chega?*",
+   "imagem": "2026-12/carrossel5-1.jpg",
+   "botao": "Vê o post no perfil"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "pergunta",
+   "tag": "Quarta · Pergunta frequente (sem número novo)",
+   "pergunta": "Preciso de ter site para *fazer anúncios?*",
+   "resposta": "Não. O anúncio pode levar a pessoa *direto para uma mensagem*: WhatsApp, Messenger ou Instagram.\n\nUm site ajuda, mas não é obrigatório para começar.",
+   "nota": "O que não pode faltar é alguém a responder depressa."
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "post",
+   "tag": "Quinta · Novo post",
+   "titulo": "Mais um vendido *pelos anúncios.*",
+   "imagem": "2026-12/carrossel6-1.jpg",
+   "botao": "Vê o post no perfil"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "dica",
+   "tag": "Sexta · Dica rápida",
+   "titulo": "Grava *20 segundos* à volta do carro.",
+   "texto": "Um vídeo curto mostra o que as fotos não mostram: a pintura, as jantes, o interior.\n\nE dá *mais confiança* a quem está do outro lado.",
+   "nota": "Na vertical, devagar e de dia."
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "lista",
+   "tag": "Sábado · Bastidores",
+   "pill": "Como trabalho",
+   "titulo": "O dia em que *um carro é vendido:*",
+   "itens": [
+    "O stand manda mensagem: pode retirar",
+    "Pauso logo o anúncio desse carro",
+    "Pergunto se foi pelos anúncios"
+   ],
+   "texto": "E entra o próximo carro. *Nenhum anúncio fica a correr para um carro que já saiu.*",
+   "tamanho": 92
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "resumo",
+   "tag": "Domingo · Resumo",
+   "titulo": "A semana *em resumo*",
+   "itens": [
+    "Marketplace e anúncios: usa os dois",
+    "Vendido pelos anúncios: mensagens reais",
+    "Grava 20 segundos à volta do carro"
+   ],
+   "texto": "Bom domingo. *Até amanhã.*"
+  }
+ ],
+ "carrosseis": [
+  {
+   "data": "2026-12-15",
+   "imagens": [
+    "2026-12/carrossel5-1.jpg",
+    "2026-12/carrossel5-2.jpg",
+    "2026-12/carrossel5-3.jpg",
+    "2026-12/carrossel5-4.jpg",
+    "2026-12/carrossel5-5.jpg"
+   ],
+   "alt": "Carrossel: o Facebook Marketplace não chega? O que os anúncios acrescentam",
+   "legenda": "\"Eu já ponho os carros no Marketplace. Não chega?\"\n\nChega para quem já anda lá à procura. O problema é quem não anda.\n\nE há outra coisa: o Marketplace foi pensado para particulares venderem as suas coisas, não para stands. Quem publica muitos carros a partir do perfil pessoal arrisca que o Facebook tire os anúncios ou bloqueie o acesso ao Marketplace. Com anúncios pagos, esse risco não existe: estás a usar a ferramenta feita para negócios.\n\nO que um anúncio acrescenta:\n1. Aparece no feed e nas stories do Facebook e do Instagram, onde as pessoas já passam tempo\n2. Escolhes a zona: o carro aparece a quem está perto do teu stand\n3. Vês que carros recebem mensagens e mudas o que não está a resultar\n\nNão é um ou o outro. Usa os dois, mas não dependas só do Marketplace. E responde depressa às mensagens que chegam de cada um.\n\nQueres saber como isto funcionaria com os carros do teu stand? Envia-me STAND por mensagem.\n\n#standautomovel #carrosusados #vendercarros #facebookmarketplace #metaads #portugal"
+  },
+  {
+   "data": "2026-12-17",
+   "imagens": [
+    "2026-12/carrossel6-1.jpg",
+    "2026-12/carrossel6-2.jpg",
+    "2026-12/carrossel6-3.jpg",
+    "2026-12/carrossel6-4.jpg",
+    "2026-12/carrossel6-5.jpg"
+   ],
+   "alt": "Carrossel: mensagens reais de stands a dizer que os carros foram vendidos pelos anúncios",
+   "legenda": "\"Mais um vendido pelos teus anúncios.\"\n\nUm Cupra, um Peugeot 308, um Seat Leon, um Renault Clio, um Toyota Aygo. Mensagens reais de stands com quem trabalho (nomes, matrículas e contactos tapados).\n\nQuando um stand me diz que vendeu, pergunto sempre: foi pelos anúncios? Nem todos são. Mas assim sei o que está a funcionar e onde mexer.\n\nCada carro tem o seu anúncio. Quando vende, sai e entra o próximo.\n\nQueres que o teu stand seja o próximo a mandar uma mensagem destas? Comenta STAND ou envia-me mensagem.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
+  },
+  {
+   "data": "2026-12-18",
+   "linha": "venda",
+   "origem": "tools/revista/venda-eu-trato-dos-anuncios.json",
+   "aprovado_pelo_diogo": true,
+   "imagens": [
+    "2026-12/venda-eu-trato-dos-anuncios-1.jpg",
+    "2026-12/venda-eu-trato-dos-anuncios-2.jpg",
+    "2026-12/venda-eu-trato-dos-anuncios-3.jpg",
+    "2026-12/venda-eu-trato-dos-anuncios-4.jpg"
+   ],
+   "alt": "Carrossel: gestão de anúncios para stands, o que está incluído e como começar com uma análise oferecida",
+   "legenda": "Tu vendes carros. Eu trato dos anúncios.\n\nO que faço pelo teu stand:\n• Edito as fotos e os vídeos de cada carro\n• Crio e publico um anúncio para cada um, no Facebook e no Instagram\n• Acompanho o anúncio até o carro vender\n\nPara começar, não precisas de decidir nada. Analiso o teu negócio e sugiro-te uma estratégia. Essa análise ofereço eu.\n\nEnvia-me ANÁLISE por mensagem, ou fala comigo no WhatsApp: 968 409 344.\n\nImagem ilustrativa criada com IA.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
+  }
+ ],
+ "reels": [
+  {
+   "data": "2026-12-16",
+   "video": "reels/2026-12-16-iuc.mp4",
+   "legenda": "O IUC vai deixar de ser pago no mês da matrícula.\n\nA partir de 1 de janeiro de 2027 passa a ter datas fixas, iguais para toda a gente.\n\nEm 2027:\n• Até 500 €: paga-se em outubro\n• Acima de 500 €: julho e outubro (ou tudo em julho)\n\nA partir de 2028:\n• Até 100 €: abril\n• De 100 € a 500 €: abril e outubro\n• Acima de 500 €: abril, julho e outubro\n\nSe tens um stand, prepara a resposta: quem vem ver um carro vai perguntar. E se escreves o mês do IUC nos anúncios, revê esses textos antes de janeiro.\n\nGuarda este post para teres as datas à mão.\n\nFonte: Decreto-Lei n.º 161/2026. Informação geral, confirma o teu caso com o contabilista.\nImagem ilustrativa criada com IA.\n\n#iuc #iuc2027 #standautomovel #carrosusados #automovel #portugal",
+   "tema": "Carrossel: novas datas de pagamento do IUC em 2027 e 2028",
+   "substitui_carrossel": "tools/revista/noticia-iuc-2027.json",
+   "aprovado_pelo_diogo": true,
+   "capa_ms": 2200
+  },
+  {
+   "data": "2026-12-19",
+   "video": "reels/2026-12-19-carros.mp4",
+   "legenda": "Três carros acabados de chegar ao stand. Qual saía primeiro?\n\n1. Citadino a gasolina\n2. Carrinha a gasóleo\n3. SUV elétrico\n\nComenta 1, 2 ou 3 e diz de que zona és. Aposto que a resposta muda de terra para terra.\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #carroseletricos #vendercarros #automovel #portugal",
+   "tema": "Carrossel: citadino a gasolina, carrinha a gasóleo ou SUV elétrico, qual saía primeiro do stand",
+   "substitui_carrossel": "tools/revista/visual-qual-saia-primeiro.json",
+   "aprovado_pelo_diogo": true,
+   "capa_ms": 1800
+  }
+ ],
+ "registo": [
+  {
+   "data": "2026-12-14",
+   "o_que": "story",
+   "rede": "instagram",
+   "id": "18149687311587523"
+  },
+  {
+   "data": "2026-12-14",
+   "o_que": "story",
+   "rede": "facebook",
+   "id": "1242610768290431"
+  },
+  {
+   "data": "2026-12-15",
+   "o_que": "story",
+   "rede": "instagram",
+   "id": "18098371109661200"
+  },
+  {
+   "data": "2026-12-15",
+   "o_que": "story",
+   "rede": "facebook",
+   "id": "1512574984133693"
+  },
+  {
+   "data": "2026-12-15",
+   "o_que": "carrossel",
+   "rede": "instagram",
+   "id": "17963749170014901"
+  },
+  {
+   "data": "2026-12-15",
+   "o_que": "carrossel",
+   "rede": "facebook",
+   "id": "191860497337116_122250274316125570"
+  },
+  {
+   "data": "2026-12-16",
+   "o_que": "story",
+   "rede": "instagram",
+   "id": "17948280912167213"
+  },
+  {
+   "data": "2026-12-16",
+   "o_que": "story",
+   "rede": "facebook",
+   "id": "2095177407807958"
+  },
+  {
+   "data": "2026-12-16",
+   "o_que": "story-extra",
+   "rede": "instagram",
+   "id": "18077595368494874",
+   "ficheiro": "stories/2026-12-16-b.jpg"
+  },
+  {
+   "data": "2026-12-16",
+   "o_que": "story-extra",
+   "rede": "facebook",
+   "id": "1524235489577642",
+   "ficheiro": "stories/2026-12-16-b.jpg"
+  },
+  {
+   "data": "2026-12-16",
+   "o_que": "reel",
+   "rede": "instagram",
+   "id": "17895195597498505"
+  },
+  {
+   "data": "2026-12-16",
+   "o_que": "reel",
+   "rede": "facebook",
+   "id": "191860497337116_122250377942125570"
+  },
+  {
+   "data": "2026-12-17",
+   "o_que": "story",
+   "rede": "instagram",
+   "id": "18123384662060487"
+  },
+  {
+   "data": "2026-12-17",
+   "o_que": "story",
+   "rede": "facebook",
+   "id": "1477532554448220"
+  },
+  {
+   "data": "2026-12-17",
+   "o_que": "story-extra",
+   "rede": "instagram",
+   "id": "18112728491339550",
+   "ficheiro": "stories/2026-12-17-b.jpg"
+  },
+  {
+   "data": "2026-12-17",
+   "o_que": "story-extra",
+   "rede": "facebook",
+   "id": "1302827652065901",
+   "ficheiro": "stories/2026-12-17-b.jpg"
+  },
+  {
+   "data": "2026-12-17",
+   "o_que": "story-extra",
+   "rede": "instagram",
+   "id": "18122691980521430",
+   "ficheiro": "stories/2026-12-17-c.jpg"
+  },
+  {
+   "data": "2026-12-17",
+   "o_que": "story-extra",
+   "rede": "facebook",
+   "id": "1524989119551238",
+   "ficheiro": "stories/2026-12-17-c.jpg"
+  },
+  {
+   "data": "2026-12-17",
+   "o_que": "carrossel",
+   "rede": "instagram",
+   "id": "18116630192177381"
+  },
+  {
+   "data": "2026-12-17",
+   "o_que": "carrossel",
+   "rede": "facebook",
+   "id": "191860497337116_122250493286125570"
+  },
+  {
+   "data": "2026-12-18",
+   "o_que": "story",
+   "rede": "instagram",
+   "id": "18139202323665878"
+  },
+  {
+   "data": "2026-12-18",
+   "o_que": "story",
+   "rede": "facebook",
+   "id": "1614517794051610"
+  },
+  {
+   "data": "2026-12-18",
+   "o_que": "story-extra",
+   "rede": "instagram",
+   "id": "18224010343349617",
+   "ficheiro": "stories/2026-12-18-b.jpg"
+  },
+  {
+   "data": "2026-12-18",
+   "o_que": "story-extra",
+   "rede": "facebook",
+   "id": "1064156830099240",
+   "ficheiro": "stories/2026-12-18-b.jpg"
+  },
+  {
+   "data": "2026-12-18",
+   "o_que": "story-extra",
+   "rede": "instagram",
+   "id": "18065125496803295",
+   "ficheiro": "stories/2026-12-18-c.mp4"
+  },
+  {
+   "data": "2026-12-18",
+   "o_que": "story-extra",
+   "rede": "facebook",
+   "id": "4350943941862405",
+   "ficheiro": "stories/2026-12-18-c.mp4"
+  }
+ ],
+ "reel_guiao": {
+  "estado": "guião de 2026-12-07 ainda à espera do vídeo do Diogo",
+  "texto": "(ver plano/semana-2026-12-07.json)"
+ },
+ "stories_extra": [
+  {
+   "data": "2026-12-16",
+   "ficheiro": "stories/2026-12-16-b.jpg",
+   "tema": "IUC 2027",
+   "aprovado_pelo_diogo": true
+  },
+  {
+   "data": "2026-12-17",
+   "ficheiro": "stories/2026-12-17-b.jpg",
+   "tema": "A procura de elétricos usados subiu 59%.",
+   "aprovado_pelo_diogo": true
+  },
+  {
+   "data": "2026-12-17",
+   "ficheiro": "stories/2026-12-17-c.jpg",
+   "tema": "Venda: tens um stand? Eu trato dos teus anúncios",
+   "aprovado_pelo_diogo": true
+  },
+  {
+   "data": "2026-12-18",
+   "ficheiro": "stories/2026-12-18-b.jpg",
+   "tema": "O frio tira autonomia a um elétrico.",
+   "aprovado_pelo_diogo": true
+  },
+  {
+   "data": "2026-12-18",
+   "ficheiro": "stories/2026-12-18-c.mp4",
+   "tema": "Venda: já fizeste anúncios e não resultou? (com a cara do Diogo)",
+   "aprovado_pelo_diogo": true
+  },
+  {
+   "data": "2026-12-19",
+   "ficheiro": "stories/2026-12-19-b.jpg",
+   "tema": "Qual saía primeiro do teu stand?",
+   "aprovado_pelo_diogo": true
+  },
+  {
+   "data": "2026-12-20",
+   "ficheiro": "stories/2026-12-20-b.jpg",
+   "tema": "Fazes 100 km por dia. O que compravas?",
+   "aprovado_pelo_diogo": true
+  }
+ ]
 }
