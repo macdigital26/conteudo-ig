@@ -1,0 +1,14 @@
+{
+ "story": {
+  "ficheiro": "stories/2026-12-24-festas.jpg",
+  "festas": true,
+  "foto": "estrada-inverno-anoitecer",
+  "fundo": "#2E4775",
+  "titulo": "Boas festas.",
+  "sub": "Se vais fazer estrada para estar\ncom os teus, boa viagem.\nAproveita estes dias.",
+  "assina": "Diogo Machado",
+  "tamanho": 150,
+  "chao": "#141821",
+  "fade": 110
+ }
+}

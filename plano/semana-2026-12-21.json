@@ -199,5 +199,15 @@
     "estado": "novo guião para o Diogo gravar na semana de 21/12 (o de 07/12 continua por gravar)",
     "texto": "Toda a gente me pergunta se os anúncios funcionam. A minha resposta é: depende do que está por trás. Uma boa primeira foto, o preço à vista e alguém a responder depressa. Isso é metade do trabalho. A outra metade é pôr cada carro à frente de quem o procura, perto do teu stand. E é dessa parte que eu trato. Se queres saber como isto ficava no teu stand, envia-me STAND por mensagem."
   },
-  "aprovado_em": "2026-12-18"
+  "aprovado_em": "2026-12-18",
+  "stories_extra_pendentes": [
+    {
+      "data": "2026-12-24",
+      "ficheiro": "stories/2026-12-24-festas.jpg",
+      "tema": "Boas festas (véspera de Natal)",
+      "origem": "tools/revista/story-boas-festas-24.json",
+      "substitui": "stories/2026-12-24-b.jpg",
+      "aprovado_pelo_diogo": false
+    }
+  ]
 }
