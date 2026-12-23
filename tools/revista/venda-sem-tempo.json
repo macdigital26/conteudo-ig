@@ -1,0 +1,63 @@
+{
+ "saida": "2026-12/venda-sem-tempo",
+ "slides": [
+  {
+   "t": "foto_texto",
+   "foto": "stand-interior-fim-de-tarde-topo",
+   "titulo": "Não tens tempo\npara tratar\ndos anúncios?",
+   "sub": "É normal. Tens um stand para gerir.",
+   "tamanho": 92
+  },
+  {
+   "t": "cor",
+   "fundo": "#F2EEE8",
+   "texto": "#1D2126",
+   "titulo": "Isso fica\ncomigo",
+   "itens": [
+    [
+     "Edito as fotos e os vídeos",
+     "Para cada carro aparecer bem apresentado."
+    ],
+    [
+     "Crio e publico os anúncios",
+     "Um para cada carro, no Facebook e no Instagram."
+    ],
+    [
+     "Acompanho até o carro vender",
+     "E tiro o anúncio quando o carro sai."
+    ]
+   ]
+  },
+  {
+   "t": "cor",
+   "fundo": "#1F3B2D",
+   "texto": "#FFFFFF",
+   "logo_claro": true,
+   "passos": true,
+   "titulo": "Como\ncomeçamos",
+   "itens": [
+    [
+     "Envias-me mensagem",
+     "Com a palavra ANÁLISE."
+    ],
+    [
+     "Analiso o teu negócio",
+     "Os carros que tens e como os anuncias."
+    ],
+    [
+     "Sugiro-te uma estratégia",
+     "E decides com calma se queres avançar."
+    ]
+   ]
+  },
+  {
+   "t": "foto_texto",
+   "foto": "stand-interior-fim-de-tarde-topo",
+   "tamanho": 88,
+   "titulo": "Tu tratas\ndos clientes.\nEu, dos anúncios.",
+   "sub": "A primeira análise ofereço eu.",
+   "botao": "Envia-me ANÁLISE",
+   "contacto": "Por mensagem no Instagram ou no Facebook"
+  }
+ ]
+}

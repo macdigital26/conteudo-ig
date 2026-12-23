@@ -2,17 +2,205 @@
   "semana": "2026-12-28",
   "estado": "pendente",
   "hora_publicacao": "12:20 Europe/Lisbon",
-  "nota": "Criado em 2026-12-15 só com a story de boas festas. A preparação de sexta completa o resto sem apagar esta entrada. Em 2027-01-01 sai só esta story.",
-  "stories": [],
+  "nota": "Semana de Ano Novo (README): a 01/01 sai só a story de boas festas (já aprovada); o post de venda passa para quarta 30/12 (carrossel, a sexta alterna) e a 31/12 não há story de venda. Story de venda de 28/12 é a normal (o curso volta a 04/01). Sem Reel do Diogo esta semana (semana 4). Preparação antecipada a 2026-12-23 por causa do Natal.",
+  "stories": [
+    {
+      "data": "2026-12-28",
+      "tipo": "prova",
+      "tag": "Segunda · Resultado real",
+      "pill": "Mensagem de um cliente",
+      "titulo": "\"Tás a ficar *sem stock.*\"",
+      "imagem": "provas-publicadas/sem-stock.png",
+      "largura": 620,
+      "tamanho": 96,
+      "texto": "Quando uma máquina sai, o anúncio sai com ela.\n*E entra a próxima.*",
+      "fonte_print": "Screenshot_20260727_153141_WhatsAppBusiness.jpg"
+    },
+    {
+      "data": "2026-12-29",
+      "tipo": "post",
+      "tag": "Terça · Novo post",
+      "titulo": "Esconder um risco *pode custar a venda.*",
+      "imagem": "2026-12/carrossel9-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2026-12-30",
+      "tipo": "pergunta",
+      "tag": "Quarta · Pergunta frequente (sem número novo)",
+      "pergunta": "Vale a pena anunciar *carros mais baratos?*",
+      "resposta": "Sim, também têm quem os procure. Muitas vezes é o primeiro carro de alguém.\n\nO que conta é o mesmo: *boas fotos, descrição clara e resposta rápida.*",
+      "nota": "Cada carro tem o seu público."
+    },
+    {
+      "data": "2026-12-31",
+      "tipo": "post",
+      "tag": "Quinta · Novo post",
+      "titulo": "2026 em *mensagens de stands.*",
+      "imagem": "2026-12/carrossel10-1.jpg",
+      "botao": "Vê o post no perfil"
+    },
+    {
+      "data": "2027-01-02",
+      "tipo": "lista",
+      "tag": "Sábado · Bastidores",
+      "pill": "Como trabalho",
+      "titulo": "Como escolho *a zona de cada anúncio:*",
+      "itens": [
+        "Começo pela zona do stand e pelos concelhos à volta",
+        "Vejo de onde chegam as mensagens",
+        "Ajusto a zona carro a carro"
+      ],
+      "texto": "O objetivo é o anúncio chegar *a quem pode mesmo vir ver o carro.*",
+      "tamanho": 90
+    },
+    {
+      "data": "2027-01-03",
+      "tipo": "resumo",
+      "tag": "Domingo · Resumo",
+      "titulo": "A semana *em resumo*",
+      "itens": [
+        "Elétrico usado: pede o relatório da bateria",
+        "Mostrar os defeitos pequenos dá confiança",
+        "2026 em mensagens de stands"
+      ],
+      "texto": "Bom ano. *Até amanhã.*"
+    }
+  ],
   "stories_extra": [
+    {
+      "data": "2026-12-28",
+      "ficheiro": "stories/2026-12-28-b.jpg",
+      "tema": "Vais comprar um elétrico usado? (chama para o vídeo)",
+      "origem": "tools/revista/story-eletrico-usado.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-28",
+      "ficheiro": "stories/2026-12-28-c.jpg",
+      "tema": "Venda (ângulo: um problema do stand): os teus carros aparecem a quem procura carro?",
+      "origem": "tools/revista/story-venda-2026-12-28.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-29",
+      "ficheiro": "stories/2026-12-29-b.jpg",
+      "tema": "Dica para quem compra: vai ver um usado de dia",
+      "origem": "tools/revista/story-ver-de-dia.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-30",
+      "ficheiro": "stories/2026-12-30-b.jpg",
+      "tema": "Pergunta: qual foi o carro que mais vendeste em 2026?",
+      "origem": "tools/revista/story-mais-vendido-2026.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2026-12-31",
+      "ficheiro": "stories/2026-12-31-b.jpg",
+      "tema": "Passagem de ano: se beberes, não conduzas (sem venda)",
+      "origem": "tools/revista/story-passagem-de-ano.json",
+      "aprovado_pelo_diogo": false
+    },
     {
       "data": "2027-01-01",
       "ficheiro": "stories/2027-01-01-festas.jpg",
       "tema": "Feliz 2027",
       "aprovado_pelo_diogo": true
+    },
+    {
+      "data": "2027-01-02",
+      "ficheiro": "stories/2027-01-02-b.jpg",
+      "tema": "Mesmo carro, duas luzes (chama para o vídeo)",
+      "origem": "tools/revista/story-duas-luzes.json",
+      "aprovado_pelo_diogo": false
+    },
+    {
+      "data": "2027-01-03",
+      "ficheiro": "stories/2027-01-03-b.jpg",
+      "tema": "Pneus: o mínimo legal do piso é 1,6 mm",
+      "origem": "tools/revista/story-pneus-minimo.json",
+      "aprovado_pelo_diogo": false,
+      "fontes": [
+        "https://4gnews.pt/poucos-condutores-sabem-disto-mas-este-detalhe-nos-pneus-leva-ao-chumbo-do-carro-na-inspecao/",
+        "https://www.continental-tires.com/pt/pt/b2c/tire-knowledge/tread-depth.html"
+      ]
     }
   ],
-  "carrosseis": [],
-  "reels": [],
-  "registo": []
+  "carrosseis": [
+    {
+      "data": "2026-12-29",
+      "linha": "anuncios",
+      "origem": "tools/carrosseis/carrossel9.json",
+      "aprovado_pelo_diogo": false,
+      "imagens": [
+        "2026-12/carrossel9-1.jpg",
+        "2026-12/carrossel9-2.jpg",
+        "2026-12/carrossel9-3.jpg",
+        "2026-12/carrossel9-4.jpg",
+        "2026-12/carrossel9-5.jpg"
+      ],
+      "alt": "Carrossel: porque é que mostrar os defeitos pequenos de um carro usado dá confiança a quem compra",
+      "legenda": "Esconder um risco pode custar a venda.\n\nQuem procura um usado sabe que nenhum carro é perfeito. Se as fotos parecem boas demais, a pessoa pergunta-se o que falta ver.\n\nTrês coisas que ajudam:\n\n1. Fotografa os defeitos pequenos. Um risco, uma jante raspada, um banco gasto. De perto e com boa luz.\n\n2. Escreve-os na descrição. Uma linha chega: \"risco ligeiro no para-choques traseiro, ver foto 8\". Assim ninguém faz quilómetros para ter uma surpresa.\n\n3. Separa o pequeno do grave. Marcas de uso mostram-se. Uma avaria resolve-se ou explica-se antes, e o preço acompanha. E diz também o que foi feito: revisão, pneus, correia.\n\nFotos honestas, menos surpresas no dia da visita.\n\nQueres que olhe para os anúncios do teu stand? Envia-me STAND por mensagem.\n\n#standautomovel #carrosusados #vendercarros #anuncios #metaads #portugal"
+    },
+    {
+      "data": "2026-12-30",
+      "linha": "venda",
+      "origem": "tools/revista/venda-sem-tempo.json",
+      "aprovado_pelo_diogo": false,
+      "imagens": [
+        "2026-12/venda-sem-tempo-1.jpg",
+        "2026-12/venda-sem-tempo-2.jpg",
+        "2026-12/venda-sem-tempo-3.jpg",
+        "2026-12/venda-sem-tempo-4.jpg"
+      ],
+      "alt": "Carrossel: não tens tempo para tratar dos anúncios? O que o Diogo faz pelo stand e como começar",
+      "tema": "Venda (ângulo: uma objeção): não tenho tempo para os anúncios",
+      "legenda": "Não tens tempo para tratar dos anúncios?\n\nÉ normal. Tens clientes para atender, carros para preparar e um stand para gerir.\n\nO que fica comigo:\n• Edito as fotos e os vídeos de cada carro\n• Crio e publico um anúncio para cada um, no Facebook e no Instagram\n• Acompanho o anúncio até o carro vender, e tiro-o quando o carro sai\n\nTu tratas dos clientes. Eu, dos anúncios.\n\nPara começar, analiso o teu negócio e sugiro-te uma estratégia. Essa primeira análise ofereço eu.\n\nEnvia-me ANÁLISE por mensagem.\n\nImagem ilustrativa criada com IA.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
+    },
+    {
+      "data": "2026-12-31",
+      "linha": "anuncios",
+      "origem": "tools/carrosseis/carrossel10.json",
+      "aprovado_pelo_diogo": false,
+      "imagens": [
+        "2026-12/carrossel10-1.jpg",
+        "2026-12/carrossel10-2.jpg",
+        "2026-12/carrossel10-3.jpg",
+        "2026-12/carrossel10-4.jpg",
+        "2026-12/carrossel10-5.jpg"
+      ],
+      "alt": "Carrossel: mensagens reais de stands em 2026 a pedir para retirar anúncios de carros vendidos ou reservados",
+      "legenda": "2026 em mensagens de stands.\n\nUm Captur vendido pelos anúncios. Um BMW 420d vendido num domingo. Um camião Mercedes, \"mais um que veio da tua parte\". Uma Fiorino reservada. E um stand a dizer que a quantidade de contactos foi incrível.\n\nMensagens reais, com nomes e contactos tapados. Nem todas as vendas vêm dos anúncios, e é por isso que pergunto sempre: assim sei o que está a funcionar.\n\nObrigado a todos os stands com quem trabalhei este ano. Venha 2027.\n\nQueres ver como isto funcionaria no teu stand? Comenta STAND ou envia-me mensagem.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
+    }
+  ],
+  "reels": [
+    {
+      "data": "2026-12-28",
+      "linha": "noticia",
+      "video": "reels/2026-12-28-eletrico-usado.mp4",
+      "origem": "tools/animados/reel-eletrico-usado.json",
+      "capa_ms": 2000,
+      "aprovado_pelo_diogo": false,
+      "tema": "Explicativo (sem notícia forte esta semana): o que ver antes de comprar um elétrico usado",
+      "legenda": "Vais comprar um elétrico usado? Vê estas três coisas antes:\n\n1. O estado da bateria. Pede o relatório (SOH), feito na marca ou num especialista. A autonomia do painel, sozinha, não chega.\n\n2. A garantia da bateria. Muitas marcas dão 8 anos ou 160.000 km. Confirma se ainda está ativa e se passa para o novo dono.\n\n3. Os cabos de carregamento. Vê se vêm com o carro: substituí-los não é barato.\n\nSe tens um stand: ter o relatório da bateria à mão responde logo à primeira pergunta de quem quer um elétrico.\n\nFontes: Standvirtual e Caetano (guias de compra de elétricos usados). Confirma sempre as condições com a marca.\nImagem ilustrativa criada com IA.\n\n#carroseletricos #eletricosusados #standautomovel #carrosusados #automovel #portugal",
+      "fontes": [
+        "https://www.standvirtual.com/diarioautomovel/como-saber-se-um-carro-eletrico-usado-foi-carregado-corretamente-ao-longo-da-vida/",
+        "https://caetano.pt/blog/carros-eletricos-usados/"
+      ]
+    },
+    {
+      "data": "2027-01-02",
+      "linha": "visual",
+      "video": "reels/2027-01-02-duas-luzes.mp4",
+      "origem": "tools/animados/reel-duas-luzes.json",
+      "capa_ms": 2000,
+      "aprovado_pelo_diogo": false,
+      "tema": "Visual: mesmo carro, duas luzes (meio-dia ou fim de tarde)",
+      "legenda": "Mesmo carro. Duas luzes. Qual te fazia parar?\n\n1. Meio-dia\n2. Fim de tarde\n\nComenta 1 ou 2. E diz-me: a que horas costumas fotografar os carros do teu stand?\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #fotografiaautomovel #vendercarros #carros #portugal"
+    }
+  ],
+  "registo": [],
+  "preparado_em": "2026-12-23"
 }

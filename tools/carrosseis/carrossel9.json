@@ -1,0 +1,95 @@
+{
+ "saida": "2026-12/carrossel9",
+ "slides": [
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Para stands automóveis"
+    },
+    {
+     "t": "h1",
+     "tamanho": 104,
+     "texto": "Esconder um risco *pode custar a venda.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Mostrar os defeitos pequenos dá confiança a quem vem ver o carro."
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "1. Quem compra *já desconfia*"
+    },
+    {
+     "t": "body",
+     "texto": "Quem procura um usado sabe que nenhum carro é perfeito. Se as fotos parecem boas demais, *pergunta-se o que falta ver.*"
+    },
+    {
+     "t": "dica",
+     "titulo": "NA PRÁTICA",
+     "texto": "Uma foto de perto do risco, da jante raspada ou do banco gasto. Com boa luz."
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "2. Evita a *viagem perdida*"
+    },
+    {
+     "t": "body",
+     "texto": "Se a pessoa faz quilómetros para ver o carro e encontra um defeito que não viu nas fotos, *a confiança vai-se ali.* Mesmo que seja pequeno."
+    },
+    {
+     "t": "dica",
+     "titulo": "NA DESCRIÇÃO",
+     "texto": "\"Risco ligeiro no para-choques traseiro, ver foto 8.\" Uma linha chega."
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "3. *Separa* o pequeno do grave"
+    },
+    {
+     "t": "body",
+     "texto": "Riscos e marcas de uso mostram-se. Se há uma avaria, resolve-a ou explica-a antes de a pessoa vir, *e ajusta o preço.*"
+    },
+    {
+     "t": "dica",
+     "titulo": "E DIZ O QUE FOI FEITO",
+     "texto": "Revisão, pneus, correia. O que está bom também conta."
+    }
+   ]
+  },
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 92,
+     "texto": "Fotos honestas. *Menos surpresas no dia da visita.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Queres que olhe para os anúncios do teu stand?"
+    },
+    {
+     "t": "btn",
+     "texto": "Envia-me STAND por mensagem"
+    }
+   ]
+  }
+ ]
+}

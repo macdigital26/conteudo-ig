@@ -128,6 +128,42 @@
       "ficheiro": "Screenshot_20260810_111746_WhatsAppBusiness.jpg",
       "recorte": "provas-publicadas/seat-forno.png",
       "onde": "carrossel 8 (2026-12-24)"
+    },
+    {
+      "ficheiro": "Screenshot_20260727_153141_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/sem-stock.png",
+      "onde": "story 2026-12-28",
+      "nota": "preparado 2026-12-23, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260812_205920_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/captur-a200.png",
+      "onde": "carrossel 10 (2026-12-31)",
+      "nota": "preparado 2026-12-23, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260803_065721_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/bmw-420d.png",
+      "onde": "carrossel 10 (2026-12-31)",
+      "nota": "preparado 2026-12-23, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260727_115509_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/camiao-mercedes.png",
+      "onde": "carrossel 10 (2026-12-31)",
+      "nota": "preparado 2026-12-23, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260720_094826_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/fiorino.png",
+      "onde": "carrossel 10 (2026-12-31)",
+      "nota": "preparado 2026-12-23, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260730_151117_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/leads-incrivel.png",
+      "onde": "carrossel 10 (2026-12-31)",
+      "nota": "preparado 2026-12-23, semana ainda por aprovar"
     }
   ],
   "fotos_exemplo_usadas": [
@@ -362,13 +398,94 @@
       "data": "2026-12-27",
       "tipo": "story-extra",
       "tema": "Que carro gostavas de ter no stand em 2027?"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "noticia",
+      "tema": "Explicativo: o que ver antes de comprar um elétrico usado (vídeo)"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "prova",
+      "tema": "Tás a ficar sem stock (giratória Kato)"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "story-extra",
+      "tema": "Vais comprar um elétrico usado?"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "story-venda",
+      "tema": "Os teus carros aparecem a quem procura carro?"
+    },
+    {
+      "data": "2026-12-29",
+      "tipo": "carrossel",
+      "tema": "Mostrar defeitos pequenos gera confiança"
+    },
+    {
+      "data": "2026-12-29",
+      "tipo": "story-extra",
+      "tema": "Vais ver um usado? Vai de dia"
+    },
+    {
+      "data": "2026-12-30",
+      "tipo": "pergunta",
+      "tema": "Vale a pena anunciar carros mais baratos?"
+    },
+    {
+      "data": "2026-12-30",
+      "tipo": "venda",
+      "tema": "Não tens tempo para tratar dos anúncios? (carrossel)"
+    },
+    {
+      "data": "2026-12-30",
+      "tipo": "story-extra",
+      "tema": "Qual foi o carro que mais vendeste em 2026?"
+    },
+    {
+      "data": "2026-12-31",
+      "tipo": "carrossel",
+      "tema": "2026 em mensagens de stands (provas)"
+    },
+    {
+      "data": "2026-12-31",
+      "tipo": "story-extra",
+      "tema": "Passagem de ano: se beberes, não conduzas"
+    },
+    {
+      "data": "2027-01-02",
+      "tipo": "lista",
+      "tema": "Como escolho a zona de cada anúncio"
+    },
+    {
+      "data": "2027-01-02",
+      "tipo": "visual",
+      "tema": "Mesmo carro, duas luzes (vídeo)"
+    },
+    {
+      "data": "2027-01-02",
+      "tipo": "story-extra",
+      "tema": "Mesmo carro. Duas luzes."
+    },
+    {
+      "data": "2027-01-03",
+      "tipo": "resumo",
+      "tema": "Resumo semana 28 dez"
+    },
+    {
+      "data": "2027-01-03",
+      "tipo": "story-extra",
+      "tema": "Pneus: mínimo legal 1,6 mm"
     }
   ],
   "notas": [
     "Os prints listados sem nome de ficheiro exato foram usados no carrossel 1; antes de usar um print de 26 out, 10 nov, 13 nov ou com Audi A4 / 'muitas mensagens', confirmar que não é o mesmo.",
     "Os dados de contactos do Windsor (actions_lead, mensagens) vêm a 0 nas contas dos stands: não servem para a story de quarta. Usar números confirmados pelo Diogo.",
     "Screenshot_20260910_115659 (BMW 320d, 'vendido pelos anúncios'): o Diogo autorizou o uso em 2026-12-04, apesar de ser da mesma conversa de dsj.png. Recortar só as mensagens.",
-    "2026-12-18: restam 24 prints de WhatsApp por usar e ainda não vistos (de 22/12/2025 a 12/08/2026); nem todos servirão (alguns podem ter valores ou não ser de vendas). Os ficheiros com nome de UUID, 'WhatsApp Image' e 'One UI Home' parecem fotos ou capturas de outro tipo."
+    "2026-12-18: restam 24 prints de WhatsApp por usar e ainda não vistos (de 22/12/2025 a 12/08/2026); nem todos servirão (alguns podem ter valores ou não ser de vendas). Os ficheiros com nome de UUID, 'WhatsApp Image' e 'One UI Home' parecem fotos ou capturas de outro tipo.",
+    "2026-12-23: vistos 10 dos 25 prints de WhatsApp por usar; usados 6, postos de lado 2 (um com telefone/curso, um sem venda); restam 17 por usar (15 ainda não vistos). O 20260715_110001 (Cupra 'está vendido') e o 20260720_140400 (BMW reservado) ficam para outra semana; confirmar que o Cupra não é a conversa de cupra.png."
   ],
   "prints_postos_de_lado": [
     {
@@ -390,6 +507,14 @@
     {
       "ficheiro": "Screenshot_20261209_093134_WhatsAppBusiness.jpg",
       "motivo": "não é de um stand (site, vouchers, laser) e fala de falta de contactos"
+    },
+    {
+      "ficheiro": "Screenshot_20260731_115125_WhatsAppBusiness.jpg",
+      "motivo": "fala do curso e mostra um número de telefone e WhatsApp"
+    },
+    {
+      "ficheiro": "Screenshot_20261222_105524_WhatsAppBusiness.jpg",
+      "motivo": "pedido de ponto de situação, não é prova de venda"
     }
   ],
   "videos_usados": [],
@@ -471,6 +596,26 @@
     {
       "foto": "hatch-vermelho",
       "onde": "story 2026-12-22 (não é capa)"
+    },
+    {
+      "foto": "eletrico-usado-parque",
+      "onde": "notícia (vídeo) e story 2026-12-28",
+      "canva": "MAHeidaCEJE"
+    },
+    {
+      "foto": "stand-interior-fim-de-tarde",
+      "onde": "venda 2026-12-30 (versão -topo, emblemas apagados)",
+      "canva": "MAHeiQCrwJc"
+    },
+    {
+      "foto": "carro-verde-meio-dia",
+      "onde": "visual (vídeo) 2027-01-02",
+      "canva": "MAHeib7aFR4"
+    },
+    {
+      "foto": "carro-verde-fim-de-tarde",
+      "onde": "visual (vídeo) e story 2027-01-02",
+      "canva": "MAHeiddwkjU"
     }
   ]
 }

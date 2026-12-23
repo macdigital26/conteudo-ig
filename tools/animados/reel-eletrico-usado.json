@@ -1,0 +1,56 @@
+{
+ "saida": "reels/2026-12-28-eletrico-usado.mp4",
+ "musica": {
+  "gerador": "trap",
+  "bpm": 106,
+  "variante": 1
+ },
+ "cenas": [
+  {
+   "t": "foto",
+   "foto": "eletrico-usado-parque",
+   "placa": "ELÉTRICO USADO",
+   "titulo": "Vais comprar\num elétrico\nusado?",
+   "sub": "Três coisas a ver antes.",
+   "cor": "#1D2126",
+   "tamanho": 108,
+   "dur": 4,
+   "inteiro": true,
+   "fundo_foto": "#B5D0EE",
+   "topo": 570
+  },
+  {
+   "t": "lista",
+   "fundo": "#EEF2F6",
+   "texto": "#1D2126",
+   "titulo": "Antes de\ncomprar",
+   "tamanho": 100,
+   "itens": [
+    [
+     "1. Estado da bateria",
+     "Pede o relatório (SOH), feito na marca ou num especialista."
+    ],
+    [
+     "2. Garantia da bateria",
+     "Muitas marcas dão 8 anos ou 160.000 km. Confirma se ainda está ativa."
+    ],
+    [
+     "3. Cabos de carregamento",
+     "Vê se vêm com o carro. Substituí-los não é barato."
+    ]
+   ],
+   "fonte": "Fontes: Standvirtual e Caetano. Confirma sempre com a marca.",
+   "dur": 8
+  },
+  {
+   "t": "fim",
+   "fundo": "#14171C",
+   "texto": "#FFFFFF",
+   "titulo": "Tens um stand?",
+   "sub": "Ter o relatório da bateria à mão\nresponde logo à primeira pergunta\nde quem quer um elétrico.",
+   "botao": "Guarda este vídeo",
+   "tamanho": 110,
+   "dur": 5
+  }
+ ]
+}

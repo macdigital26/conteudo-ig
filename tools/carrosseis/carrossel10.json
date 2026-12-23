@@ -1,0 +1,109 @@
+{
+ "saida": "2026-12/carrossel10",
+ "slides": [
+  {
+   "gap": 36,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Mensagens reais de stands"
+    },
+    {
+     "t": "h1",
+     "tamanho": 100,
+     "texto": "2026 em *mensagens de stands.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/captur-a200.png",
+     "largura": 800,
+     "rot": -1.5
+    },
+    {
+     "t": "label",
+     "texto": "Renault Captur · Mercedes A200"
+    }
+   ]
+  },
+  {
+   "gap": 34,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "Num domingo. *Vendido pelos anúncios.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/bmw-420d.png",
+     "largura": 860,
+     "rot": 1.2
+    },
+    {
+     "t": "label",
+     "texto": "BMW 420d"
+    }
+   ]
+  },
+  {
+   "gap": 34,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "\"Mais um *que veio da tua parte.*\""
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/camiao-mercedes.png",
+     "largura": 860,
+     "rot": -1.2
+    },
+    {
+     "t": "label",
+     "texto": "Camião Mercedes"
+    }
+   ]
+  },
+  {
+   "gap": 34,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "Reservada. *E foi através dos anúncios.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/fiorino.png",
+     "largura": 880,
+     "rot": 1.2
+    },
+    {
+     "t": "label",
+     "texto": "Fiat Fiorino"
+    }
+   ]
+  },
+  {
+   "gap": 30,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 80,
+     "texto": "Obrigado a todos os stands. *Venha 2027.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/leads-incrivel.png",
+     "largura": 620,
+     "rot": -1
+    },
+    {
+     "t": "btn",
+     "texto": "Comenta STAND"
+    }
+   ]
+  }
+ ]
+}

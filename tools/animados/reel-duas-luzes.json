@@ -1,0 +1,53 @@
+{
+ "saida": "reels/2027-01-02-duas-luzes.mp4",
+ "musica": {
+  "gerador": "trap",
+  "bpm": 104,
+  "variante": 3
+ },
+ "cenas": [
+  {
+   "t": "lista",
+   "fundo": "#F3EDE3",
+   "texto": "#1D2126",
+   "titulo": "Mesmo carro.\nDuas luzes.\nQual te fazia\nparar?",
+   "tamanho": 112,
+   "itens": [],
+   "dur": 3.5
+  },
+  {
+   "t": "foto",
+   "foto": "carro-verde-meio-dia",
+   "placa": "1",
+   "titulo": "Meio-dia",
+   "cor": "#1D2126",
+   "tamanho": 120,
+   "dur": 3,
+   "inteiro": true,
+   "fundo_foto": "#7FB2E8",
+   "topo": 570
+  },
+  {
+   "t": "foto",
+   "foto": "carro-verde-fim-de-tarde",
+   "placa": "2",
+   "titulo": "Fim de tarde",
+   "cor": "#1D2126",
+   "tamanho": 120,
+   "dur": 3,
+   "inteiro": true,
+   "fundo_foto": "#E9A866",
+   "topo": 570
+  },
+  {
+   "t": "fim",
+   "fundo": "#1F3B2D",
+   "texto": "#FFFFFF",
+   "titulo": "1 ou 2?",
+   "sub": "E a que horas costumas\nfotografar os teus carros?",
+   "botao": "Comenta 1 ou 2",
+   "tamanho": 150,
+   "dur": 4.5
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "story": {
+  "ficheiro": "stories/2026-12-28-c.jpg",
+  "venda": true,
+  "cor": "escuro",
+  "tamanho": 116,
+  "titulo": "Os teus carros\naparecem a quem\nprocura carro?",
+  "itens": [
+   "Um anúncio para cada carro, no Facebook e no Instagram.",
+   "Mostrado a quem está perto do teu stand.",
+   "Vendeu? Esse anúncio sai e entra o próximo."
+  ],
+  "botao": "Responde STAND"
+ }
+}
