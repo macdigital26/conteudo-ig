@@ -412,6 +412,32 @@
       "o_que": "reel",
       "rede": "facebook",
       "id": "191860497337116_122251382132125570"
+    },
+    {
+      "data": "2026-12-27",
+      "o_que": "story",
+      "rede": "instagram",
+      "id": "18140519257707264"
+    },
+    {
+      "data": "2026-12-27",
+      "o_que": "story",
+      "rede": "facebook",
+      "id": "1116671194726475"
+    },
+    {
+      "data": "2026-12-27",
+      "o_que": "story-extra",
+      "rede": "instagram",
+      "id": "17960238837036729",
+      "ficheiro": "stories/2026-12-27-b.jpg"
+    },
+    {
+      "data": "2026-12-27",
+      "o_que": "story-extra",
+      "rede": "facebook",
+      "id": "1767337534726115",
+      "ficheiro": "stories/2026-12-27-b.jpg"
     }
   ],
   "reel_guiao": {
