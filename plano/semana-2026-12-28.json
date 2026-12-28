@@ -1,6 +1,6 @@
 {
   "semana": "2026-12-28",
-  "estado": "pendente",
+  "estado": "aprovado",
   "hora_publicacao": "12:20 Europe/Lisbon",
   "nota": "Semana de Ano Novo (README): a 01/01 sai só a story de boas festas (já aprovada); o post de venda passa para quarta 30/12 (carrossel, a sexta alterna) e a 31/12 não há story de venda. Story de venda de 28/12 é a normal (o curso volta a 04/01). Sem Reel do Diogo esta semana (semana 4). Preparação antecipada a 2026-12-23 por causa do Natal.",
   "stories": [
@@ -73,35 +73,35 @@
       "ficheiro": "stories/2026-12-28-b.jpg",
       "tema": "Vais comprar um elétrico usado? (chama para o vídeo)",
       "origem": "tools/revista/story-eletrico-usado.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2026-12-28",
       "ficheiro": "stories/2026-12-28-c.jpg",
       "tema": "Venda (ângulo: um problema do stand): os teus carros aparecem a quem procura carro?",
       "origem": "tools/revista/story-venda-2026-12-28.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2026-12-29",
       "ficheiro": "stories/2026-12-29-b.jpg",
       "tema": "Dica para quem compra: vai ver um usado de dia",
       "origem": "tools/revista/story-ver-de-dia.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2026-12-30",
       "ficheiro": "stories/2026-12-30-b.jpg",
       "tema": "Pergunta: qual foi o carro que mais vendeste em 2026?",
       "origem": "tools/revista/story-mais-vendido-2026.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2026-12-31",
       "ficheiro": "stories/2026-12-31-b.jpg",
       "tema": "Passagem de ano: se beberes, não conduzas (sem venda)",
       "origem": "tools/revista/story-passagem-de-ano.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-01",
@@ -114,14 +114,14 @@
       "ficheiro": "stories/2027-01-02-b.jpg",
       "tema": "Mesmo carro, duas luzes (chama para o vídeo)",
       "origem": "tools/revista/story-duas-luzes.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-03",
       "ficheiro": "stories/2027-01-03-b.jpg",
       "tema": "Pneus: o mínimo legal do piso é 1,6 mm",
       "origem": "tools/revista/story-pneus-minimo.json",
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "fontes": [
         "https://4gnews.pt/poucos-condutores-sabem-disto-mas-este-detalhe-nos-pneus-leva-ao-chumbo-do-carro-na-inspecao/",
         "https://www.continental-tires.com/pt/pt/b2c/tire-knowledge/tread-depth.html"
@@ -133,7 +133,7 @@
       "data": "2026-12-29",
       "linha": "anuncios",
       "origem": "tools/carrosseis/carrossel9.json",
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "imagens": [
         "2026-12/carrossel9-1.jpg",
         "2026-12/carrossel9-2.jpg",
@@ -148,7 +148,7 @@
       "data": "2026-12-30",
       "linha": "venda",
       "origem": "tools/revista/venda-sem-tempo.json",
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "imagens": [
         "2026-12/venda-sem-tempo-1.jpg",
         "2026-12/venda-sem-tempo-2.jpg",
@@ -163,7 +163,7 @@
       "data": "2026-12-31",
       "linha": "anuncios",
       "origem": "tools/carrosseis/carrossel10.json",
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "imagens": [
         "2026-12/carrossel10-1.jpg",
         "2026-12/carrossel10-2.jpg",
@@ -182,7 +182,7 @@
       "video": "reels/2026-12-28-eletrico-usado.mp4",
       "origem": "tools/animados/reel-eletrico-usado.json",
       "capa_ms": 2000,
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "tema": "Explicativo (sem notícia forte esta semana): o que ver antes de comprar um elétrico usado",
       "legenda": "Vais comprar um elétrico usado? Vê estas três coisas antes:\n\n1. O estado da bateria. Pede o relatório (SOH), feito na marca ou num especialista. A autonomia do painel, sozinha, não chega.\n\n2. A garantia da bateria. Muitas marcas dão 8 anos ou 160.000 km. Confirma se ainda está ativa e se passa para o novo dono.\n\n3. Os cabos de carregamento. Vê se vêm com o carro: substituí-los não é barato.\n\nSe tens um stand: ter o relatório da bateria à mão responde logo à primeira pergunta de quem quer um elétrico.\n\nFontes: Standvirtual e Caetano (guias de compra de elétricos usados). Confirma sempre as condições com a marca.\nImagem ilustrativa criada com IA.\n\n#carroseletricos #eletricosusados #standautomovel #carrosusados #automovel #portugal",
       "fontes": [
@@ -196,7 +196,7 @@
       "video": "reels/2027-01-02-duas-luzes.mp4",
       "origem": "tools/animados/reel-duas-luzes.json",
       "capa_ms": 2000,
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "tema": "Visual: mesmo carro, duas luzes (meio-dia ou fim de tarde)",
       "legenda": "Mesmo carro. Duas luzes. Qual te fazia parar?\n\n1. Meio-dia\n2. Fim de tarde\n\nComenta 1 ou 2. E diz-me: a que horas costumas fotografar os carros do teu stand?\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #fotografiaautomovel #vendercarros #carros #portugal"
     }
