@@ -1,7 +1,7 @@
 {
   "semana": "2026-12-28",
   "estado": "aprovado",
-  "hora_publicacao": "12:20 Europe/Lisbon",
+  "hora_publicacao": "18:40 Europe/Lisbon",
   "nota": "Semana de Ano Novo (README): a 01/01 sai só a story de boas festas (já aprovada); o post de venda passa para quarta 30/12 (carrossel, a sexta alterna) e a 31/12 não há story de venda. Story de venda de 28/12 é a normal (o curso volta a 04/01). Sem Reel do Diogo esta semana (semana 4). Preparação antecipada a 2026-12-23 por causa do Natal.",
   "stories": [
     {
@@ -331,5 +331,6 @@
       "id": "191860497337116_122251828982125570"
     }
   ],
-  "preparado_em": "2026-12-23"
+  "preparado_em": "2026-12-23",
+  "nota_hora": "Até 30/12 publicou-se às 12:20; a partir de 31/12 às 18:40 (pedido do Diogo em 2026-12-30)."
 }
