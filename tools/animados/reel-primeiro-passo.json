@@ -1,0 +1,53 @@
+{
+ "saida": "reels/2027-01-08-primeiro-passo.mp4",
+ "musica": {
+  "gerador": "trap",
+  "bpm": 108,
+  "variante": 2
+ },
+ "cenas": [
+  {
+   "t": "foto",
+   "foto": "stand-manha-telhado",
+   "titulo": "Queres anúncios\npara o teu stand\ne não sabes\npor onde começar?",
+   "cor": "#1D2126",
+   "tamanho": 100,
+   "dur": 4,
+   "inteiro": true,
+   "fundo_foto": "#70B8EE",
+   "topo": 570
+  },
+  {
+   "t": "lista",
+   "fundo": "#F2EEE8",
+   "texto": "#1D2126",
+   "titulo": "O primeiro passo\né simples:",
+   "tamanho": 100,
+   "itens": [
+    [
+     "Mandas-me ANÁLISE",
+     "Por mensagem, no Instagram ou no Facebook."
+    ],
+    [
+     "Analiso o teu negócio",
+     "Os teus carros e como anuncias hoje."
+    ],
+    [
+     "Sugiro-te uma estratégia",
+     "E depois decides se avançamos."
+    ]
+   ],
+   "dur": 7
+  },
+  {
+   "t": "fim",
+   "fundo": "#22313F",
+   "texto": "#FFFFFF",
+   "titulo": "A primeira análise\nofereço eu.",
+   "sub": "Vejo o teu negócio e sugiro-te\numa estratégia. Basta mandares\nANÁLISE por mensagem.",
+   "botao": "Envia-me ANÁLISE",
+   "tamanho": 100,
+   "dur": 5.5
+  }
+ ]
+}

@@ -164,6 +164,42 @@
       "recorte": "provas-publicadas/leads-incrivel.png",
       "onde": "carrossel 10 (2026-12-31)",
       "nota": "preparado 2026-12-23, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260707_164717_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/corsa-segunda-venda.png",
+      "onde": "story 2027-01-04",
+      "nota": "preparado 2026-12-30, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260629_093233_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/astra-ja-era.png",
+      "onde": "carrossel 12 (2027-01-07)",
+      "nota": "preparado 2026-12-30, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260629_095312_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/dyna-reservada.png",
+      "onde": "carrossel 12 (2027-01-07)",
+      "nota": "preparado 2026-12-30, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260629_095917_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/tesla-serie1.png",
+      "onde": "carrossel 12 (2027-01-07)",
+      "nota": "preparado 2026-12-30, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260715_110001_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/cupra-vendido.png",
+      "onde": "carrossel 12 (2027-01-07)",
+      "nota": "preparado 2026-12-30, semana ainda por aprovar"
+    },
+    {
+      "ficheiro": "Screenshot_20260707_131752_WhatsAppBusiness.jpg",
+      "recorte": "provas-publicadas/yanmar-reservada.png",
+      "onde": "carrossel 12 (2027-01-07)",
+      "nota": "preparado 2026-12-30, semana ainda por aprovar"
     }
   ],
   "fotos_exemplo_usadas": [
@@ -478,6 +514,101 @@
       "data": "2027-01-03",
       "tipo": "story-extra",
       "tema": "Pneus: mínimo legal 1,6 mm"
+    },
+    {
+      "data": "2027-01-04",
+      "tipo": "prova",
+      "tema": "2.ª venda do dia vinda da tua parte (Opel Corsa)"
+    },
+    {
+      "data": "2027-01-04",
+      "tipo": "noticia",
+      "tema": "IUC: novas datas já em vigor (carrossel)"
+    },
+    {
+      "data": "2027-01-04",
+      "tipo": "story-extra",
+      "tema": "O mês da matrícula deixa de contar (IUC)"
+    },
+    {
+      "data": "2027-01-04",
+      "tipo": "story-venda",
+      "tema": "Curso: promoves carros e quase não recebes mensagens? (macdigital.pt/promover)"
+    },
+    {
+      "data": "2027-01-05",
+      "tipo": "carrossel",
+      "tema": "Responder a todas as mensagens, mesmo as 'só para saber o preço'"
+    },
+    {
+      "data": "2027-01-05",
+      "tipo": "story-extra",
+      "tema": "Vais ver um usado? Pede para o ver com o motor frio"
+    },
+    {
+      "data": "2027-01-06",
+      "tipo": "pergunta",
+      "tema": "Quantos carros devo ter em anúncio?"
+    },
+    {
+      "data": "2027-01-06",
+      "tipo": "story-extra",
+      "tema": "Qual é a pergunta que mais te fazem por mensagem?"
+    },
+    {
+      "data": "2027-01-07",
+      "tipo": "carrossel",
+      "tema": "Reservado. Vendido. Já era. (provas)"
+    },
+    {
+      "data": "2027-01-07",
+      "tipo": "story-extra",
+      "tema": "Gasolina, gasóleo ou elétrico: o que te pedem mais?"
+    },
+    {
+      "data": "2027-01-07",
+      "tipo": "story-venda",
+      "tema": "Queres receber mensagens assim no teu stand?"
+    },
+    {
+      "data": "2027-01-08",
+      "tipo": "dica",
+      "tema": "Lavar o carro antes das fotos"
+    },
+    {
+      "data": "2027-01-08",
+      "tipo": "venda",
+      "tema": "O primeiro passo: mandas ANÁLISE (vídeo)"
+    },
+    {
+      "data": "2027-01-08",
+      "tipo": "story-extra",
+      "tema": "Mito: muitos quilómetros é sempre mau negócio?"
+    },
+    {
+      "data": "2027-01-09",
+      "tipo": "lista",
+      "tema": "Como preparo o anúncio de cada carro"
+    },
+    {
+      "data": "2027-01-09",
+      "tipo": "visual",
+      "tema": "Para a família: SUV ou carrinha? (vídeo)"
+    },
+    {
+      "data": "2027-01-09",
+      "tipo": "story-extra",
+      "tema": "SUV ou carrinha?"
+    },
+    {
+      "data": "2027-01-10",
+      "tipo": "resumo",
+      "tema": "Resumo semana 4 jan"
+    },
+    {
+      "data": "2027-01-10",
+      "tipo": "story-extra",
+      "tema": "Frio? Vê a pressão dos pneus"
     }
   ],
   "notas": [
@@ -485,7 +616,8 @@
     "Os dados de contactos do Windsor (actions_lead, mensagens) vêm a 0 nas contas dos stands: não servem para a story de quarta. Usar números confirmados pelo Diogo.",
     "Screenshot_20260910_115659 (BMW 320d, 'vendido pelos anúncios'): o Diogo autorizou o uso em 2026-12-04, apesar de ser da mesma conversa de dsj.png. Recortar só as mensagens.",
     "2026-12-18: restam 24 prints de WhatsApp por usar e ainda não vistos (de 22/12/2025 a 12/08/2026); nem todos servirão (alguns podem ter valores ou não ser de vendas). Os ficheiros com nome de UUID, 'WhatsApp Image' e 'One UI Home' parecem fotos ou capturas de outro tipo.",
-    "2026-12-23: vistos 10 dos 25 prints de WhatsApp por usar; usados 6, postos de lado 2 (um com telefone/curso, um sem venda); restam 17 por usar (15 ainda não vistos). O 20260715_110001 (Cupra 'está vendido') e o 20260720_140400 (BMW reservado) ficam para outra semana; confirmar que o Cupra não é a conversa de cupra.png."
+    "2026-12-23: vistos 10 dos 25 prints de WhatsApp por usar; usados 6, postos de lado 2 (um com telefone/curso, um sem venda); restam 17 por usar (15 ainda não vistos). O 20260715_110001 (Cupra 'está vendido') e o 20260720_140400 (BMW reservado) ficam para outra semana; confirmar que o Cupra não é a conversa de cupra.png.",
+    "2026-12-30: vistos mais 9 prints de WhatsApp; usados 6 (Corsa, Astra, Dyna, Tesla/Série 1, Cupra 'está vendido', Yanmar). Ficam bons para outra semana: 20260720_140400 (BMW reservado), 20260707_182723 (Peugeot Expert vendida + Transit; tem fotos dos carros com logo do stand: tapar ou recortar só o texto) e 20261223_105237 (Mini 'foi pelos anúncios'; mostra nome do stand e lista de anúncios: recortar só a última mensagem). Restam 12 por usar (9 ainda não vistos), mais 2 gravações de ecrã."
   ],
   "prints_postos_de_lado": [
     {
@@ -616,6 +748,25 @@
       "foto": "carro-verde-fim-de-tarde",
       "onde": "visual (vídeo) e story 2027-01-02",
       "canva": "MAHeiddwkjU"
+    },
+    {
+      "foto": "stand-manha-telhado",
+      "onde": "venda (vídeo) 2027-01-08",
+      "canva": "MAHfMWoHhJM"
+    },
+    {
+      "foto": "suv-azul-rua-branca",
+      "onde": "visual (vídeo) e story 2027-01-09",
+      "canva": "MAHfMfaMPw4"
+    },
+    {
+      "foto": "carrinha-cinzenta-rua-branca",
+      "onde": "visual (vídeo) 2027-01-09 e story 2027-01-10",
+      "canva": "MAHfMWACv-M"
+    },
+    {
+      "foto": "hatch-vermelho",
+      "onde": "notícia IUC 2027-01-04 (capa preparada a 2026-12-15; repete a capa de 2026-12-16, a confirmar com o Diogo)"
     }
   ]
 }

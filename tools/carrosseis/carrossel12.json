@@ -1,0 +1,109 @@
+{
+ "saida": "2027-01/carrossel12",
+ "slides": [
+  {
+   "gap": 36,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Mensagens reais de stands"
+    },
+    {
+     "t": "h1",
+     "tamanho": 100,
+     "texto": "Reservado. Vendido. *Já era.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/astra-ja-era.png",
+     "largura": 780,
+     "rot": -1.5
+    },
+    {
+     "t": "label",
+     "texto": "Opel Astra"
+    }
+   ]
+  },
+  {
+   "gap": 34,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "\"Recebi bastantes *mensagens e chamadas!\"*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/dyna-reservada.png",
+     "largura": 700,
+     "rot": 1.2
+    },
+    {
+     "t": "label",
+     "texto": "Toyota Dyna com grua"
+    }
+   ]
+  },
+  {
+   "gap": 34,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "Dois de uma vez. *Vendidos.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/tesla-serie1.png",
+     "largura": 860,
+     "rot": -1.2
+    },
+    {
+     "t": "label",
+     "texto": "Tesla · BMW Série 1"
+    }
+   ]
+  },
+  {
+   "gap": 34,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "\"Retire-me o Cupra, *está vendido!\"*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/cupra-vendido.png",
+     "largura": 880,
+     "rot": 1.2
+    },
+    {
+     "t": "label",
+     "texto": "Cupra"
+    }
+   ]
+  },
+  {
+   "gap": 30,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 80,
+     "texto": "Reservada *e sinalizada.*"
+    },
+    {
+     "t": "img",
+     "src": "provas-publicadas/yanmar-reservada.png",
+     "largura": 860,
+     "rot": -1
+    },
+    {
+     "t": "btn",
+     "texto": "Comenta STAND"
+    }
+   ]
+  }
+ ]
+}

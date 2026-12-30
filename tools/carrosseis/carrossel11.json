@@ -1,0 +1,95 @@
+{
+ "saida": "2027-01/carrossel11",
+ "slides": [
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "pill",
+     "texto": "Para stands automóveis"
+    },
+    {
+     "t": "h1",
+     "tamanho": 100,
+     "texto": "\"Só queria saber o preço.\" *Também é um cliente.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Três formas de responder a quem pergunta só o preço, sem perder a conversa."
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "1. É a *primeira* pergunta"
+    },
+    {
+     "t": "body",
+     "texto": "Quem pergunta o preço já escolheu o teu carro entre muitos. *Ainda não decidiu, mas está interessado.*"
+    },
+    {
+     "t": "dica",
+     "titulo": "NA PRÁTICA",
+     "texto": "Responde sempre. Mesmo que pareça só curiosidade."
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "2. Preço e *mais uma razão*"
+    },
+    {
+     "t": "body",
+     "texto": "Dá o preço e junta uma coisa que valoriza o carro: *revisão feita, pneus novos, um só dono.*"
+    },
+    {
+     "t": "dica",
+     "titulo": "E ACABA COM UMA PERGUNTA",
+     "texto": "\"Quer vir vê-lo esta semana?\" Assim a conversa continua."
+    }
+   ]
+  },
+  {
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 84,
+     "texto": "3. Responde *depressa*"
+    },
+    {
+     "t": "body",
+     "texto": "Quem procura carro costuma falar com vários stands ao mesmo tempo. *Quem responde primeiro sai à frente.*"
+    },
+    {
+     "t": "dica",
+     "titulo": "AJUDA",
+     "texto": "Ter uma resposta base guardada para cada carro, pronta a enviar."
+    }
+   ]
+  },
+  {
+   "gap": 40,
+   "blocos": [
+    {
+     "t": "h1",
+     "tamanho": 92,
+     "texto": "Cada mensagem *pode ser uma venda.*"
+    },
+    {
+     "t": "sub",
+     "texto": "Queres que olhe para os anúncios do teu stand?"
+    },
+    {
+     "t": "btn",
+     "texto": "Envia-me STAND por mensagem"
+    }
+   ]
+  }
+ ]
+}

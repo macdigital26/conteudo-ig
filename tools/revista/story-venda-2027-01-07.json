@@ -1,0 +1,15 @@
+{
+ "story": {
+  "ficheiro": "stories/2027-01-07-c.jpg",
+  "venda": true,
+  "cor": "escuro",
+  "tamanho": 116,
+  "titulo": "Queres receber\nmensagens assim\nno teu stand?",
+  "itens": [
+   "Edito as fotos e os vídeos de cada carro.",
+   "Crio e publico um anúncio para cada um.",
+   "Acompanho o anúncio até o carro vender."
+  ],
+  "botao": "Responde STAND"
+ }
+}

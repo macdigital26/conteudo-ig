@@ -10,10 +10,10 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - Descrição curta com o essencial: ano, km, combustível, extras que importam
 - Fotografar o painel com os quilómetros (usado 2026-12-11)
 - Vídeo de 20 segundos à volta do carro (usado 2026-12-18)
-- Lavar o carro antes das fotos
+- Lavar o carro antes das fotos (usado 2027-01-08)
 - Fotos na vertical, com o carro todo: na horizontal o carro aparece cortado no telemóvel (nota do Diogo, 2026-12-18)
 - Mostrar defeitos pequenos gera confiança
-- Responder a todas as mensagens, mesmo as "só para saber o preço"
+- Responder a todas as mensagens, mesmo as "só para saber o preço" (usado 2027-01-05, carrossel)
 - Retirar o anúncio quando vende (e avisar o gestor)
 - Ter o carro disponível para ver ao sábado
 - Respostas rápidas guardadas no WhatsApp Business
@@ -26,15 +26,16 @@ Acrescentar temas novos sempre que surgirem (perguntas reais de clientes valem o
 - Porque é que um carro recebe mensagens e outro igual não?
 - Vale a pena anunciar carros mais baratos?
 - O Facebook Marketplace não chega? (usado 2026-12-15, carrossel)
-- Quantos carros devo ter em anúncio?
+- Quantos carros devo ter em anúncio? (usado 2027-01-06)
 
 ## Bastidores (sábado)
 - O que vejo primeiro numa campanha (usado 2026-12-05)
-- Como escolho a zona de cada anúncio
 - O que faço quando um carro não recebe mensagens em 7 dias (usado 2026-12-12)
 - Como é o meu relatório semanal para os stands
 - O que acontece no dia em que um carro é vendido (usado 2026-12-19)
-- Como começa um stand novo: a primeira semana
+- Como começa um stand novo: a primeira semana (usado 2026-12-26)
+- Como escolho a zona de cada anúncio (usado 2027-01-02)
+- Como preparo o anúncio de cada carro (usado 2027-01-09)
 
 ## Números reais (quarta)
 Só números confirmados pelo Diogo ou calculados a partir de dados reais. Nunca valores em euros (preços, avenças, orçamentos, investimento).
@@ -53,4 +54,5 @@ Confirmar sempre os dados antes de usar: estes pontos são de dezembro de 2026.
 - Qual saía primeiro do teu stand? (preparado para 2026-12-19)
 - Mesma foto, duas luzes: qual te fazia parar?
 - Elétrico, híbrido ou gasóleo para 100 km por dia?
+- Para a família: SUV ou carrinha? (usado 2027-01-09, vídeo)
 - Que cor se vende mais depressa na tua zona?

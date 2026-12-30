@@ -1,0 +1,53 @@
+{
+ "saida": "reels/2027-01-09-suv-ou-carrinha.mp4",
+ "musica": {
+  "gerador": "trap",
+  "bpm": 110,
+  "variante": 0
+ },
+ "cenas": [
+  {
+   "t": "lista",
+   "fundo": "#EAF1F7",
+   "texto": "#1D2126",
+   "titulo": "Para a família.\nQual levavas?",
+   "tamanho": 118,
+   "itens": [],
+   "dur": 3.5
+  },
+  {
+   "t": "foto",
+   "foto": "suv-azul-rua-branca",
+   "placa": "1",
+   "titulo": "SUV",
+   "cor": "#1D2126",
+   "tamanho": 130,
+   "dur": 3,
+   "inteiro": true,
+   "fundo_foto": "#ACC5E3",
+   "topo": 570
+  },
+  {
+   "t": "foto",
+   "foto": "carrinha-cinzenta-rua-branca",
+   "placa": "2",
+   "titulo": "Carrinha",
+   "cor": "#1D2126",
+   "tamanho": 130,
+   "dur": 3,
+   "inteiro": true,
+   "fundo_foto": "#B4CBE4",
+   "topo": 570
+  },
+  {
+   "t": "fim",
+   "fundo": "#1E2A44",
+   "texto": "#FFFFFF",
+   "titulo": "1 ou 2?",
+   "sub": "E na tua zona, qual\nsai mais depressa?",
+   "botao": "Comenta 1 ou 2",
+   "tamanho": 150,
+   "dur": 4.5
+  }
+ ]
+}
