@@ -1,6 +1,6 @@
 {
   "semana": "2027-01-04",
-  "estado": "pendente",
+  "estado": "aprovado",
   "hora_publicacao": "12:20 Europe/Lisbon",
   "nota": "Criado em 2026-12-15 só com o carrossel do IUC, que ocupa o lugar da notícia de segunda (o Diogo aprovou a data; texto atualizado para janeiro, mostrar-lho). A preparação completa o resto. Preparação completa antecipada a 2026-12-30 (quarta), por causa do Ano Novo. Semana normal: 5 posts e 16 stories. Story de venda de 04/01 = curso. Sexta: post de venda em vídeo (a 30/12 foi carrossel). Semana 5: sem vídeo novo do Diogo, vai guião do Reel.",
   "stories": [
@@ -81,63 +81,63 @@
       "ficheiro": "stories/2027-01-04-b.jpg",
       "tema": "IUC: o mês da matrícula deixa de contar (chama para o post)",
       "origem": "tools/revista/story-iuc-em-vigor.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-04",
       "ficheiro": "stories/2027-01-04-c.jpg",
       "tema": "Venda (curso): promoves carros e quase não recebes mensagens? macdigital.pt/promover",
       "origem": "tools/revista/story-venda-2027-01-04.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-05",
       "ficheiro": "stories/2027-01-05-b.jpg",
       "tema": "Dica para quem compra: ver o carro com o motor frio",
       "origem": "tools/revista/story-motor-frio.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-06",
       "ficheiro": "stories/2027-01-06-b.jpg",
       "tema": "Pergunta: qual é a pergunta que mais te fazem por mensagem?",
       "origem": "tools/revista/story-pergunta-mensagem.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-07",
       "ficheiro": "stories/2027-01-07-b.jpg",
       "tema": "Pergunta: gasolina, gasóleo ou elétrico, o que te pedem mais?",
       "origem": "tools/revista/story-combustivel-pedido.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-07",
       "ficheiro": "stories/2027-01-07-c.jpg",
       "tema": "Venda (ângulo: a oferta, a seguir à prova): queres receber mensagens assim?",
       "origem": "tools/revista/story-venda-2027-01-07.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-08",
       "ficheiro": "stories/2027-01-08-b.jpg",
       "tema": "Verdade ou mito: muitos quilómetros é sempre mau negócio?",
       "origem": "tools/revista/story-mito-quilometros.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-09",
       "ficheiro": "stories/2027-01-09-b.jpg",
       "tema": "SUV ou carrinha? (chama para o vídeo)",
       "origem": "tools/revista/story-suv-ou-carrinha.json",
-      "aprovado_pelo_diogo": false
+      "aprovado_pelo_diogo": true
     },
     {
       "data": "2027-01-10",
       "ficheiro": "stories/2027-01-10-b.jpg",
       "tema": "Inverno: com o frio, a pressão dos pneus desce",
       "origem": "tools/revista/story-pressao-pneus-frio.json",
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "fontes": [
         "https://www.continental-tires.com/pt/pt/tire-knowledge/tire-pressure-in-winter/",
         "https://www.standvirtual.com/diarioautomovel/porque-motivo-os-pneus-perdem-pressao-no-inverno",
@@ -150,7 +150,7 @@
       "data": "2027-01-04",
       "linha": "noticia",
       "origem": "tools/revista/noticia-iuc-em-vigor.json",
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "imagens": [
         "2027-01/noticia-iuc-em-vigor-1.jpg",
         "2027-01/noticia-iuc-em-vigor-2.jpg",
@@ -171,7 +171,7 @@
       "data": "2027-01-05",
       "linha": "anuncios",
       "origem": "tools/carrosseis/carrossel11.json",
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "imagens": [
         "2027-01/carrossel11-1.jpg",
         "2027-01/carrossel11-2.jpg",
@@ -186,7 +186,7 @@
       "data": "2027-01-07",
       "linha": "anuncios",
       "origem": "tools/carrosseis/carrossel12.json",
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "imagens": [
         "2027-01/carrossel12-1.jpg",
         "2027-01/carrossel12-2.jpg",
@@ -205,7 +205,7 @@
       "video": "reels/2027-01-08-primeiro-passo.mp4",
       "origem": "tools/animados/reel-primeiro-passo.json",
       "capa_ms": 2000,
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "tema": "Venda (ângulo: o primeiro passo): mandas ANÁLISE, analiso, sugiro uma estratégia (vídeo)",
       "legenda": "Queres anúncios para o teu stand e não sabes por onde começar?\n\nO primeiro passo é simples:\n\n1. Mandas-me ANÁLISE por mensagem, aqui no Instagram ou no Facebook.\n2. Analiso o teu negócio: os teus carros e como anuncias hoje.\n3. Sugiro-te uma estratégia. Depois decides se avançamos.\n\nEssa primeira análise ofereço eu.\n\nO que faço depois: edito as fotos e os vídeos de cada carro, crio e publico um anúncio para cada um e acompanho-o até o carro vender.\n\nEnvia-me ANÁLISE por mensagem.\n\nImagem ilustrativa criada com IA.\n\n#standautomovel #carrosusados #vendercarros #metaads #marketingautomovel #portugal"
     },
@@ -215,7 +215,7 @@
       "video": "reels/2027-01-09-suv-ou-carrinha.mp4",
       "origem": "tools/animados/reel-suv-ou-carrinha.json",
       "capa_ms": 1500,
-      "aprovado_pelo_diogo": false,
+      "aprovado_pelo_diogo": true,
       "tema": "Visual: para a família, SUV ou carrinha? (vídeo)",
       "legenda": "Para a família, qual levavas?\n\n1. SUV\n2. Carrinha\n\nComenta 1 ou 2. E diz-me: na tua zona, qual sai mais depressa do stand?\n\nImagens ilustrativas criadas com IA.\n\n#standautomovel #carrosusados #carrosfamiliares #vendercarros #carros #portugal"
     }
@@ -225,5 +225,6 @@
     "estado": "novo guião para o Diogo gravar na semana de 04/01 (os de 07/12 e 21/12 continuam por gravar)",
     "texto": "Há uma mensagem que muitos stands deixam para depois: \"só queria saber o preço\". Não deixes. Quem pergunta o preço já escolheu o teu carro entre muitos. Responde depressa, dá o preço, junta uma razão para o carro valer a pena e pergunta quando pode vir vê-lo. Muitas vezes é aí que a venda começa. Se queres que olhe para os anúncios do teu stand, envia-me STAND por mensagem."
   },
-  "preparado_em": "2026-12-30"
+  "preparado_em": "2026-12-30",
+  "aprovado_em": "2026-12-30"
 }
