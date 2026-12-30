@@ -291,6 +291,44 @@
       "o_que": "carrossel",
       "rede": "facebook",
       "id": "191860497337116_122251736036125570"
+    },
+    {
+      "data": "2026-12-30",
+      "o_que": "story",
+      "rede": "instagram",
+      "id": "18118125197254198"
+    },
+    {
+      "data": "2026-12-30",
+      "o_que": "story",
+      "rede": "facebook",
+      "id": "1453530309883109"
+    },
+    {
+      "data": "2026-12-30",
+      "o_que": "story-extra",
+      "rede": "instagram",
+      "id": "18107800907553602",
+      "ficheiro": "stories/2026-12-30-b.jpg"
+    },
+    {
+      "data": "2026-12-30",
+      "o_que": "story-extra",
+      "rede": "facebook",
+      "id": "1889332468763094",
+      "ficheiro": "stories/2026-12-30-b.jpg"
+    },
+    {
+      "data": "2026-12-30",
+      "o_que": "carrossel",
+      "rede": "instagram",
+      "id": "17960696358293816"
+    },
+    {
+      "data": "2026-12-30",
+      "o_que": "carrossel",
+      "rede": "facebook",
+      "id": "191860497337116_122251828982125570"
     }
   ],
   "preparado_em": "2026-12-23"
